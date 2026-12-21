@@ -4,7 +4,8 @@ from pathlib import Path
 from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor
 import requests
-from forecast import forecast, RULES
+from forecast import calendar, simulate, RULES
+from teamstats import official_team_stats, score_rows
 from bs4 import BeautifulSoup
 BASE='https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone='
 URLS={g:BASE+str(85732+i) for i,g in enumerate('ABCDEFGHI')}
@@ -30,15 +31,23 @@ def fetch(item):
   r=requests.get(url,timeout=22)
   r.raise_for_status()
   rows=parse(r.text)
+  names=[r['team'] for r in rows]
+  stat={}
+  model=None
+  soup=BeautifulSoup(r.text,'html.parser')
   try:
-   model=forecast(g,r.text,url,rows,FORMULA)
+   official=official_team_stats(soup,names)
+   stat={'official':official}
+   games=calendar(soup,url,names)
+   stat['scores']=score_rows(games,names)
+   model=simulate(g,rows,games,[(official[t]['played'],official[t]['won'],official[t]['lost']) for t in names],FORMULA)
+   stat['extra_scores']=model['provisional']
   except (OSError,ValueError,TypeError,requests.RequestException,RuntimeError,subprocess.SubprocessError) as e:
-   print(f"{g} previsioni non disponibili: {e}",flush=True)
-   model=None
-  return g,rows,model
+   print(f"{g} dettagli parziali: {e}",flush=True)
+  return g,rows,model,stat
  except (requests.RequestException,ValueError) as e:
   print(f"{g}: {type(e).__name__}",flush=True)
-  return g,None,None
+  return g,None,None,None
 
 def run():
  d=json.loads(p.read_text()) if p.exists() else {}
@@ -48,14 +57,16 @@ def run():
  now=datetime.now(timezone.utc).isoformat(timespec="seconds")
  fresh=0
  forecasts={}
+ team_stats={}
  with ThreadPoolExecutor(3) as pool:
-  for g,rows,model in pool.map(fetch,URLS.items()):
+  for g,rows,model,stat in pool.map(fetch,URLS.items()):
    if rows is None:
     status[g]={"ok":False,"error":"Fonte FIP non disponibile; ultimi dati salvati."}
     groups.setdefault(g,[])
     continue
    fresh+=1
    if model is not None: forecasts[g]=model
+   if stat: team_stats[g]=stat
    old=groups.get(g,[])
    if rows!=[{k:r[k] for k in ("team","points","position")} for r in old]:
     prev={r["team"]:r["position"] for r in old}
@@ -68,7 +79,7 @@ def run():
  slots={str(r["position"])+g:r["team"] for g,rows in groups.items() for r in rows}
  phase={f"T{i+1}":[{"slot":s,"team":slots.get(s)} for s in f.split()] for i,f in enumerate(FORMULA)}
  tmp=p.with_suffix(".tmp")
- tmp.write_text(json.dumps(dict(groups=groups,stamps=stamps,status=status,phase=phase,urls=URLS,forecast=forecasts,rules=RULES),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+ tmp.write_text(json.dumps(dict(groups=groups,stamps=stamps,status=status,phase=phase,urls=URLS,forecast=forecasts,team_stats=team_stats,rules=RULES),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  tmp.replace(p)
  print(f"{fresh}/9 gironi acquisiti",flush=True)
 
