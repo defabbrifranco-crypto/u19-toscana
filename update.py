@@ -51,6 +51,24 @@ def fetch(item):
   print(f"{g}: {type(e).__name__}",flush=True)
   return g,None,None,None
 
+def update_news(old_rows, rows, old_stats, stats, since, now):
+ old_pos={r['team']:r['position'] for r in old_rows}
+ new_pos={r['team']:r['position'] for r in rows}
+ rank_ok=bool(since and old_pos and old_pos.keys()==new_pos.keys())
+ result_ok=bool(rank_ok and 'scores' in old_stats and 'scores' in stats)
+ moves=[dict(team=t,previous=old_pos[t],current=new_pos[t])
+        for t in new_pos if rank_ok and old_pos[t]!=new_pos[t]]
+ before={(r['home'],r['away']):(r['home_score'],r['away_score'])
+         for r in old_stats.get('scores',[])}
+ results=[]
+ if result_ok:
+  for r in stats['scores']:
+   previous=before.get((r['home'],r['away']))
+   if previous!=(r['home_score'],r['away_score']):
+    results.append(dict(r,corrected=previous is not None))
+ return dict(since=since,checked=now,ranks_compared=rank_ok,scores_compared=result_ok,
+             moves=moves,results=results)
+
 def run():
  d=json.loads(p.read_text()) if p.exists() else {}
  groups=d.get("groups",{})
@@ -60,16 +78,19 @@ def run():
  fresh=0
  forecasts={}
  team_stats={}
+ news={}
  with ThreadPoolExecutor(3) as pool:
   for g,rows,model,stat in pool.map(fetch,URLS.items()):
    if rows is None:
-    status[g]={"ok":False,"error":"Fonte FIP non disponibile; ultimi dati salvati."}
+    status[g]={"ok":False,"error":"Fonte FIP non disponibile; ultimi dati salvati.","checked":status.get(g,{}).get("checked")}
     groups.setdefault(g,[])
     continue
    fresh+=1
    if model is not None: forecasts[g]=model
    if stat: team_stats[g]=stat
    old=groups.get(g,[])
+   news[g]=update_news(old,rows,d.get('team_stats',{}).get(g,{}),stat or {},
+                       status.get(g,{}).get('checked'),now)
    if rows!=[{k:r[k] for k in ("team","points","position")} for r in old]:
     prev={r["team"]:r["position"] for r in old}
     for r in rows:
@@ -81,7 +102,7 @@ def run():
  slots={str(r["position"])+g:r["team"] for g,rows in groups.items() for r in rows}
  phase={f"T{i+1}":[{"slot":s,"team":slots.get(s)} for s in f.split()] for i,f in enumerate(FORMULA)}
  tmp=p.with_suffix(".tmp")
- tmp.write_text(json.dumps(dict(groups=groups,stamps=stamps,status=status,phase=phase,urls=URLS,forecast=forecasts,team_stats=team_stats,rules=RULES),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+ tmp.write_text(json.dumps(dict(groups=groups,stamps=stamps,status=status,phase=phase,urls=URLS,forecast=forecasts,team_stats=team_stats,news=news,rules=RULES),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  tmp.replace(p)
  print(f"{fresh}/9 gironi acquisiti",flush=True)
 
