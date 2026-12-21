@@ -33,6 +33,9 @@ nav a:hover,button:hover,select:hover{border-color:var(--accent)}
 thead th{background:var(--theme-header)}
 .theme-caption{color:var(--accent);font-size:.77rem;margin-top:8px;display:inline-flex;gap:6px;align-items:center}
 .theme-caption[hidden]{display:none}.theme-caption::before{content:"";display:inline-block;width:8px;height:8px;background:var(--accent);border-radius:50%;flex:none}
+#rows tr:nth-child(-n+4){background:var(--theme-header);background:color-mix(in srgb,var(--theme-header) 72%,var(--team-banner))}
+#rows tr:nth-child(-n+4) td:first-child{color:var(--accent);border-inline-start-color:var(--accent)}
+#rows tr:nth-child(4) td{border-bottom-color:var(--accent)}
 </style></head>
 <body><main>
 <header>
@@ -45,7 +48,7 @@ thead th{background:var(--theme-header)}
 <div class="panel">
 <div class="bar"><div><small>Prima fase</small><h2 id="titolo-classifiche">Classifica</h2></div><select id="group" aria-label="Scegli il girone"></select></div>
 <table aria-labelledby="titolo-classifiche"><thead><tr><th scope="col">Pos.</th><th scope="col">Squadra</th><th scope="col">Pt</th><th scope="col"><abbr title="Variazione di posizione">Var.</abbr></th></tr></thead><tbody id="rows"><tr><td colspan="4">Caricamento classifica…</td></tr></tbody></table>
-<div class="panel-foot"><span class="note">Prime quattro in verde · variazione dall’ultima classifica diversa</span><a id="source" target="_blank" rel="noopener">Fonte FIP</a></div>
+<div class="panel-foot"><span class="note">Prime quattro evidenziate · variazione dall’ultima classifica diversa</span><a id="source" target="_blank" rel="noopener">Fonte FIP</a></div>
 </div>
 <div class="detail"><p class="status" id="state"></p><button id="refresh" type="button">Ricarica classifiche</button></div><p class="status" id="msg" role="status"></p>
 </section>
