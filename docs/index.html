@@ -43,6 +43,28 @@ thead th{background:var(--theme-header)}
 #share-link{border-color:var(--accent);color:var(--accent)}
 #share-fallback{margin-top:5px;width:min(100%,36rem);padding:8px;font:inherit;color:var(--text);background:var(--surface);border:1px solid var(--line);border-radius:8px}
 #share-status{font-size:.875rem;color:var(--accent)}
+
+#rows .team-open{font:inherit;text-align:start;min-height:44px;background:transparent;border:0;border-radius:4px;padding:2px 0;color:var(--text);cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+#rows .team-open:hover{text-decoration-color:var(--accent);color:var(--accent)}
+#rows td:has(.team-open){padding-block:3px}
+#team-card{width:min(560px,calc(100% - 24px));max-height:min(90vh,760px);max-height:min(90dvh,760px);overflow:auto;padding:0;border:1px solid var(--line);border-radius:14px;background:var(--surface);color:var(--text)}
+#team-card::backdrop{background:#000b}
+.card-body{padding:clamp(12px,4.5vw,20px)}
+.card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:12px}
+.card-head h2{overflow-wrap:anywhere}
+.card-head button{flex:none}
+.card-numbers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:9px 0}
+.card-number{margin:0;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:.81rem}
+.card-number strong{display:block;color:var(--accent);font-size:clamp(1.05rem,3.8vw,1.35rem)}
+.card-number small{display:block;color:var(--muted)}
+.card-body h3{margin:12px 0 4px;font-size:1rem}
+.card-record{margin-top:5px;font-size:.875rem}
+.card-games{list-style:none;padding:0;margin:6px 0}
+.card-games li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;font-size:.875rem}
+.card-score{min-width:5.5ch;font-variant-numeric:tabular-nums}
+#head-to-head select{width:100%;margin-top:6px}
+#team-preface{margin-top:8px}
+#team-source{display:inline-block;margin-top:8px}
 </style></head>
 <body><main>
 <header>
@@ -55,7 +77,7 @@ thead th{background:var(--theme-header)}
 <div class="panel">
 <div class="bar"><div><small>Prima fase</small><h2 id="titolo-classifiche">Classifica</h2></div><select id="group" aria-label="Scegli il girone"></select></div>
 <table aria-labelledby="titolo-classifiche"><thead><tr><th scope="col">Pos.</th><th scope="col">Squadra</th><th scope="col">Pt</th><th scope="col"><abbr title="Variazione di posizione">Var.</abbr></th></tr></thead><tbody id="rows"><tr><td colspan="4">Caricamento classifica…</td></tr></tbody></table>
-<div class="panel-foot"><div class="note"><strong id="cutoff" hidden></strong>Prime quattro evidenziate · variazione dall’ultima classifica diversa</div><a id="source" target="_blank" rel="noopener">Fonte FIP</a></div>
+<div class="panel-foot"><div class="note"><strong id="cutoff" hidden></strong>Tocca una squadra per le statistiche · variazione dall’ultima classifica diversa</div><a id="source" target="_blank" rel="noopener">Fonte FIP</a></div>
 </div>
 <div class="detail"><p class="status" id="state"></p><div class="class-actions"><button id="share-link" type="button">Copia link al girone</button><button id="refresh" type="button">Ricarica classifiche</button></div></div><input id="share-fallback" type="url" aria-label="Link al girone da copiare" hidden readonly><p id="share-status" role="status"></p><p class="status" id="msg" role="status"></p>
 </section>
@@ -70,11 +92,21 @@ thead th{background:var(--theme-header)}
 </div>
 <details class="forecast-detail" id="target-groups" hidden><summary>In quale girone T1–T6 potrebbe finire?</summary><p><label for="target-team">Squadra</label> <select id="target-team"></select></p><p class="note" id="target-odds"></p></details>
 <details class="forecast-detail" id="next-games" hidden><summary>Probabilità delle prossime partite</summary><ul id="game-list"></ul></details>
-<details class="forecast-detail"><summary>Come sono calcolate</summary><p class="note">Il modello Elo pesa vittorie e sconfitte, forza delle avversarie e fattore campo. Simula 12.000 volte le gare senza risultato usando il calendario FIP. Parte dai punti ufficiali e include i risultati del PDF non ancora in classifica solo se le due fonti si possono riconciliare. Negli arrivi a pari punti usa le vittorie negli scontri diretti e, se non bastano, sorteggia: non replica tutti i criteri federali e non è calibrato su stagioni passate.</p><p class="note">Top 4 = accesso alla seconda fase Titolo/Coppa. <a href="https://toscana.fip.it/wp-content/uploads/2026/02/U19M-Regionale-Formula_2627.pdf">Regolamento FIP</a></p></details>
+<details class="forecast-detail"><summary>Come sono calcolate</summary><p class="note">Il modello Elo pesa vittorie e sconfitte, forza delle avversarie, fattore campo e margine dei risultati, con un limite per le vittorie molto larghe. Simula 12.000 volte le gare senza risultato usando il calendario FIP. Parte dai punti ufficiali e include i risultati del PDF non ancora in classifica solo se le due fonti si possono riconciliare. Negli arrivi a pari punti usa le vittorie negli scontri diretti e, se non bastano, sorteggia: non replica tutti i criteri federali. Il margine ha migliorato un confronto retrospettivo su 217 partite di questa prima fase, per ordine di calendario; non dimostra l’accuratezza a fine stagione.</p><p class="note">Top 4 = accesso alla seconda fase Titolo/Coppa. <a href="https://toscana.fip.it/wp-content/uploads/2026/02/U19M-Regionale-Formula_2627.pdf">Regolamento FIP</a></p></details>
 </section>
 <footer>Tracker non ufficiale · dati aggiornati ogni 3 giorni<details class="logo-credits"><summary>Fonti degli stemmi</summary><p>Stemmi delle società, usati per identificare le squadre. Fonti: <a href="https://fip.it/risultati/">portale FIP</a> e <a href="https://www.pallacanestrogrosseto.it/">PALL. GROSSETO TEAM 90</a> · <a href="https://www.legapallacanestro.com/serie-a2/libertas-livorno-1947">LIBERTAS LIVORNO 1947</a> · <a href="https://basketpontremoli.it/">POL. PONTREMOLESE</a> · <a href="https://www.cestisticapescia.com/">CESTISTICA AUDACE PESCIA</a> · <a href="https://www.certaldobasket.it/">S.S. VIRTUS CERTALDO</a> · <a href="https://www.etruscabasket.com/wp-content/uploads/2025/09/mod.iscrizioni-giovanili-2025-26.pdf#page=1">ETRUSCA BASKET</a> · <a href="https://www.regione.toscana.it/documents/10180/1240551/Censimento%20delle%20fonti%20e%20degli%20archivi%20dello%20sport%20toscano_provincia%20di%20Massa.pdf/2f05cf37-826a-43fc-8bdf-552920bf1206#page=9">PALL. AUDAX CARRARA</a> · <a href="https://trasparenza.consiglio.regione.toscana.it/sites/default/files/concessioni-2024-11/Minibasket%20Arno.pdf#page=1">ARNOPLAST S.R.L. MINIB. ARNO</a> · <a href="https://www.sba-arezzo.it/wp-content/uploads/2024/08/MODELLO-ORGANIZZATIVO-E-DI-CONTROLLO.pdf#page=15">SCUOLA BASKET AREZZO</a>.</p></details></footer>
-</main><script>
-const $=id=>document.getElementById(id);let data;const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const g of 'ABCDEFGHI')$('group').add(new Option('Girone '+g,g));function render(){if(!data)return;$('msg').textContent='';let g=$('group').value,s=data.status[g],r=data.groups[g];applyLeaderTheme(r);displayCutoff(r);$('state').textContent=(s?.ok?'Controllo FIP: '+new Date(s.checked).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):s?'Errore di acquisizione: '+s.error:'Controllo in attesa')+'\n'+(data.stamps[g]?'Ultima variazione: '+new Date(data.stamps[g]).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'Nessuna classifica acquisita');$('source').href=data.urls[g];$('rows').innerHTML=r.map(t=>`<tr><td>${t.position}</td><td>${teamName(t.team)}</td><td>${t.points}</td><td class="${t.delta>0?'up':t.delta<0?'down':''}">${t.delta===null?'—':t.delta>0?'▲ '+t.delta:t.delta<0?'▼ '+(-t.delta):'='}</td></tr>`).join('');$('phase').innerHTML=Object.entries(data.phase).map(([g,rs])=>`<article><h3>${g}</h3>${rs.map(t=>`<p><b>${t.slot}</b><span>${teamName(t.team||'In attesa di dati')}</span></p>`).join('')}</article>`).join('')}
+</main><dialog id="team-card" aria-labelledby="team-name-title"><div class="card-body">
+<div class="card-head"><div><p class="eyebrow" id="team-group-label">Scheda squadra</p><h2 id="team-name-title"></h2></div><form method="dialog"><button type="submit" autofocus>Chiudi</button></form></div>
+<p class="note" id="team-official-label"></p><div class="card-numbers" id="team-numbers"></div>
+<div id="team-calendar"><h3>Casa e trasferta</h3><div id="team-record" class="card-record"></div>
+<h3>Ultime gare per giornata</h3><ul id="team-recent" class="card-games"></ul>
+<details class="forecast-detail" id="head-to-head"><summary>Scontri diretti</summary>
+<label for="opponent-select">Avversaria</label><select id="opponent-select"></select><ul id="opponent-games" class="card-games"></ul></details></div>
+<p class="note" id="team-preface"></p>
+<a id="team-source" target="_blank" rel="noopener">Dati FIP del girone ↗</a>
+</div></dialog>
+<script>
+const $=id=>document.getElementById(id);let data;const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const g of 'ABCDEFGHI')$('group').add(new Option('Girone '+g,g));function render(){if(!data)return;$('msg').textContent='';let g=$('group').value,s=data.status[g],r=data.groups[g];applyLeaderTheme(r);displayCutoff(r);$('state').textContent=(s?.ok?'Controllo FIP: '+new Date(s.checked).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):s?'Errore di acquisizione: '+s.error:'Controllo in attesa')+'\n'+(data.stamps[g]?'Ultima variazione: '+new Date(data.stamps[g]).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'Nessuna classifica acquisita');$('source').href=data.urls[g];$('rows').innerHTML=r.map(t=>`<tr><td>${t.position}</td><td><button class="team-open" type="button" data-position="${Number(t.position)}" aria-haspopup="dialog">${teamName(t.team)}</button></td><td>${t.points}</td><td class="${t.delta>0?'up':t.delta<0?'down':''}">${t.delta===null?'—':t.delta>0?'▲ '+t.delta:t.delta<0?'▼ '+(-t.delta):'='}</td></tr>`).join('');$('phase').innerHTML=Object.entries(data.phase).map(([g,rs])=>`<article><h3>${g}</h3>${rs.map(t=>`<p><b>${t.slot}</b><span>${teamName(t.team||'In attesa di dati')}</span></p>`).join('')}</article>`).join('')}
 const themes = {"BASKET DONORATICO":["#96c8f3","#0d161e","#16232d","#356287","#183146","#184872"],"BASKET SAN VINCENZO":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"ARGENTARIO BASKET":["#9697f3","#0d0e1e","#16162d","#353687","#181946","#181972"],"C-MOBILE BASKET CECINA":["#96c6f3","#0d161e","#16222d","#356087","#183046","#184772"],"FOLLONICA BASKET":["#96e0f3","#0d1b1e","#16292d","#357787","#183d46","#165668"],"VALDICORNIA BASKET":["#9fa8e9","#0f111c","#191b2b","#3e457f","#1d2142","#212969"],"PALL. GROSSETO TEAM 90":["#f3969d","#1e0d0f","#2d1618","#87353c","#46181c","#72181f"],"GRUPPO GRANCHI VOLTERRA":["#96b1f3","#0d121e","#161d2d","#354e87","#182646","#183272"],"FORTEZZA BASKET LIVORNO":["#a8dbe1","#111a1b","#1b2729","#457278","#213b3e","#27575c"],"BAIA DEL MARINAIO SEI ROSE":["#a2a3e7","#10101c","#19192a","#40417d","#1e1f40","#232566"],"T.C.E. ENERGIE U.S. LIVORNO":["#f3969a","#1e0d0e","#2d1617","#873538","#46181a","#72181b"],"LIBERTAS LIVORNO 1947":["#f29b96","#1e0e0e","#2d1716","#873a36","#461b18","#721d18"],"G.S. PALL. VALDERA":["#a1b1e8","#0f121c","#191d2a","#3f4d7e","#1e2541","#223267"],"GMV BASKET - BIANCA":["#a4e5c7","#101b16","#1a2a22","#427b61","#1f3f31","#215a41"],"GMV BASKET - VERDE":["#a4e5c7","#101b16","#1a2a22","#427b61","#1f3f31","#215a41"],"ETRUSCA BASKET":["#f39a96","#1e0e0d","#2d1716","#873835","#461a18","#721b18"],"DREAM BASKET PISA":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"JUVE PONTEDERA":["#9a97f2","#0e0e1e","#17172d","#393686","#1a1946","#1b1971"],"FOLGORE FUCECCHIO VERDE":["#9beeb3","#0e1d13","#172c1d","#3a834f","#1b4427","#19592b"],"NUOVO BASKET ALTOPASCIO":["#a1a4e7","#0f101c","#191a2a","#3f417d","#1e1f41","#232567"],"POL. BASKET CERRETESE":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"S.C. VELA BASKET":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"POL. PONTREMOLESE":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"PALL. MASSA":["#f3cd96","#1e170d","#2d2416","#876635","#463418","#6d4917"],"LBL BIANCA":["#f1989d","#1e0e0f","#2d1718","#85373b","#45191b","#701a1e"],"LUDEC 91":["#a9a1e8","#110f1c","#1b192a","#463f7e","#211e41","#2a2267"],"PALL. AUDAX CARRARA":["#96d2f3","#0d181e","#16252d","#356a87","#183646","#185272"],"BCL LUCCA":["#f396a6","#1e0d10","#2d161a","#873544","#461820","#721827"],"BOTTEGONE BASKET JUNIOR":["#f3e196","#1e1b0d","#2d2916","#877835","#463d18","#5e4d14"],"BASKET MASSA E COZZILE":["#f3b596","#1e130d","#2d1e16","#875135","#462818","#723618"],"PALL. PRATO DRAGONS BLU":["#9bb7ee","#0e131d","#181e2c","#3a5283","#1b2844","#1d376d"],"PALL. ENDAS PISTOIA":["#cee7a2","#171c10","#242a19","#677d40","#34401e","#42581d"],"CESTISTICA AUDACE PESCIA":["#96f3e9","#0d1e1c","#162d2b","#35877f","#184642","#135950"],"LBL ROSSA":["#f1989d","#1e0e0f","#2d1718","#85373b","#45191b","#701a1e"],"MONTECATINI BASKET JUNIOR":["#f39a96","#1e0e0d","#2d1716","#873935","#461a18","#721c18"],"MUGELLO BASKET":["#edb99c","#1d140e","#2c1f18","#82553a","#432a1b","#6c3a1d"],"DANY BASKET QUARRATA":["#a8bae1","#11141b","#1b1f29","#455578","#212a3e","#293b61"],"UNION BASKET CAMPI":["#a2b0e7","#10121c","#191d2a","#404c7d","#1e2541","#233167"],"C. MINIBASKET VALBISENZIO":["#9696f3","#0d0d1e","#16162d","#353587","#181846","#181872"],"MONTEMURLO BASKET":["#f3cf96","#1e180d","#2d2416","#876835","#463418","#684716"],"PALL. PRATO DRAGONS ROSSA":["#9bb7ee","#0e131d","#181e2c","#3a5283","#1b2844","#1d376d"],"APD SANTO STEFANO":["#f3df96","#1e1a0d","#2d2816","#877635","#463d18","#5e4d14"],"DIFE LELLA BASKET":["#f3ca96","#1e170d","#2d2316","#876335","#463218","#6d4617"],"ENIC PINO BASKET FIRENZE":["#f3969a","#1e0d0e","#2d1617","#873539","#46181a","#72181c"],"FIRENZE 2":["#a8c2e1","#11151b","#1b2129","#455c78","#212e3e","#294261"],"BALONCESTO BK FIRENZE":["#cd97f1","#170e1e","#24172d","#663786","#331946","#4d1971"],"FLORENCE BASKET - BIANCO":["#d19eeb","#180f1d","#25182b","#6a3c80","#361c42","#521f6a"],"D.L.F. FIRENZE BASKET":["#9696f3","#0d0e1e","#16162d","#353687","#181846","#181872"],"LAURENZIANA BASKET":["#f29a97","#1e0e0e","#2d1716","#873936","#461a18","#711c18"],"FRECCIA AZZURRA FI BASKET":["#f3af96","#1e120d","#2d1c16","#874b36","#462418","#723018"],"PALLACANESTRO LIBERI E FORTI":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"A.S. DIL. CUS FIRENZE":["#f3969a","#1e0d0e","#2d1617","#873539","#46181a","#72181c"],"S.S. VIRTUS CERTALDO":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"BASKET SAN CASCIANO":["#e5aea3","#1c1210","#2a1c1a","#7c4b41","#40241f","#652f25"],"POGGIBONSI BASKET":["#f3ec96","#1e1d0d","#2d2c16","#878235","#464318","#544e12"],"COSTONE SIENA FIDES 1904":["#f3b796","#1e130d","#2d1e16","#875235","#462818","#723818"],"FLORENCE BASKET - VIOLA":["#d19eeb","#180f1d","#25182b","#6a3c80","#361c42","#521f6a"],"MENS SANA BASKETBALL":["#99efd5","#0e1d19","#172c26","#38846d","#1a4537","#175b45"],"BCC V.NO FIORENTINO REGGELLO":["#96f3c0","#0d1e15","#162d21","#35875a","#18462d","#135931"],"TERRANUOVA BASKET":["#f1989b","#1e0e0e","#2d1717","#853739","#45191a","#701a1c"],"ARNOPLAST S.R.L. MINIB. ARNO":["#f3c196","#1e150d","#2d2116","#875b35","#462d18","#724118"],"CMB VALDARNO":["#f3bb96","#1e140d","#2d1f16","#875635","#462a18","#723b18"],"SYNERGY BASKET VALDARNO":["#f3f396","#1e1e0d","#2d2d16","#878735","#464618","#4f4f11"],"SCUOLA BASKET AREZZO":["#f3c196","#1e150d","#2d2116","#875b35","#462d18","#724118"]};
 function applyLeaderTheme(rows){
  const name=rows?.find(r=>r.position===1)?.team;
@@ -138,6 +170,58 @@ async function copyGroup(){
   el.value=url.href;el.hidden=false;el.focus();el.select();status.textContent='Link del girone '+group+' pronto da copiare.';
  }
 }
+
+let cardGames=[],cardTeam='';
+function perspective(g,name){
+ const home=g.home===name;
+ return {opponent:home?g.away:g.home, home, for:home?g.home_score:g.away_score, against:home?g.away_score:g.home_score};
+}
+function gameItems(target,games,message){
+ const el=$(target);el.replaceChildren();
+ if(!games.length){const li=document.createElement('li');li.textContent=message;el.append(li);return}
+ for(const g of games){
+  const li=document.createElement('li'), a=document.createElement('strong'), b=document.createElement('span');
+  a.className='card-score '+(g.for>g.against?'up':'down');
+  a.textContent=(g.for>g.against?'V ':'P ')+g.for+'–'+g.against;
+  b.textContent=(g.home?'vs ':'@ ')+g.opponent;
+  li.append(a,b);
+  el.append(li);
+ }
+}
+function headToHead(){
+ gameItems('opponent-games',cardGames.filter(g=>g.opponent===$('opponent-select').value).reverse(),'Nessun risultato a calendario per questo incrocio.');
+}
+function openTeam(position){
+ const group=$('group').value,rows=data?.groups?.[group]||[], team=rows.find(t=>t.position===position)?.team;
+ if(!team)return;
+ const block=data?.team_stats?.[group],o=block&&Object.hasOwn(block.official,team)?block.official[team]:null;
+ const fmt=new Intl.NumberFormat('it-IT',{minimumFractionDigits:1,maximumFractionDigits:1});
+ $('team-name-title').innerHTML=teamName(team);
+ $('team-group-label').textContent='Girone '+group+' · Scheda squadra';
+ $('team-source').href=data.urls[group];
+ $('team-official-label').textContent=o?'Classifica ufficiale FIP · '+o.played+(o.played===1?' gara':' gare'):'Statistiche ufficiali non disponibili per questa squadra.';
+ const nums=$('team-numbers');nums.replaceChildren();
+ if(o){
+  for(const [label,value,detail] of [['Bilancio',o.won+'–'+o.lost,'Vinte–perse'],['Punti fatti',o.played?fmt.format(o.pf/o.played):'—',o.pf+' in totale'],['Punti subiti',o.played?fmt.format(o.pa/o.played):'—',o.pa+' in totale']]){
+   const card=document.createElement('p'),v=document.createElement('strong'),blurb=document.createElement('small');
+   card.className='card-number';v.textContent=value;blurb.textContent=detail;card.append(label,v,blurb);nums.append(card);
+  }
+ }
+ nums.hidden=!o;
+ $('team-calendar').hidden=!Array.isArray(block?.scores);
+ cardTeam=team;cardGames=(block?.scores||[]).filter(g=>g.home===cardTeam||g.away===cardTeam).map(g=>perspective(g,cardTeam));
+ const record=games=>{let w=games.filter(g=>g.for>g.against).length;return games.length?w+' V · '+(games.length-w)+' P':'nessuna gara'};
+ $('team-record').textContent='Casa: '+record(cardGames.filter(g=>g.home))+'  |  Trasferta: '+record(cardGames.filter(g=>!g.home));
+ gameItems('team-recent',cardGames.slice(-5).reverse(),'Nessun risultato a calendario.');
+ const opponents=rows.filter(t=>t.team!==team).map(t=>new Option(t.team,t.team));
+ $('opponent-select').replaceChildren(...opponents);
+ $('head-to-head').open=false;headToHead();
+ $('team-preface').textContent=Array.isArray(block?.scores)?'Le medie sono per partita. I risultati sono mostrati in ordine di giornata, non di data effettiva dei recuperi. Il calendario può mostrare risultati non ancora recepiti in classifica.':'Storico casa/trasferta e scontri diretti non disponibili al momento.';
+ const d=$('team-card');if(!d.open)d.showModal();
+}
+$('rows').addEventListener('click',e=>{const b=e.target.closest('button.team-open');if(b)openTeam(Number(b.dataset.position))});
+$('opponent-select').onchange=headToHead;
+$('team-card').addEventListener('click',e=>{if(e.target===$('team-card'))$('team-card').close()});
 async function load(){try{let r=await fetch('./data.json',{cache:'no-store'});if(!r.ok)throw Error();data=await r.json();render();renderForecast()}catch{$('msg').textContent='Classifiche non disponibili. Riprova tra poco.'}}for(const g of 'ABCDEFGHI')$('forecast-group').add(new Option('Girone '+g,g));const requested=(new URLSearchParams(location.search).get('girone')||'').trim().toUpperCase();
 if(/^[A-I]$/.test(requested)){$('group').value=requested;$('forecast-group').value=requested;}
 $('group').onchange=()=>updateGroup($('group').value);
