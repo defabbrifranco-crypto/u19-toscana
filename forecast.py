@@ -141,17 +141,29 @@ def simulate(group,rows,games,official,formula,runs=12000):
     provisional=sum(extra_w)
     upcoming=[(h,a,date,prob(h,a)) for h,a,score,date in games if score is None]
     pos=[[0]*n for _ in rows]
+    # Per partita: totale e arrivi nelle prime quattro, divisi per esito.
+    # Si riusano gli stessi campioni della previsione generale.
+    impacts=[[[0,0,0],[0,0,0]] for _ in upcoming]
     rng=random.Random(2627+ord(group))
     for _ in range(runs if upcoming or provisional else 1):
         pts=[r['points']+2*extra_w[i] for i,r in enumerate(rows)]
         mini=[r.copy() for r in direct]
+        outcomes=[]
         for h,a,_,p in upcoming:
-            winner,loser=(h,a) if rng.random()<p else (a,h)
+            outcome=int(rng.random()>=p)
+            outcomes.append(outcome)
+            winner,loser=(a,h) if outcome else (h,a)
             pts[winner]+=2;mini[winner][loser]+=1
         if upcoming or provisional:
             order=sorted(range(n),key=lambda i:(-pts[i],-sum(mini[i][j] for j in range(n) if pts[i]==pts[j]),rng.random()))
         else: order=list(range(n))
         for ix,i in enumerate(order): pos[i][ix]+=1
+        top=set(order[:4])
+        for ix,(h,a,_,_) in enumerate(upcoming):
+            bucket=impacts[ix][outcomes[ix]]
+            bucket[0]+=1
+            bucket[1]+=h in top
+            bucket[2]+=a in top
     total=runs if upcoming or provisional else 1
     slots={s:f"T{k+1}" for k,f in enumerate(formula) for s in f.split()}
     def pct(hits): return round(100*hits/total,1)
@@ -160,8 +172,12 @@ def simulate(group,rows,games,official,formula,runs=12000):
         most=max(range(n),key=lambda ix:pos[i][ix])
         target={slots[str(k+1)+group]:pct(pos[i][k]) for k in range(min(4,n))}
         result.append(dict(team=row['team'],top4=pct(sum(pos[i][:4])),first=pct(pos[i][0]),expected=round(sum((k+1)*v for k,v in enumerate(pos[i]))/total,1),modal=most+1,targets=target))
+    original=upcoming.copy()
     upcoming.sort(key=lambda g:tuple(map(int,re.split(r'[/ :]+',g[2].replace(' - ',' '))))[2::-1]+tuple(map(int,g[2][-5:].split(':'))))
     return dict(remaining=len(upcoming),provisional=provisional,played=len(games)-len(upcoming),runs=total,teams=result,
+                impacts=[dict(home=rows[h]['team'],away=rows[a]['team'],
+                              home_win=home_win,away_win=away_win)
+                         for (h,a,_,_),(home_win,away_win) in zip(original,impacts)],
                 upcoming=[dict(home=rows[h]['team'],away=rows[a]['team'],date=when,home_pct=round(100*p)) for h,a,when,p in upcoming[:4]])
 
 def forecast(group,html,url,rows,formula):
