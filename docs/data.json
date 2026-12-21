@@ -1,0 +1,636 @@
+{
+  "groups": {
+    "A": [
+      {
+        "team": "BASKET DONORATICO",
+        "points": 12,
+        "position": 1,
+        "delta": null
+      },
+      {
+        "team": "BASKET SAN VINCENZO",
+        "points": 10,
+        "position": 2,
+        "delta": null
+      },
+      {
+        "team": "ARGENTARIO BASKET",
+        "points": 8,
+        "position": 3,
+        "delta": null
+      },
+      {
+        "team": "C-MOBILE BASKET CECINA",
+        "points": 6,
+        "position": 4,
+        "delta": null
+      },
+      {
+        "team": "FOLLONICA BASKET",
+        "points": 4,
+        "position": 5,
+        "delta": null
+      },
+      {
+        "team": "VALDICORNIA BASKET",
+        "points": 2,
+        "position": 6,
+        "delta": null
+      },
+      {
+        "team": "PALL. GROSSETO TEAM 90",
+        "points": 0,
+        "position": 7,
+        "delta": null
+      }
+    ],
+    "B": [
+      {
+        "team": "GRUPPO GRANCHI VOLTERRA",
+        "points": 12,
+        "position": 1,
+        "delta": null
+      },
+      {
+        "team": "FORTEZZA BASKET LIVORNO",
+        "points": 10,
+        "position": 2,
+        "delta": null
+      },
+      {
+        "team": "BAIA DEL MARINAIO SEI ROSE",
+        "points": 8,
+        "position": 3,
+        "delta": null
+      },
+      {
+        "team": "T.C.E. ENERGIE U.S. LIVORNO",
+        "points": 6,
+        "position": 4,
+        "delta": null
+      },
+      {
+        "team": "LIBERTAS LIVORNO 1947",
+        "points": 2,
+        "position": 5,
+        "delta": null
+      },
+      {
+        "team": "G.S. PALL. VALDERA",
+        "points": 2,
+        "position": 6,
+        "delta": null
+      },
+      {
+        "team": "GMV BASKET - BIANCA",
+        "points": 0,
+        "position": 7,
+        "delta": null
+      }
+    ],
+    "C": [
+      {
+        "team": "GMV BASKET - VERDE",
+        "points": 12,
+        "position": 1,
+        "delta": null
+      },
+      {
+        "team": "ETRUSCA BASKET",
+        "points": 10,
+        "position": 2,
+        "delta": null
+      },
+      {
+        "team": "DREAM BASKET PISA",
+        "points": 8,
+        "position": 3,
+        "delta": null
+      },
+      {
+        "team": "JUVE PONTEDERA",
+        "points": 6,
+        "position": 4,
+        "delta": null
+      },
+      {
+        "team": "FOLGORE FUCECCHIO VERDE",
+        "points": 4,
+        "position": 5,
+        "delta": null
+      },
+      {
+        "team": "NUOVO BASKET ALTOPASCIO",
+        "points": 2,
+        "position": 6,
+        "delta": null
+      },
+      {
+        "team": "POL. BASKET CERRETESE",
+        "points": 0,
+        "position": 7,
+        "delta": null
+      }
+    ],
+    "D": [
+      {
+        "team": "S.C. VELA BASKET",
+        "points": 12,
+        "position": 1,
+        "delta": null
+      },
+      {
+        "team": "POL. PONTREMOLESE",
+        "points": 8,
+        "position": 2,
+        "delta": null
+      },
+      {
+        "team": "PALL. MASSA",
+        "points": 8,
+        "position": 3,
+        "delta": null
+      },
+      {
+        "team": "LBL BIANCA",
+        "points": 6,
+        "position": 4,
+        "delta": null
+      },
+      {
+        "team": "LUDEC 91",
+        "points": 6,
+        "position": 5,
+        "delta": null
+      },
+      {
+        "team": "PALL. AUDAX CARRARA",
+        "points": 0,
+        "position": 6,
+        "delta": null
+      },
+      {
+        "team": "BCL LUCCA",
+        "points": 0,
+        "position": 7,
+        "delta": null
+      }
+    ],
+    "E": [
+      {
+        "team": "BOTTEGONE BASKET JUNIOR",
+        "points": 12,
+        "position": 1,
+        "delta": null
+      },
+      {
+        "team": "BASKET MASSA E COZZILE",
+        "points": 8,
+        "position": 2,
+        "delta": null
+      },
+      {
+        "team": "PALL. PRATO DRAGONS BLU",
+        "points": 8,
+        "position": 3,
+        "delta": null
+      },
+      {
+        "team": "PALL. ENDAS PISTOIA",
+        "points": 6,
+        "position": 4,
+        "delta": null
+      },
+      {
+        "team": "CESTISTICA AUDACE PESCIA",
+        "points": 4,
+        "position": 5,
+        "delta": null
+      },
+      {
+        "team": "LBL ROSSA",
+        "points": 4,
+        "position": 6,
+        "delta": null
+      },
+      {
+        "team": "MONTECATINI BASKET JUNIOR",
+        "points": 0,
+        "position": 7,
+        "delta": null
+      }
+    ],
+    "F": [
+      {
+        "team": "MUGELLO BASKET",
+        "points": 14,
+        "position": 1,
+        "delta": null
+      },
+      {
+        "team": "DANY BASKET QUARRATA",
+        "points": 10,
+        "position": 2,
+        "delta": null
+      },
+      {
+        "team": "UNION BASKET CAMPI",
+        "points": 10,
+        "position": 3,
+        "delta": null
+      },
+      {
+        "team": "C. MINIBASKET VALBISENZIO",
+        "points": 6,
+        "position": 4,
+        "delta": null
+      },
+      {
+        "team": "MONTEMURLO BASKET",
+        "points": 6,
+        "position": 5,
+        "delta": null
+      },
+      {
+        "team": "PALL. PRATO DRAGONS ROSSA",
+        "points": 4,
+        "position": 6,
+        "delta": null
+      },
+      {
+        "team": "APD SANTO STEFANO",
+        "points": 4,
+        "position": 7,
+        "delta": null
+      },
+      {
+        "team": "DIFE LELLA BASKET",
+        "points": 0,
+        "position": 8,
+        "delta": null
+      }
+    ],
+    "G": [
+      {
+        "team": "ENIC PINO BASKET FIRENZE",
+        "points": 14,
+        "position": 1,
+        "delta": null
+      },
+      {
+        "team": "FIRENZE 2",
+        "points": 10,
+        "position": 2,
+        "delta": null
+      },
+      {
+        "team": "BALONCESTO BK FIRENZE",
+        "points": 10,
+        "position": 3,
+        "delta": null
+      },
+      {
+        "team": "FLORENCE BASKET - BIANCO",
+        "points": 8,
+        "position": 4,
+        "delta": null
+      },
+      {
+        "team": "D.L.F. FIRENZE BASKET",
+        "points": 6,
+        "position": 5,
+        "delta": null
+      },
+      {
+        "team": "LAURENZIANA BASKET",
+        "points": 4,
+        "position": 6,
+        "delta": null
+      },
+      {
+        "team": "FRECCIA AZZURRA FI BASKET",
+        "points": 2,
+        "position": 7,
+        "delta": null
+      },
+      {
+        "team": "PALLACANESTRO LIBERI E FORTI",
+        "points": 0,
+        "position": 8,
+        "delta": null
+      }
+    ],
+    "H": [
+      {
+        "team": "A.S. DIL. CUS FIRENZE",
+        "points": 12,
+        "position": 1,
+        "delta": null
+      },
+      {
+        "team": "S.S. VIRTUS CERTALDO",
+        "points": 12,
+        "position": 2,
+        "delta": null
+      },
+      {
+        "team": "BASKET SAN CASCIANO",
+        "points": 10,
+        "position": 3,
+        "delta": null
+      },
+      {
+        "team": "POGGIBONSI BASKET",
+        "points": 6,
+        "position": 4,
+        "delta": null
+      },
+      {
+        "team": "COSTONE SIENA FIDES 1904",
+        "points": 6,
+        "position": 5,
+        "delta": null
+      },
+      {
+        "team": "PALL. MAGINOT SIENA",
+        "points": 4,
+        "position": 6,
+        "delta": null
+      },
+      {
+        "team": "FLORENCE BASKET - VIOLA",
+        "points": 4,
+        "position": 7,
+        "delta": null
+      },
+      {
+        "team": "MENS SANA BASKETBALL",
+        "points": 2,
+        "position": 8,
+        "delta": null
+      }
+    ],
+    "I": [
+      {
+        "team": "BCC V.NO FIORENTINO REGGELLO",
+        "points": 12,
+        "position": 1,
+        "delta": null
+      },
+      {
+        "team": "TERRANUOVA BASKET",
+        "points": 10,
+        "position": 2,
+        "delta": null
+      },
+      {
+        "team": "C.S. PALLACANESTRO POPPI",
+        "points": 6,
+        "position": 3,
+        "delta": null
+      },
+      {
+        "team": "ARNOPLAST S.R.L. MINIB. ARNO",
+        "points": 6,
+        "position": 4,
+        "delta": null
+      },
+      {
+        "team": "CMB VALDARNO",
+        "points": 2,
+        "position": 5,
+        "delta": null
+      },
+      {
+        "team": "SYNERGY BASKET VALDARNO",
+        "points": 2,
+        "position": 6,
+        "delta": null
+      },
+      {
+        "team": "SCUOLA BASKET AREZZO",
+        "points": 2,
+        "position": 7,
+        "delta": null
+      }
+    ]
+  },
+  "stamps": {
+    "A": "2026-12-21T16:34:48+00:00",
+    "B": "2026-12-21T16:34:48+00:00",
+    "C": "2026-12-21T16:34:48+00:00",
+    "D": "2026-12-21T16:34:48+00:00",
+    "E": "2026-12-21T16:34:48+00:00",
+    "F": "2026-12-21T16:34:48+00:00",
+    "G": "2026-12-21T16:34:48+00:00",
+    "H": "2026-12-21T16:34:48+00:00",
+    "I": "2026-12-21T16:34:48+00:00"
+  },
+  "status": {
+    "A": {
+      "ok": true,
+      "checked": "2026-12-21T16:34:48+00:00"
+    },
+    "B": {
+      "ok": true,
+      "checked": "2026-12-21T16:34:48+00:00"
+    },
+    "C": {
+      "ok": true,
+      "checked": "2026-12-21T16:34:48+00:00"
+    },
+    "D": {
+      "ok": true,
+      "checked": "2026-12-21T16:34:48+00:00"
+    },
+    "E": {
+      "ok": true,
+      "checked": "2026-12-21T16:34:48+00:00"
+    },
+    "F": {
+      "ok": true,
+      "checked": "2026-12-21T16:34:48+00:00"
+    },
+    "G": {
+      "ok": true,
+      "checked": "2026-12-21T16:34:48+00:00"
+    },
+    "H": {
+      "ok": true,
+      "checked": "2026-12-21T16:34:48+00:00"
+    },
+    "I": {
+      "ok": true,
+      "checked": "2026-12-21T16:34:48+00:00"
+    }
+  },
+  "phase": {
+    "T1": [
+      {
+        "slot": "1A",
+        "team": "BASKET DONORATICO"
+      },
+      {
+        "slot": "2F",
+        "team": "DANY BASKET QUARRATA"
+      },
+      {
+        "slot": "3E",
+        "team": "PALL. PRATO DRAGONS BLU"
+      },
+      {
+        "slot": "4D",
+        "team": "LBL BIANCA"
+      },
+      {
+        "slot": "1G",
+        "team": "ENIC PINO BASKET FIRENZE"
+      },
+      {
+        "slot": "4H",
+        "team": "POGGIBONSI BASKET"
+      }
+    ],
+    "T2": [
+      {
+        "slot": "1B",
+        "team": "GRUPPO GRANCHI VOLTERRA"
+      },
+      {
+        "slot": "2A",
+        "team": "BASKET SAN VINCENZO"
+      },
+      {
+        "slot": "3F",
+        "team": "UNION BASKET CAMPI"
+      },
+      {
+        "slot": "4E",
+        "team": "PALL. ENDAS PISTOIA"
+      },
+      {
+        "slot": "3I",
+        "team": "C.S. PALLACANESTRO POPPI"
+      },
+      {
+        "slot": "2G",
+        "team": "FIRENZE 2"
+      }
+    ],
+    "T3": [
+      {
+        "slot": "1C",
+        "team": "GMV BASKET - VERDE"
+      },
+      {
+        "slot": "2B",
+        "team": "FORTEZZA BASKET LIVORNO"
+      },
+      {
+        "slot": "3A",
+        "team": "ARGENTARIO BASKET"
+      },
+      {
+        "slot": "4F",
+        "team": "C. MINIBASKET VALBISENZIO"
+      },
+      {
+        "slot": "3G",
+        "team": "BALONCESTO BK FIRENZE"
+      },
+      {
+        "slot": "2H",
+        "team": "S.S. VIRTUS CERTALDO"
+      }
+    ],
+    "T4": [
+      {
+        "slot": "1D",
+        "team": "S.C. VELA BASKET"
+      },
+      {
+        "slot": "2C",
+        "team": "ETRUSCA BASKET"
+      },
+      {
+        "slot": "3B",
+        "team": "BAIA DEL MARINAIO SEI ROSE"
+      },
+      {
+        "slot": "4A",
+        "team": "C-MOBILE BASKET CECINA"
+      },
+      {
+        "slot": "1I",
+        "team": "BCC V.NO FIORENTINO REGGELLO"
+      },
+      {
+        "slot": "4G",
+        "team": "FLORENCE BASKET - BIANCO"
+      }
+    ],
+    "T5": [
+      {
+        "slot": "1E",
+        "team": "BOTTEGONE BASKET JUNIOR"
+      },
+      {
+        "slot": "2D",
+        "team": "POL. PONTREMOLESE"
+      },
+      {
+        "slot": "3C",
+        "team": "DREAM BASKET PISA"
+      },
+      {
+        "slot": "4B",
+        "team": "T.C.E. ENERGIE U.S. LIVORNO"
+      },
+      {
+        "slot": "1H",
+        "team": "A.S. DIL. CUS FIRENZE"
+      },
+      {
+        "slot": "4I",
+        "team": "ARNOPLAST S.R.L. MINIB. ARNO"
+      }
+    ],
+    "T6": [
+      {
+        "slot": "1F",
+        "team": "MUGELLO BASKET"
+      },
+      {
+        "slot": "2E",
+        "team": "BASKET MASSA E COZZILE"
+      },
+      {
+        "slot": "3D",
+        "team": "PALL. MASSA"
+      },
+      {
+        "slot": "4C",
+        "team": "JUVE PONTEDERA"
+      },
+      {
+        "slot": "3H",
+        "team": "BASKET SAN CASCIANO"
+      },
+      {
+        "slot": "2I",
+        "team": "TERRANUOVA BASKET"
+      }
+    ]
+  },
+  "urls": {
+    "A": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85732",
+    "B": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85733",
+    "C": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85734",
+    "D": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85735",
+    "E": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85736",
+    "F": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85737",
+    "G": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85738",
+    "H": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85739",
+    "I": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85740"
+  }
+}
