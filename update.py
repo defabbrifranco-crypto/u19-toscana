@@ -1,9 +1,10 @@
 """Raccoglie le classifiche pubbliche FIP per il sito statico."""
-import json,re
+import json,re,subprocess
 from pathlib import Path
 from datetime import datetime, timezone
 from concurrent.futures import ThreadPoolExecutor
 import requests
+from forecast import forecast, RULES
 from bs4 import BeautifulSoup
 BASE='https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone='
 URLS={g:BASE+str(85732+i) for i,g in enumerate('ABCDEFGHI')}
@@ -28,10 +29,16 @@ def fetch(item):
  try:
   r=requests.get(url,timeout=22)
   r.raise_for_status()
-  return g,parse(r.text)
+  rows=parse(r.text)
+  try:
+   model=forecast(g,r.text,url,rows,FORMULA)
+  except (OSError,ValueError,TypeError,requests.RequestException,RuntimeError,subprocess.SubprocessError) as e:
+   print(f"{g} previsioni non disponibili: {e}",flush=True)
+   model=None
+  return g,rows,model
  except (requests.RequestException,ValueError) as e:
   print(f"{g}: {type(e).__name__}",flush=True)
-  return g,None
+  return g,None,None
 
 def run():
  d=json.loads(p.read_text()) if p.exists() else {}
@@ -40,13 +47,15 @@ def run():
  status=d.get("status",{})
  now=datetime.now(timezone.utc).isoformat(timespec="seconds")
  fresh=0
+ forecasts={}
  with ThreadPoolExecutor(3) as pool:
-  for g,rows in pool.map(fetch,URLS.items()):
+  for g,rows,model in pool.map(fetch,URLS.items()):
    if rows is None:
     status[g]={"ok":False,"error":"Fonte FIP non disponibile; ultimi dati salvati."}
     groups.setdefault(g,[])
     continue
    fresh+=1
+   if model is not None: forecasts[g]=model
    old=groups.get(g,[])
    if rows!=[{k:r[k] for k in ("team","points","position")} for r in old]:
     prev={r["team"]:r["position"] for r in old}
@@ -59,7 +68,7 @@ def run():
  slots={str(r["position"])+g:r["team"] for g,rows in groups.items() for r in rows}
  phase={f"T{i+1}":[{"slot":s,"team":slots.get(s)} for s in f.split()] for i,f in enumerate(FORMULA)}
  tmp=p.with_suffix(".tmp")
- tmp.write_text(json.dumps(dict(groups=groups,stamps=stamps,status=status,phase=phase,urls=URLS),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+ tmp.write_text(json.dumps(dict(groups=groups,stamps=stamps,status=status,phase=phase,urls=URLS,forecast=forecasts,rules=RULES),ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
  tmp.replace(p)
  print(f"{fresh}/9 gironi acquisiti",flush=True)
 
