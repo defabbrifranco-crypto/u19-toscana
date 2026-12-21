@@ -86,7 +86,10 @@ def simulate(group,rows,games,official,formula,runs=12000):
         gp[h]+=1;gp[a]+=1
         winner,loser=(h,a) if outcome else (a,h)
         wins[winner]+=1;direct[winner][loser]+=1
-        change=30*(outcome-prob(h,a))
+        # Il margine modula l'aggiornamento; il limite evita che un singolo
+        # risultato molto largo domini il punteggio della squadra.
+        margin_factor=min(1.65,max(.65,(abs(score[0]-score[1])/12)**.5))
+        change=30*margin_factor*(outcome-prob(h,a))
         elo[h]+=change;elo[a]-=change
     # Il PDF può recepire alcuni punteggi prima della classifica.
     # Ammettili solo se il surplus di vittorie/sconfitte è spiegabile
