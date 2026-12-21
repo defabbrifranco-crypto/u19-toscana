@@ -1,8 +1,11 @@
 name: Aggiorna e pubblica il tracker
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [docs/index.html]
   schedule:
-    - cron: '13,43 * * * *'
+    - cron: '13 16 * * *'
 concurrency:
   group: tracker-pages
   cancel-in-progress: false
@@ -18,12 +21,30 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Controlla la cadenza
+        id: cadence
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          day=$(( ($(date -u +%s) - $(date -u -d '2026-12-21' +%s)) / 86400 ))
+          refresh=false
+          publish=false
+          case "$EVENT" in
+            push) publish=true ;;
+            workflow_dispatch) refresh=true; publish=true ;;
+            schedule) if (( day % 3 == 0 )); then refresh=true; publish=true; fi ;;
+          esac
+          printf 'refresh=%s\npublish=%s\n' "$refresh" "$publish" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v5
+        if: steps.cadence.outputs.publish == 'true'
       - uses: actions/setup-python@v6
+        if: steps.cadence.outputs.refresh == 'true'
         with:
           python-version: '3.12'
-      - run: pip install -r requirements.txt
+      - if: steps.cadence.outputs.refresh == 'true'
+        run: pip install -r requirements.txt
       - name: Leggi e salva le classifiche FIP
+        if: steps.cadence.outputs.refresh == 'true'
         run: |
           python update.py
           git config user.name "github-actions[bot]"
@@ -34,8 +55,11 @@ jobs:
             git push
           fi
       - uses: actions/configure-pages@v5
+        if: steps.cadence.outputs.publish == 'true'
       - uses: actions/upload-pages-artifact@v4
+        if: steps.cadence.outputs.publish == 'true'
         with:
           path: docs
       - uses: actions/deploy-pages@v4
+        if: steps.cadence.outputs.publish == 'true'
         id: deployment
