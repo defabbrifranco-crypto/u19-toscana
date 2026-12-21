@@ -429,39 +429,39 @@
   "status": {
     "A": {
       "ok": true,
-      "checked": "2026-12-21T17:20:52+00:00"
+      "checked": "2026-12-21T17:36:06+00:00"
     },
     "B": {
       "ok": true,
-      "checked": "2026-12-21T17:20:52+00:00"
+      "checked": "2026-12-21T17:36:06+00:00"
     },
     "C": {
       "ok": true,
-      "checked": "2026-12-21T17:20:52+00:00"
+      "checked": "2026-12-21T17:36:06+00:00"
     },
     "D": {
       "ok": true,
-      "checked": "2026-12-21T17:20:52+00:00"
+      "checked": "2026-12-21T17:36:06+00:00"
     },
     "E": {
       "ok": true,
-      "checked": "2026-12-21T17:20:52+00:00"
+      "checked": "2026-12-21T17:36:06+00:00"
     },
     "F": {
       "ok": true,
-      "checked": "2026-12-21T17:20:52+00:00"
+      "checked": "2026-12-21T17:36:06+00:00"
     },
     "G": {
       "ok": true,
-      "checked": "2026-12-21T17:20:52+00:00"
+      "checked": "2026-12-21T17:36:06+00:00"
     },
     "H": {
       "ok": true,
-      "checked": "2026-12-21T17:20:52+00:00"
+      "checked": "2026-12-21T17:36:06+00:00"
     },
     "I": {
       "ok": true,
-      "checked": "2026-12-21T17:20:52+00:00"
+      "checked": "2026-12-21T17:36:06+00:00"
     }
   },
   "phase": {
@@ -732,6 +732,302 @@
           }
         }
       ],
+      "impacts": [
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "FOLLONICA BASKET",
+          "home_win": [
+            8392,
+            8391,
+            1665
+          ],
+          "away_win": [
+            3608,
+            3535,
+            1391
+          ]
+        },
+        {
+          "home": "BASKET DONORATICO",
+          "away": "C-MOBILE BASKET CECINA",
+          "home_win": [
+            8439,
+            8439,
+            6229
+          ],
+          "away_win": [
+            3561,
+            3557,
+            3129
+          ]
+        },
+        {
+          "home": "VALDICORNIA BASKET",
+          "away": "ARGENTARIO BASKET",
+          "home_win": [
+            5720,
+            469,
+            4951
+          ],
+          "away_win": [
+            6280,
+            110,
+            6067
+          ]
+        },
+        {
+          "home": "FOLLONICA BASKET",
+          "away": "VALDICORNIA BASKET",
+          "home_win": [
+            7725,
+            2497,
+            101
+          ],
+          "away_win": [
+            4275,
+            559,
+            478
+          ]
+        },
+        {
+          "home": "ARGENTARIO BASKET",
+          "away": "BASKET DONORATICO",
+          "home_win": [
+            5093,
+            4907,
+            5089
+          ],
+          "away_win": [
+            6907,
+            6111,
+            6907
+          ]
+        },
+        {
+          "home": "PALL. GROSSETO TEAM 90",
+          "away": "BASKET SAN VINCENZO",
+          "home_win": [
+            4107,
+            52,
+            4047
+          ],
+          "away_win": [
+            7893,
+            15,
+            7879
+          ]
+        },
+        {
+          "home": "BASKET DONORATICO",
+          "away": "PALL. GROSSETO TEAM 90",
+          "home_win": [
+            9691,
+            9691,
+            25
+          ],
+          "away_win": [
+            2309,
+            2305,
+            42
+          ]
+        },
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "ARGENTARIO BASKET",
+          "home_win": [
+            8076,
+            8070,
+            7212
+          ],
+          "away_win": [
+            3924,
+            3856,
+            3806
+          ]
+        },
+        {
+          "home": "C-MOBILE BASKET CECINA",
+          "away": "FOLLONICA BASKET",
+          "home_win": [
+            7508,
+            6956,
+            754
+          ],
+          "away_win": [
+            4492,
+            2402,
+            2302
+          ]
+        },
+        {
+          "home": "PALL. GROSSETO TEAM 90",
+          "away": "FOLLONICA BASKET",
+          "home_win": [
+            5694,
+            62,
+            937
+          ],
+          "away_win": [
+            6306,
+            5,
+            2119
+          ]
+        },
+        {
+          "home": "ARGENTARIO BASKET",
+          "away": "C-MOBILE BASKET CECINA",
+          "home_win": [
+            6779,
+            6662,
+            4730
+          ],
+          "away_win": [
+            5221,
+            4356,
+            4628
+          ]
+        },
+        {
+          "home": "BASKET DONORATICO",
+          "away": "VALDICORNIA BASKET",
+          "home_win": [
+            9505,
+            9505,
+            310
+          ],
+          "away_win": [
+            2495,
+            2491,
+            269
+          ]
+        },
+        {
+          "home": "FOLLONICA BASKET",
+          "away": "ARGENTARIO BASKET",
+          "home_win": [
+            6577,
+            2366,
+            5649
+          ],
+          "away_win": [
+            5423,
+            690,
+            5369
+          ]
+        },
+        {
+          "home": "C-MOBILE BASKET CECINA",
+          "away": "PALL. GROSSETO TEAM 90",
+          "home_win": [
+            8498,
+            7049,
+            3
+          ],
+          "away_win": [
+            3502,
+            2309,
+            64
+          ]
+        },
+        {
+          "home": "VALDICORNIA BASKET",
+          "away": "BASKET SAN VINCENZO",
+          "home_win": [
+            4460,
+            383,
+            4400
+          ],
+          "away_win": [
+            7540,
+            196,
+            7526
+          ]
+        },
+        {
+          "home": "C-MOBILE BASKET CECINA",
+          "away": "BASKET SAN VINCENZO",
+          "home_win": [
+            5989,
+            5152,
+            5917
+          ],
+          "away_win": [
+            6011,
+            4206,
+            6009
+          ]
+        },
+        {
+          "home": "PALL. GROSSETO TEAM 90",
+          "away": "VALDICORNIA BASKET",
+          "home_win": [
+            6570,
+            65,
+            131
+          ],
+          "away_win": [
+            5430,
+            2,
+            448
+          ]
+        },
+        {
+          "home": "FOLLONICA BASKET",
+          "away": "BASKET DONORATICO",
+          "home_win": [
+            4769,
+            1704,
+            4765
+          ],
+          "away_win": [
+            7231,
+            1352,
+            7231
+          ]
+        },
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "BASKET DONORATICO",
+          "home_win": [
+            6433,
+            6425,
+            6429
+          ],
+          "away_win": [
+            5567,
+            5501,
+            5567
+          ]
+        },
+        {
+          "home": "VALDICORNIA BASKET",
+          "away": "C-MOBILE BASKET CECINA",
+          "home_win": [
+            5512,
+            541,
+            3718
+          ],
+          "away_win": [
+            6488,
+            38,
+            5640
+          ]
+        },
+        {
+          "home": "ARGENTARIO BASKET",
+          "away": "PALL. GROSSETO TEAM 90",
+          "home_win": [
+            8392,
+            7945,
+            9
+          ],
+          "away_win": [
+            3608,
+            3073,
+            58
+          ]
+        }
+      ],
       "upcoming": [
         {
           "home": "BASKET SAN VINCENZO",
@@ -855,6 +1151,302 @@
             "T4": 0.2,
             "T5": 1.4
           }
+        }
+      ],
+      "impacts": [
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "GMV BASKET - BIANCA",
+          "home_win": [
+            7988,
+            1480,
+            41
+          ],
+          "away_win": [
+            4012,
+            301,
+            147
+          ]
+        },
+        {
+          "home": "BAIA DEL MARINAIO SEI ROSE",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "home_win": [
+            5725,
+            5645,
+            5722
+          ],
+          "away_win": [
+            6275,
+            5894,
+            6275
+          ]
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "GMV BASKET - BIANCA",
+          "home_win": [
+            8749,
+            7789,
+            16
+          ],
+          "away_win": [
+            3251,
+            2325,
+            172
+          ]
+        },
+        {
+          "home": "GRUPPO GRANCHI VOLTERRA",
+          "away": "FORTEZZA BASKET LIVORNO",
+          "home_win": [
+            6902,
+            6902,
+            6894
+          ],
+          "away_win": [
+            5098,
+            5095,
+            5098
+          ]
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "BAIA DEL MARINAIO SEI ROSE",
+          "home_win": [
+            5566,
+            1278,
+            5132
+          ],
+          "away_win": [
+            6434,
+            503,
+            6407
+          ]
+        },
+        {
+          "home": "G.S. PALL. VALDERA",
+          "away": "T.C.E. ENERGIE U.S. LIVORNO",
+          "home_win": [
+            5648,
+            378,
+            4326
+          ],
+          "away_win": [
+            6352,
+            11,
+            5788
+          ]
+        },
+        {
+          "home": "GMV BASKET - BIANCA",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "home_win": [
+            3465,
+            97,
+            3463
+          ],
+          "away_win": [
+            8535,
+            91,
+            8534
+          ]
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "LIBERTAS LIVORNO 1947",
+          "home_win": [
+            7855,
+            7442,
+            374
+          ],
+          "away_win": [
+            4145,
+            2672,
+            1407
+          ]
+        },
+        {
+          "home": "BAIA DEL MARINAIO SEI ROSE",
+          "away": "G.S. PALL. VALDERA",
+          "home_win": [
+            8571,
+            8406,
+            108
+          ],
+          "away_win": [
+            3429,
+            3133,
+            281
+          ]
+        },
+        {
+          "home": "G.S. PALL. VALDERA",
+          "away": "GMV BASKET - BIANCA",
+          "home_win": [
+            7490,
+            365,
+            36
+          ],
+          "away_win": [
+            4510,
+            24,
+            152
+          ]
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "home_win": [
+            4419,
+            989,
+            4416
+          ],
+          "away_win": [
+            7581,
+            792,
+            7581
+          ]
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "FORTEZZA BASKET LIVORNO",
+          "home_win": [
+            5456,
+            4961,
+            5448
+          ],
+          "away_win": [
+            6544,
+            5153,
+            6544
+          ]
+        },
+        {
+          "home": "GRUPPO GRANCHI VOLTERRA",
+          "away": "G.S. PALL. VALDERA",
+          "home_win": [
+            9404,
+            9404,
+            193
+          ],
+          "away_win": [
+            2596,
+            2593,
+            196
+          ]
+        },
+        {
+          "home": "GMV BASKET - BIANCA",
+          "away": "LIBERTAS LIVORNO 1947",
+          "home_win": [
+            5747,
+            166,
+            472
+          ],
+          "away_win": [
+            6253,
+            22,
+            1309
+          ]
+        },
+        {
+          "home": "FORTEZZA BASKET LIVORNO",
+          "away": "BAIA DEL MARINAIO SEI ROSE",
+          "home_win": [
+            8073,
+            8073,
+            7657
+          ],
+          "away_win": [
+            3927,
+            3919,
+            3882
+          ]
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "FORTEZZA BASKET LIVORNO",
+          "home_win": [
+            4560,
+            1011,
+            4552
+          ],
+          "away_win": [
+            7440,
+            770,
+            7440
+          ]
+        },
+        {
+          "home": "GMV BASKET - BIANCA",
+          "away": "BAIA DEL MARINAIO SEI ROSE",
+          "home_win": [
+            4758,
+            147,
+            4424
+          ],
+          "away_win": [
+            7242,
+            41,
+            7115
+          ]
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "home_win": [
+            5452,
+            4968,
+            5449
+          ],
+          "away_win": [
+            6548,
+            5146,
+            6548
+          ]
+        },
+        {
+          "home": "G.S. PALL. VALDERA",
+          "away": "LIBERTAS LIVORNO 1947",
+          "home_win": [
+            6526,
+            367,
+            539
+          ],
+          "away_win": [
+            5474,
+            22,
+            1242
+          ]
+        },
+        {
+          "home": "FORTEZZA BASKET LIVORNO",
+          "away": "GMV BASKET - BIANCA",
+          "home_win": [
+            9897,
+            9897,
+            99
+          ],
+          "away_win": [
+            2103,
+            2095,
+            89
+          ]
+        },
+        {
+          "home": "BAIA DEL MARINAIO SEI ROSE",
+          "away": "T.C.E. ENERGIE U.S. LIVORNO",
+          "home_win": [
+            7321,
+            7254,
+            5766
+          ],
+          "away_win": [
+            4679,
+            4285,
+            4348
+          ]
         }
       ],
       "upcoming": [
@@ -982,6 +1574,260 @@
           }
         }
       ],
+      "impacts": [
+        {
+          "home": "ETRUSCA BASKET",
+          "away": "DREAM BASKET PISA",
+          "home_win": [
+            7366,
+            7363,
+            7318
+          ],
+          "away_win": [
+            4634,
+            4598,
+            4631
+          ]
+        },
+        {
+          "home": "JUVE PONTEDERA",
+          "away": "POL. BASKET CERRETESE",
+          "home_win": [
+            7670,
+            6331,
+            11
+          ],
+          "away_win": [
+            4330,
+            2528,
+            396
+          ]
+        },
+        {
+          "home": "FOLGORE FUCECCHIO VERDE",
+          "away": "NUOVO BASKET ALTOPASCIO",
+          "home_win": [
+            7487,
+            1860,
+            80
+          ],
+          "away_win": [
+            4513,
+            322,
+            562
+          ]
+        },
+        {
+          "home": "DREAM BASKET PISA",
+          "away": "FOLGORE FUCECCHIO VERDE",
+          "home_win": [
+            8090,
+            8090,
+            1093
+          ],
+          "away_win": [
+            3910,
+            3859,
+            1089
+          ]
+        },
+        {
+          "home": "GMV BASKET - VERDE",
+          "away": "JUVE PONTEDERA",
+          "home_win": [
+            9022,
+            9022,
+            6306
+          ],
+          "away_win": [
+            2978,
+            2978,
+            2553
+          ]
+        },
+        {
+          "home": "NUOVO BASKET ALTOPASCIO",
+          "away": "ETRUSCA BASKET",
+          "home_win": [
+            4706,
+            455,
+            4670
+          ],
+          "away_win": [
+            7294,
+            187,
+            7291
+          ]
+        },
+        {
+          "home": "NUOVO BASKET ALTOPASCIO",
+          "away": "POL. BASKET CERRETESE",
+          "home_win": [
+            6418,
+            555,
+            55
+          ],
+          "away_win": [
+            5582,
+            87,
+            352
+          ]
+        },
+        {
+          "home": "ETRUSCA BASKET",
+          "away": "JUVE PONTEDERA",
+          "home_win": [
+            7986,
+            7986,
+            5446
+          ],
+          "away_win": [
+            4014,
+            3975,
+            3413
+          ]
+        },
+        {
+          "home": "FOLGORE FUCECCHIO VERDE",
+          "away": "GMV BASKET - VERDE",
+          "home_win": [
+            3954,
+            1131,
+            3954
+          ],
+          "away_win": [
+            8046,
+            1051,
+            8046
+          ]
+        },
+        {
+          "home": "POL. BASKET CERRETESE",
+          "away": "DREAM BASKET PISA",
+          "home_win": [
+            5508,
+            336,
+            5463
+          ],
+          "away_win": [
+            6492,
+            71,
+            6486
+          ]
+        },
+        {
+          "home": "JUVE PONTEDERA",
+          "away": "FOLGORE FUCECCHIO VERDE",
+          "home_win": [
+            7564,
+            6805,
+            251
+          ],
+          "away_win": [
+            4436,
+            2054,
+            1931
+          ]
+        },
+        {
+          "home": "GMV BASKET - VERDE",
+          "away": "ETRUSCA BASKET",
+          "home_win": [
+            8244,
+            8244,
+            8207
+          ],
+          "away_win": [
+            3756,
+            3756,
+            3754
+          ]
+        },
+        {
+          "home": "ETRUSCA BASKET",
+          "away": "POL. BASKET CERRETESE",
+          "home_win": [
+            8557,
+            8549,
+            148
+          ],
+          "away_win": [
+            3443,
+            3412,
+            259
+          ]
+        },
+        {
+          "home": "GMV BASKET - VERDE",
+          "away": "DREAM BASKET PISA",
+          "home_win": [
+            8528,
+            8528,
+            8478
+          ],
+          "away_win": [
+            3472,
+            3472,
+            3471
+          ]
+        },
+        {
+          "home": "NUOVO BASKET ALTOPASCIO",
+          "away": "JUVE PONTEDERA",
+          "home_win": [
+            5767,
+            632,
+            3492
+          ],
+          "away_win": [
+            6233,
+            10,
+            5367
+          ]
+        },
+        {
+          "home": "FOLGORE FUCECCHIO VERDE",
+          "away": "ETRUSCA BASKET",
+          "home_win": [
+            5201,
+            1377,
+            5162
+          ],
+          "away_win": [
+            6799,
+            805,
+            6799
+          ]
+        },
+        {
+          "home": "POL. BASKET CERRETESE",
+          "away": "GMV BASKET - VERDE",
+          "home_win": [
+            3892,
+            286,
+            3892
+          ],
+          "away_win": [
+            8108,
+            121,
+            8108
+          ]
+        },
+        {
+          "home": "DREAM BASKET PISA",
+          "away": "NUOVO BASKET ALTOPASCIO",
+          "home_win": [
+            8525,
+            8519,
+            288
+          ],
+          "away_win": [
+            3475,
+            3430,
+            354
+          ]
+        }
+      ],
       "upcoming": [
         {
           "home": "JUVE PONTEDERA",
@@ -1107,6 +1953,302 @@
           }
         }
       ],
+      "impacts": [
+        {
+          "home": "BCL LUCCA",
+          "away": "PALL. AUDAX CARRARA",
+          "home_win": [
+            6031,
+            23,
+            23
+          ],
+          "away_win": [
+            5969,
+            2,
+            132
+          ]
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "S.C. VELA BASKET",
+          "home_win": [
+            5877,
+            4319,
+            5855
+          ],
+          "away_win": [
+            6123,
+            3432,
+            6123
+          ]
+        },
+        {
+          "home": "LBL BIANCA",
+          "away": "PALL. MASSA",
+          "home_win": [
+            6309,
+            4044,
+            5143
+          ],
+          "away_win": [
+            5691,
+            2097,
+            5605
+          ]
+        },
+        {
+          "home": "PALL. MASSA",
+          "away": "BCL LUCCA",
+          "home_win": [
+            9223,
+            8531,
+            6
+          ],
+          "away_win": [
+            2777,
+            2217,
+            19
+          ]
+        },
+        {
+          "home": "POL. PONTREMOLESE",
+          "away": "LUDEC 91",
+          "home_win": [
+            7718,
+            7615,
+            4230
+          ],
+          "away_win": [
+            4282,
+            3587,
+            3521
+          ]
+        },
+        {
+          "home": "S.C. VELA BASKET",
+          "away": "PALL. AUDAX CARRARA",
+          "home_win": [
+            9099,
+            9093,
+            60
+          ],
+          "away_win": [
+            2901,
+            2885,
+            95
+          ]
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "PALL. AUDAX CARRARA",
+          "home_win": [
+            8179,
+            5827,
+            18
+          ],
+          "away_win": [
+            3821,
+            1924,
+            137
+          ]
+        },
+        {
+          "home": "S.C. VELA BASKET",
+          "away": "LBL BIANCA",
+          "home_win": [
+            8169,
+            8169,
+            3637
+          ],
+          "away_win": [
+            3831,
+            3809,
+            2504
+          ]
+        },
+        {
+          "home": "PALL. MASSA",
+          "away": "POL. PONTREMOLESE",
+          "home_win": [
+            6572,
+            6271,
+            5843
+          ],
+          "away_win": [
+            5428,
+            4477,
+            5359
+          ]
+        },
+        {
+          "home": "BCL LUCCA",
+          "away": "S.C. VELA BASKET",
+          "home_win": [
+            3618,
+            22,
+            3598
+          ],
+          "away_win": [
+            8382,
+            3,
+            8380
+          ]
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "LBL BIANCA",
+          "home_win": [
+            7055,
+            5848,
+            2255
+          ],
+          "away_win": [
+            4945,
+            1903,
+            3886
+          ]
+        },
+        {
+          "home": "PALL. AUDAX CARRARA",
+          "away": "PALL. MASSA",
+          "home_win": [
+            5245,
+            134,
+            4380
+          ],
+          "away_win": [
+            6755,
+            21,
+            6368
+          ]
+        },
+        {
+          "home": "S.C. VELA BASKET",
+          "away": "POL. PONTREMOLESE",
+          "home_win": [
+            7268,
+            7267,
+            6627
+          ],
+          "away_win": [
+            4732,
+            4711,
+            4575
+          ]
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "BCL LUCCA",
+          "home_win": [
+            8775,
+            6146,
+            3
+          ],
+          "away_win": [
+            3225,
+            1605,
+            22
+          ]
+        },
+        {
+          "home": "PALL. AUDAX CARRARA",
+          "away": "LBL BIANCA",
+          "home_win": [
+            5800,
+            149,
+            2257
+          ],
+          "away_win": [
+            6200,
+            6,
+            3884
+          ]
+        },
+        {
+          "home": "PALL. MASSA",
+          "away": "S.C. VELA BASKET",
+          "home_win": [
+            6198,
+            5841,
+            6176
+          ],
+          "away_win": [
+            5802,
+            4907,
+            5802
+          ]
+        },
+        {
+          "home": "POL. PONTREMOLESE",
+          "away": "PALL. AUDAX CARRARA",
+          "home_win": [
+            8822,
+            8405,
+            57
+          ],
+          "away_win": [
+            3178,
+            2797,
+            98
+          ]
+        },
+        {
+          "home": "BCL LUCCA",
+          "away": "LBL BIANCA",
+          "home_win": [
+            4997,
+            25,
+            1858
+          ],
+          "away_win": [
+            7003,
+            0,
+            4283
+          ]
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "PALL. MASSA",
+          "home_win": [
+            6451,
+            4992,
+            5311
+          ],
+          "away_win": [
+            5549,
+            2759,
+            5437
+          ]
+        },
+        {
+          "home": "PALL. AUDAX CARRARA",
+          "away": "BCL LUCCA",
+          "home_win": [
+            7803,
+            140,
+            4
+          ],
+          "away_win": [
+            4197,
+            15,
+            21
+          ]
+        },
+        {
+          "home": "LBL BIANCA",
+          "away": "POL. PONTREMOLESE",
+          "home_win": [
+            5964,
+            3812,
+            5197
+          ],
+          "away_win": [
+            6036,
+            2329,
+            6005
+          ]
+        }
+      ],
       "upcoming": [
         {
           "home": "LBL BIANCA",
@@ -1230,6 +2372,288 @@
             "T1": 0.1,
             "T2": 0.2
           }
+        }
+      ],
+      "impacts": [
+        {
+          "home": "PALL. ENDAS PISTOIA",
+          "away": "BASKET MASSA E COZZILE",
+          "home_win": [
+            6140,
+            4728,
+            4976
+          ],
+          "away_win": [
+            5860,
+            2938,
+            5695
+          ]
+        },
+        {
+          "home": "BOTTEGONE BASKET JUNIOR",
+          "away": "MONTECATINI BASKET JUNIOR",
+          "home_win": [
+            10019,
+            10018,
+            11
+          ],
+          "away_win": [
+            1981,
+            1976,
+            18
+          ]
+        },
+        {
+          "home": "MONTECATINI BASKET JUNIOR",
+          "away": "PALL. ENDAS PISTOIA",
+          "home_win": [
+            5187,
+            28,
+            2698
+          ],
+          "away_win": [
+            6813,
+            1,
+            4968
+          ]
+        },
+        {
+          "home": "CESTISTICA AUDACE PESCIA",
+          "away": "PALL. PRATO DRAGONS BLU",
+          "home_win": [
+            5794,
+            2432,
+            5503
+          ],
+          "away_win": [
+            6206,
+            1232,
+            6200
+          ]
+        },
+        {
+          "home": "LBL ROSSA",
+          "away": "BOTTEGONE BASKET JUNIOR",
+          "home_win": [
+            4687,
+            1339,
+            4681
+          ],
+          "away_win": [
+            7313,
+            934,
+            7313
+          ]
+        },
+        {
+          "home": "PALL. PRATO DRAGONS BLU",
+          "away": "BASKET MASSA E COZZILE",
+          "home_win": [
+            7176,
+            7142,
+            6030
+          ],
+          "away_win": [
+            4824,
+            4561,
+            4641
+          ]
+        },
+        {
+          "home": "PALL. ENDAS PISTOIA",
+          "away": "BOTTEGONE BASKET JUNIOR",
+          "home_win": [
+            4741,
+            3619,
+            4735
+          ],
+          "away_win": [
+            7259,
+            4047,
+            7259
+          ]
+        },
+        {
+          "home": "LBL ROSSA",
+          "away": "CESTISTICA AUDACE PESCIA",
+          "home_win": [
+            6871,
+            2015,
+            1257
+          ],
+          "away_win": [
+            5129,
+            258,
+            2407
+          ]
+        },
+        {
+          "home": "BASKET MASSA E COZZILE",
+          "away": "LBL ROSSA",
+          "home_win": [
+            7852,
+            7529,
+            799
+          ],
+          "away_win": [
+            4148,
+            3142,
+            1474
+          ]
+        },
+        {
+          "home": "CESTISTICA AUDACE PESCIA",
+          "away": "PALL. ENDAS PISTOIA",
+          "home_win": [
+            6871,
+            3183,
+            3326
+          ],
+          "away_win": [
+            5129,
+            481,
+            4340
+          ]
+        },
+        {
+          "home": "MONTECATINI BASKET JUNIOR",
+          "away": "PALL. PRATO DRAGONS BLU",
+          "home_win": [
+            4267,
+            26,
+            4080
+          ],
+          "away_win": [
+            7733,
+            3,
+            7623
+          ]
+        },
+        {
+          "home": "PALL. PRATO DRAGONS BLU",
+          "away": "BOTTEGONE BASKET JUNIOR",
+          "home_win": [
+            5877,
+            5832,
+            5871
+          ],
+          "away_win": [
+            6123,
+            5871,
+            6123
+          ]
+        },
+        {
+          "home": "CESTISTICA AUDACE PESCIA",
+          "away": "BASKET MASSA E COZZILE",
+          "home_win": [
+            6090,
+            2650,
+            4973
+          ],
+          "away_win": [
+            5910,
+            1014,
+            5698
+          ]
+        },
+        {
+          "home": "LBL ROSSA",
+          "away": "MONTECATINI BASKET JUNIOR",
+          "home_win": [
+            8392,
+            1966,
+            2
+          ],
+          "away_win": [
+            3608,
+            307,
+            27
+          ]
+        },
+        {
+          "home": "MONTECATINI BASKET JUNIOR",
+          "away": "BASKET MASSA E COZZILE",
+          "home_win": [
+            4439,
+            23,
+            3634
+          ],
+          "away_win": [
+            7561,
+            6,
+            7037
+          ]
+        },
+        {
+          "home": "PALL. ENDAS PISTOIA",
+          "away": "PALL. PRATO DRAGONS BLU",
+          "home_win": [
+            5989,
+            4477,
+            5701
+          ],
+          "away_win": [
+            6011,
+            3189,
+            6002
+          ]
+        },
+        {
+          "home": "BOTTEGONE BASKET JUNIOR",
+          "away": "CESTISTICA AUDACE PESCIA",
+          "home_win": [
+            8827,
+            8827,
+            2238
+          ],
+          "away_win": [
+            3173,
+            3167,
+            1426
+          ]
+        },
+        {
+          "home": "LBL ROSSA",
+          "away": "PALL. ENDAS PISTOIA",
+          "home_win": [
+            6723,
+            2022,
+            3342
+          ],
+          "away_win": [
+            5277,
+            251,
+            4324
+          ]
+        },
+        {
+          "home": "BASKET MASSA E COZZILE",
+          "away": "BOTTEGONE BASKET JUNIOR",
+          "home_win": [
+            5812,
+            5501,
+            5806
+          ],
+          "away_win": [
+            6188,
+            5170,
+            6188
+          ]
+        },
+        {
+          "home": "CESTISTICA AUDACE PESCIA",
+          "away": "MONTECATINI BASKET JUNIOR",
+          "home_win": [
+            8475,
+            3047,
+            2
+          ],
+          "away_win": [
+            3525,
+            617,
+            27
+          ]
         }
       ],
       "upcoming": [
@@ -1370,6 +2794,358 @@
           }
         }
       ],
+      "impacts": [
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "DIFE LELLA BASKET",
+          "home_win": [
+            8632,
+            7037,
+            1
+          ],
+          "away_win": [
+            3368,
+            2097,
+            24
+          ]
+        },
+        {
+          "home": "PALL. PRATO DRAGONS ROSSA",
+          "away": "UNION BASKET CAMPI",
+          "home_win": [
+            5322,
+            249,
+            5065
+          ],
+          "away_win": [
+            6678,
+            48,
+            6620
+          ]
+        },
+        {
+          "home": "MONTEMURLO BASKET",
+          "away": "DIFE LELLA BASKET",
+          "home_win": [
+            8326,
+            1481,
+            1
+          ],
+          "away_win": [
+            3674,
+            229,
+            24
+          ]
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "C. MINIBASKET VALBISENZIO",
+          "home_win": [
+            8738,
+            8738,
+            6233
+          ],
+          "away_win": [
+            3262,
+            3261,
+            2901
+          ]
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "APD SANTO STEFANO",
+          "home_win": [
+            7444,
+            7157,
+            893
+          ],
+          "away_win": [
+            4556,
+            3453,
+            1647
+          ]
+        },
+        {
+          "home": "DIFE LELLA BASKET",
+          "away": "PALL. PRATO DRAGONS ROSSA",
+          "home_win": [
+            5937,
+            21,
+            40
+          ],
+          "away_win": [
+            6063,
+            4,
+            257
+          ]
+        },
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "MONTEMURLO BASKET",
+          "home_win": [
+            7410,
+            6383,
+            363
+          ],
+          "away_win": [
+            4590,
+            2751,
+            1347
+          ]
+        },
+        {
+          "home": "APD SANTO STEFANO",
+          "away": "UNION BASKET CAMPI",
+          "home_win": [
+            6359,
+            1831,
+            6052
+          ],
+          "away_win": [
+            5641,
+            709,
+            5633
+          ]
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "MUGELLO BASKET",
+          "home_win": [
+            5522,
+            5224,
+            5521
+          ],
+          "away_win": [
+            6478,
+            5386,
+            6478
+          ]
+        },
+        {
+          "home": "PALL. PRATO DRAGONS ROSSA",
+          "away": "C. MINIBASKET VALBISENZIO",
+          "home_win": [
+            6056,
+            275,
+            4066
+          ],
+          "away_win": [
+            5944,
+            22,
+            5068
+          ]
+        },
+        {
+          "home": "UNION BASKET CAMPI",
+          "away": "DIFE LELLA BASKET",
+          "home_win": [
+            9197,
+            9047,
+            5
+          ],
+          "away_win": [
+            2803,
+            2638,
+            20
+          ]
+        },
+        {
+          "home": "MONTEMURLO BASKET",
+          "away": "DANY BASKET QUARRATA",
+          "home_win": [
+            6040,
+            1363,
+            4876
+          ],
+          "away_win": [
+            5960,
+            347,
+            5734
+          ]
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "APD SANTO STEFANO",
+          "home_win": [
+            8742,
+            8741,
+            1424
+          ],
+          "away_win": [
+            3258,
+            3258,
+            1116
+          ]
+        },
+        {
+          "home": "APD SANTO STEFANO",
+          "away": "DIFE LELLA BASKET",
+          "home_win": [
+            8760,
+            2212,
+            1
+          ],
+          "away_win": [
+            3240,
+            328,
+            24
+          ]
+        },
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "UNION BASKET CAMPI",
+          "home_win": [
+            6378,
+            5425,
+            6078
+          ],
+          "away_win": [
+            5622,
+            3709,
+            5607
+          ]
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "MONTEMURLO BASKET",
+          "home_win": [
+            9019,
+            9019,
+            974
+          ],
+          "away_win": [
+            2981,
+            2980,
+            736
+          ]
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "PALL. PRATO DRAGONS ROSSA",
+          "home_win": [
+            8442,
+            7815,
+            78
+          ],
+          "away_win": [
+            3558,
+            2795,
+            219
+          ]
+        },
+        {
+          "home": "DIFE LELLA BASKET",
+          "away": "C. MINIBASKET VALBISENZIO",
+          "home_win": [
+            5034,
+            25,
+            3247
+          ],
+          "away_win": [
+            6966,
+            0,
+            5887
+          ]
+        },
+        {
+          "home": "UNION BASKET CAMPI",
+          "away": "DANY BASKET QUARRATA",
+          "home_win": [
+            7029,
+            6995,
+            5841
+          ],
+          "away_win": [
+            4971,
+            4690,
+            4769
+          ]
+        },
+        {
+          "home": "PALL. PRATO DRAGONS ROSSA",
+          "away": "MUGELLO BASKET",
+          "home_win": [
+            4033,
+            222,
+            4032
+          ],
+          "away_win": [
+            7967,
+            75,
+            7967
+          ]
+        },
+        {
+          "home": "APD SANTO STEFANO",
+          "away": "MONTEMURLO BASKET",
+          "home_win": [
+            7491,
+            2209,
+            550
+          ],
+          "away_win": [
+            4509,
+            331,
+            1160
+          ]
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "DIFE LELLA BASKET",
+          "home_win": [
+            9155,
+            8396,
+            7
+          ],
+          "away_win": [
+            2845,
+            2214,
+            18
+          ]
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "UNION BASKET CAMPI",
+          "home_win": [
+            8191,
+            8191,
+            7901
+          ],
+          "away_win": [
+            3809,
+            3808,
+            3784
+          ]
+        },
+        {
+          "home": "MONTEMURLO BASKET",
+          "away": "PALL. PRATO DRAGONS ROSSA",
+          "home_win": [
+            7449,
+            1420,
+            24
+          ],
+          "away_win": [
+            4551,
+            290,
+            273
+          ]
+        },
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "APD SANTO STEFANO",
+          "home_win": [
+            6791,
+            6134,
+            506
+          ],
+          "away_win": [
+            5209,
+            3000,
+            2034
+          ]
+        }
+      ],
       "upcoming": [
         {
           "home": "C. MINIBASKET VALBISENZIO",
@@ -1506,6 +3282,386 @@
             "T3": 0.0,
             "T4": 0.0
           }
+        }
+      ],
+      "impacts": [
+        {
+          "home": "LAURENZIANA BASKET",
+          "away": "FIRENZE 2",
+          "home_win": [
+            4949,
+            258,
+            4816
+          ],
+          "away_win": [
+            7051,
+            55,
+            7035
+          ]
+        },
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "D.L.F. FIRENZE BASKET",
+          "home_win": [
+            8576,
+            8576,
+            1048
+          ],
+          "away_win": [
+            3424,
+            3411,
+            889
+          ]
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "home_win": [
+            9610,
+            9245,
+            1
+          ],
+          "away_win": [
+            2390,
+            2136,
+            0
+          ]
+        },
+        {
+          "home": "FLORENCE BASKET - BIANCO",
+          "away": "FRECCIA AZZURRA FI BASKET",
+          "home_win": [
+            8978,
+            8171,
+            3
+          ],
+          "away_win": [
+            3022,
+            2344,
+            12
+          ]
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "D.L.F. FIRENZE BASKET",
+          "home_win": [
+            7943,
+            7864,
+            722
+          ],
+          "away_win": [
+            4057,
+            3517,
+            1215
+          ]
+        },
+        {
+          "home": "PALLACANESTRO LIBERI E FORTI",
+          "away": "LAURENZIANA BASKET",
+          "home_win": [
+            5361,
+            1,
+            49
+          ],
+          "away_win": [
+            6639,
+            0,
+            264
+          ]
+        },
+        {
+          "home": "FIRENZE 2",
+          "away": "ENIC PINO BASKET FIRENZE",
+          "home_win": [
+            6634,
+            6602,
+            6621
+          ],
+          "away_win": [
+            5366,
+            5249,
+            5366
+          ]
+        },
+        {
+          "home": "FRECCIA AZZURRA FI BASKET",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "home_win": [
+            7664,
+            15,
+            0
+          ],
+          "away_win": [
+            4336,
+            0,
+            1
+          ]
+        },
+        {
+          "home": "LAURENZIANA BASKET",
+          "away": "D.L.F. FIRENZE BASKET",
+          "home_win": [
+            6455,
+            292,
+            582
+          ],
+          "away_win": [
+            5545,
+            21,
+            1355
+          ]
+        },
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "BALONCESTO BK FIRENZE",
+          "home_win": [
+            7617,
+            7617,
+            7088
+          ],
+          "away_win": [
+            4383,
+            4370,
+            4293
+          ]
+        },
+        {
+          "home": "FIRENZE 2",
+          "away": "FLORENCE BASKET - BIANCO",
+          "home_win": [
+            7631,
+            7612,
+            6383
+          ],
+          "away_win": [
+            4369,
+            4239,
+            4132
+          ]
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "LAURENZIANA BASKET",
+          "home_win": [
+            8489,
+            8241,
+            73
+          ],
+          "away_win": [
+            3511,
+            3140,
+            240
+          ]
+        },
+        {
+          "home": "D.L.F. FIRENZE BASKET",
+          "away": "FRECCIA AZZURRA FI BASKET",
+          "home_win": [
+            8313,
+            1631,
+            0
+          ],
+          "away_win": [
+            3687,
+            306,
+            15
+          ]
+        },
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "FLORENCE BASKET - BIANCO",
+          "home_win": [
+            7825,
+            7825,
+            6582
+          ],
+          "away_win": [
+            4175,
+            4162,
+            3933
+          ]
+        },
+        {
+          "home": "PALLACANESTRO LIBERI E FORTI",
+          "away": "FIRENZE 2",
+          "home_win": [
+            3487,
+            1,
+            3395
+          ],
+          "away_win": [
+            8513,
+            0,
+            8456
+          ]
+        },
+        {
+          "home": "FRECCIA AZZURRA FI BASKET",
+          "away": "BALONCESTO BK FIRENZE",
+          "home_win": [
+            4510,
+            12,
+            4104
+          ],
+          "away_win": [
+            7490,
+            3,
+            7277
+          ]
+        },
+        {
+          "home": "FLORENCE BASKET - BIANCO",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "home_win": [
+            9336,
+            8456,
+            0
+          ],
+          "away_win": [
+            2664,
+            2059,
+            1
+          ]
+        },
+        {
+          "home": "FIRENZE 2",
+          "away": "D.L.F. FIRENZE BASKET",
+          "home_win": [
+            8355,
+            8329,
+            959
+          ],
+          "away_win": [
+            3645,
+            3522,
+            978
+          ]
+        },
+        {
+          "home": "LAURENZIANA BASKET",
+          "away": "ENIC PINO BASKET FIRENZE",
+          "home_win": [
+            4666,
+            230,
+            4655
+          ],
+          "away_win": [
+            7334,
+            83,
+            7332
+          ]
+        },
+        {
+          "home": "LAURENZIANA BASKET",
+          "away": "FRECCIA AZZURRA FI BASKET",
+          "home_win": [
+            7806,
+            282,
+            2
+          ],
+          "away_win": [
+            4194,
+            31,
+            13
+          ]
+        },
+        {
+          "home": "D.L.F. FIRENZE BASKET",
+          "away": "FLORENCE BASKET - BIANCO",
+          "home_win": [
+            6131,
+            1678,
+            4737
+          ],
+          "away_win": [
+            5869,
+            259,
+            5778
+          ]
+        },
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "home_win": [
+            9968,
+            9964,
+            0
+          ],
+          "away_win": [
+            2032,
+            2023,
+            1
+          ]
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "FIRENZE 2",
+          "home_win": [
+            6561,
+            6404,
+            6427
+          ],
+          "away_win": [
+            5439,
+            4977,
+            5424
+          ]
+        },
+        {
+          "home": "FLORENCE BASKET - BIANCO",
+          "away": "BALONCESTO BK FIRENZE",
+          "home_win": [
+            6679,
+            6281,
+            6111
+          ],
+          "away_win": [
+            5321,
+            4234,
+            5270
+          ]
+        },
+        {
+          "home": "FIRENZE 2",
+          "away": "LAURENZIANA BASKET",
+          "home_win": [
+            8751,
+            8707,
+            110
+          ],
+          "away_win": [
+            3249,
+            3144,
+            203
+          ]
+        },
+        {
+          "home": "FRECCIA AZZURRA FI BASKET",
+          "away": "ENIC PINO BASKET FIRENZE",
+          "home_win": [
+            3754,
+            15,
+            3743
+          ],
+          "away_win": [
+            8246,
+            0,
+            8244
+          ]
+        },
+        {
+          "home": "PALLACANESTRO LIBERI E FORTI",
+          "away": "D.L.F. FIRENZE BASKET",
+          "home_win": [
+            4805,
+            1,
+            391
+          ],
+          "away_win": [
+            7195,
+            0,
+            1546
+          ]
         }
       ],
       "upcoming": [
@@ -1646,6 +3802,400 @@
           }
         }
       ],
+      "impacts": [
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "A.S. DIL. CUS FIRENZE",
+          "home_win": [
+            4998,
+            798,
+            4916
+          ],
+          "away_win": [
+            7002,
+            395,
+            6977
+          ]
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "BASKET SAN CASCIANO",
+          "home_win": [
+            6147,
+            2914,
+            5355
+          ],
+          "away_win": [
+            5853,
+            1447,
+            5754
+          ]
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "S.S. VIRTUS CERTALDO",
+          "home_win": [
+            5320,
+            3283,
+            5259
+          ],
+          "away_win": [
+            6680,
+            2730,
+            6678
+          ]
+        },
+        {
+          "home": "MENS SANA BASKETBALL",
+          "away": "PALL. MAGINOT SIENA",
+          "home_win": [
+            6178,
+            158,
+            350
+          ],
+          "away_win": [
+            5822,
+            10,
+            976
+          ]
+        },
+        {
+          "home": "PALL. MAGINOT SIENA",
+          "away": "COSTONE SIENA FIDES 1904",
+          "home_win": [
+            6634,
+            1163,
+            1721
+          ],
+          "away_win": [
+            5366,
+            163,
+            2640
+          ]
+        },
+        {
+          "home": "A.S. DIL. CUS FIRENZE",
+          "away": "POGGIBONSI BASKET",
+          "home_win": [
+            8166,
+            8159,
+            3548
+          ],
+          "away_win": [
+            3834,
+            3734,
+            2465
+          ]
+        },
+        {
+          "home": "S.S. VIRTUS CERTALDO",
+          "away": "MENS SANA BASKETBALL",
+          "home_win": [
+            9497,
+            9472,
+            79
+          ],
+          "away_win": [
+            2503,
+            2465,
+            89
+          ]
+        },
+        {
+          "home": "BASKET SAN CASCIANO",
+          "away": "FLORENCE BASKET - VIOLA",
+          "home_win": [
+            8166,
+            7912,
+            408
+          ],
+          "away_win": [
+            3834,
+            3197,
+            785
+          ]
+        },
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "PALL. MAGINOT SIENA",
+          "home_win": [
+            6851,
+            1015,
+            390
+          ],
+          "away_win": [
+            5149,
+            178,
+            936
+          ]
+        },
+        {
+          "home": "A.S. DIL. CUS FIRENZE",
+          "away": "BASKET SAN CASCIANO",
+          "home_win": [
+            7527,
+            7509,
+            6762
+          ],
+          "away_win": [
+            4473,
+            4384,
+            4347
+          ]
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "S.S. VIRTUS CERTALDO",
+          "home_win": [
+            5050,
+            2453,
+            4991
+          ],
+          "away_win": [
+            6950,
+            1908,
+            6946
+          ]
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "MENS SANA BASKETBALL",
+          "home_win": [
+            8173,
+            4644,
+            23
+          ],
+          "away_win": [
+            3827,
+            1369,
+            145
+          ]
+        },
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "S.S. VIRTUS CERTALDO",
+          "home_win": [
+            4618,
+            776,
+            4563
+          ],
+          "away_win": [
+            7382,
+            417,
+            7374
+          ]
+        },
+        {
+          "home": "PALL. MAGINOT SIENA",
+          "away": "A.S. DIL. CUS FIRENZE",
+          "home_win": [
+            5150,
+            883,
+            5068
+          ],
+          "away_win": [
+            6850,
+            443,
+            6825
+          ]
+        },
+        {
+          "home": "MENS SANA BASKETBALL",
+          "away": "COSTONE SIENA FIDES 1904",
+          "home_win": [
+            5907,
+            158,
+            1480
+          ],
+          "away_win": [
+            6093,
+            10,
+            2881
+          ]
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "BASKET SAN CASCIANO",
+          "home_win": [
+            6206,
+            3818,
+            5433
+          ],
+          "away_win": [
+            5794,
+            2195,
+            5676
+          ]
+        },
+        {
+          "home": "S.S. VIRTUS CERTALDO",
+          "away": "A.S. DIL. CUS FIRENZE",
+          "home_win": [
+            7371,
+            7365,
+            7273
+          ],
+          "away_win": [
+            4629,
+            4572,
+            4620
+          ]
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "POGGIBONSI BASKET",
+          "home_win": [
+            6686,
+            3611,
+            2203
+          ],
+          "away_win": [
+            5314,
+            750,
+            3810
+          ]
+        },
+        {
+          "home": "MENS SANA BASKETBALL",
+          "away": "FLORENCE BASKET - VIOLA",
+          "home_win": [
+            6260,
+            154,
+            332
+          ],
+          "away_win": [
+            5740,
+            14,
+            861
+          ]
+        },
+        {
+          "home": "BASKET SAN CASCIANO",
+          "away": "PALL. MAGINOT SIENA",
+          "home_win": [
+            8068,
+            7749,
+            566
+          ],
+          "away_win": [
+            3932,
+            3360,
+            760
+          ]
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "PALL. MAGINOT SIENA",
+          "home_win": [
+            7621,
+            4667,
+            295
+          ],
+          "away_win": [
+            4379,
+            1346,
+            1031
+          ]
+        },
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "COSTONE SIENA FIDES 1904",
+          "home_win": [
+            6544,
+            1043,
+            1653
+          ],
+          "away_win": [
+            5456,
+            150,
+            2708
+          ]
+        },
+        {
+          "home": "A.S. DIL. CUS FIRENZE",
+          "away": "MENS SANA BASKETBALL",
+          "home_win": [
+            9127,
+            9103,
+            69
+          ],
+          "away_win": [
+            2873,
+            2790,
+            99
+          ]
+        },
+        {
+          "home": "S.S. VIRTUS CERTALDO",
+          "away": "BASKET SAN CASCIANO",
+          "home_win": [
+            7939,
+            7930,
+            7161
+          ],
+          "away_win": [
+            4061,
+            4007,
+            3948
+          ]
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "FLORENCE BASKET - VIOLA",
+          "home_win": [
+            7513,
+            4559,
+            285
+          ],
+          "away_win": [
+            4487,
+            1454,
+            908
+          ]
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "A.S. DIL. CUS FIRENZE",
+          "home_win": [
+            5590,
+            2665,
+            5490
+          ],
+          "away_win": [
+            6410,
+            1696,
+            6403
+          ]
+        },
+        {
+          "home": "PALL. MAGINOT SIENA",
+          "away": "S.S. VIRTUS CERTALDO",
+          "home_win": [
+            4809,
+            834,
+            4754
+          ],
+          "away_win": [
+            7191,
+            492,
+            7183
+          ]
+        },
+        {
+          "home": "BASKET SAN CASCIANO",
+          "away": "MENS SANA BASKETBALL",
+          "home_win": [
+            8669,
+            8252,
+            61
+          ],
+          "away_win": [
+            3331,
+            2857,
+            107
+          ]
+        }
+      ],
       "upcoming": [
         {
           "home": "FLORENCE BASKET - VIOLA",
@@ -1771,6 +4321,316 @@
           }
         }
       ],
+      "impacts": [
+        {
+          "home": "C.S. PALLACANESTRO POPPI",
+          "away": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "home_win": [
+            7258,
+            7085,
+            6036
+          ],
+          "away_win": [
+            4742,
+            4284,
+            4495
+          ]
+        },
+        {
+          "home": "BCC V.NO FIORENTINO REGGELLO",
+          "away": "TERRANUOVA BASKET",
+          "home_win": [
+            6888,
+            6888,
+            6876
+          ],
+          "away_win": [
+            5112,
+            5112,
+            5112
+          ]
+        },
+        {
+          "home": "SCUOLA BASKET AREZZO",
+          "away": "SYNERGY BASKET VALDARNO",
+          "home_win": [
+            7278,
+            672,
+            113
+          ],
+          "away_win": [
+            4722,
+            91,
+            357
+          ]
+        },
+        {
+          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "away": "CMB VALDARNO",
+          "home_win": [
+            7835,
+            7423,
+            135
+          ],
+          "away_win": [
+            4165,
+            3108,
+            744
+          ]
+        },
+        {
+          "home": "C.S. PALLACANESTRO POPPI",
+          "away": "BCC V.NO FIORENTINO REGGELLO",
+          "home_win": [
+            5750,
+            5595,
+            5750
+          ],
+          "away_win": [
+            6250,
+            5774,
+            6250
+          ]
+        },
+        {
+          "home": "TERRANUOVA BASKET",
+          "away": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "home_win": [
+            8416,
+            8416,
+            7142
+          ],
+          "away_win": [
+            3584,
+            3572,
+            3389
+          ]
+        },
+        {
+          "home": "CMB VALDARNO",
+          "away": "SCUOLA BASKET AREZZO",
+          "home_win": [
+            7241,
+            790,
+            184
+          ],
+          "away_win": [
+            4759,
+            89,
+            579
+          ]
+        },
+        {
+          "home": "TERRANUOVA BASKET",
+          "away": "C.S. PALLACANESTRO POPPI",
+          "home_win": [
+            8048,
+            8047,
+            7499
+          ],
+          "away_win": [
+            3952,
+            3941,
+            3870
+          ]
+        },
+        {
+          "home": "BCC V.NO FIORENTINO REGGELLO",
+          "away": "SYNERGY BASKET VALDARNO",
+          "home_win": [
+            9563,
+            9563,
+            246
+          ],
+          "away_win": [
+            2437,
+            2437,
+            224
+          ]
+        },
+        {
+          "home": "SCUOLA BASKET AREZZO",
+          "away": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "home_win": [
+            5669,
+            707,
+            4516
+          ],
+          "away_win": [
+            6331,
+            56,
+            6015
+          ]
+        },
+        {
+          "home": "CMB VALDARNO",
+          "away": "BCC V.NO FIORENTINO REGGELLO",
+          "home_win": [
+            4326,
+            529,
+            4326
+          ],
+          "away_win": [
+            7674,
+            350,
+            7674
+          ]
+        },
+        {
+          "home": "SYNERGY BASKET VALDARNO",
+          "away": "TERRANUOVA BASKET",
+          "home_win": [
+            3737,
+            294,
+            3726
+          ],
+          "away_win": [
+            8263,
+            176,
+            8262
+          ]
+        },
+        {
+          "home": "C.S. PALLACANESTRO POPPI",
+          "away": "SCUOLA BASKET AREZZO",
+          "home_win": [
+            8521,
+            8306,
+            255
+          ],
+          "away_win": [
+            3479,
+            3063,
+            508
+          ]
+        },
+        {
+          "home": "BCC V.NO FIORENTINO REGGELLO",
+          "away": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "home_win": [
+            8354,
+            8354,
+            7084
+          ],
+          "away_win": [
+            3646,
+            3646,
+            3447
+          ]
+        },
+        {
+          "home": "C.S. PALLACANESTRO POPPI",
+          "away": "SYNERGY BASKET VALDARNO",
+          "home_win": [
+            8796,
+            8535,
+            165
+          ],
+          "away_win": [
+            3204,
+            2834,
+            305
+          ]
+        },
+        {
+          "home": "TERRANUOVA BASKET",
+          "away": "CMB VALDARNO",
+          "home_win": [
+            9209,
+            9207,
+            469
+          ],
+          "away_win": [
+            2791,
+            2781,
+            410
+          ]
+        },
+        {
+          "home": "CMB VALDARNO",
+          "away": "SYNERGY BASKET VALDARNO",
+          "home_win": [
+            7465,
+            780,
+            106
+          ],
+          "away_win": [
+            4535,
+            99,
+            364
+          ]
+        },
+        {
+          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "away": "C.S. PALLACANESTRO POPPI",
+          "home_win": [
+            6560,
+            6146,
+            6025
+          ],
+          "away_win": [
+            5440,
+            4385,
+            5344
+          ]
+        },
+        {
+          "home": "SCUOLA BASKET AREZZO",
+          "away": "BCC V.NO FIORENTINO REGGELLO",
+          "home_win": [
+            4182,
+            438,
+            4182
+          ],
+          "away_win": [
+            7818,
+            325,
+            7818
+          ]
+        },
+        {
+          "home": "C.S. PALLACANESTRO POPPI",
+          "away": "CMB VALDARNO",
+          "home_win": [
+            8316,
+            8157,
+            299
+          ],
+          "away_win": [
+            3684,
+            3212,
+            580
+          ]
+        },
+        {
+          "home": "TERRANUOVA BASKET",
+          "away": "SCUOLA BASKET AREZZO",
+          "home_win": [
+            9428,
+            9426,
+            424
+          ],
+          "away_win": [
+            2572,
+            2562,
+            339
+          ]
+        },
+        {
+          "home": "SYNERGY BASKET VALDARNO",
+          "away": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "home_win": [
+            5388,
+            429,
+            4310
+          ],
+          "away_win": [
+            6612,
+            41,
+            6221
+          ]
+        }
+      ],
       "upcoming": [
         {
           "home": "SCUOLA BASKET AREZZO",
@@ -1852,6 +4712,134 @@
           "pa": 428
         }
       },
+      "schedule": [
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "FOLLONICA BASKET",
+          "kickoff": "2026-12-21T18:45",
+          "venue": "Palazz L. Giovani San Vincenz - P.za Giovanni X X I I I SAN VINCENZO (LI)"
+        },
+        {
+          "home": "BASKET DONORATICO",
+          "away": "C-MOBILE BASKET CECINA",
+          "kickoff": "2026-12-21T20:45",
+          "venue": "Palestra Comunale Donoratico - Piazzale Europa CASTAGNETO CARDUCCI (LI)"
+        },
+        {
+          "home": "VALDICORNIA BASKET",
+          "away": "ARGENTARIO BASKET",
+          "kickoff": "2026-12-23T18:30",
+          "venue": "Palasport Venturina - Via Montale, 1 CAMPIGLIA MARITTIMA (LI)"
+        },
+        {
+          "home": "FOLLONICA BASKET",
+          "away": "VALDICORNIA BASKET",
+          "kickoff": "2027-01-10T11:00",
+          "venue": "Palago 'Raul Micheli' Follonic - Via Sanzio FOLLONICA (GR)"
+        },
+        {
+          "home": "ARGENTARIO BASKET",
+          "away": "BASKET DONORATICO",
+          "kickoff": "2027-01-10T18:30",
+          "venue": "Palestra Porto S. Stefano - Via Degli Atleti, 20 - Loc. Pi MONTE ARGENTARIO (GR)"
+        },
+        {
+          "home": "PALL. GROSSETO TEAM 90",
+          "away": "BASKET SAN VINCENZO",
+          "kickoff": "2027-01-16T20:00",
+          "venue": "PALASPORT Grosseto - Via Austria GROSSETO (GR)"
+        },
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "ARGENTARIO BASKET",
+          "kickoff": "2027-01-18T18:30",
+          "venue": "Palazz L. Giovani San Vincenz - P.za Giovanni X X I I I SAN VINCENZO (LI)"
+        },
+        {
+          "home": "BASKET DONORATICO",
+          "away": "PALL. GROSSETO TEAM 90",
+          "kickoff": "2027-01-18T20:45",
+          "venue": "Palestra Comunale Donoratico - Piazzale Europa CASTAGNETO CARDUCCI (LI)"
+        },
+        {
+          "home": "C-MOBILE BASKET CECINA",
+          "away": "FOLLONICA BASKET",
+          "kickoff": "2027-01-19T21:15",
+          "venue": "PALAZZETTO Cecina - Via Toscana CECINA (LI)"
+        },
+        {
+          "home": "PALL. GROSSETO TEAM 90",
+          "away": "FOLLONICA BASKET",
+          "kickoff": "2027-01-23T16:00",
+          "venue": "PALASPORT Grosseto - Via Austria GROSSETO (GR)"
+        },
+        {
+          "home": "ARGENTARIO BASKET",
+          "away": "C-MOBILE BASKET CECINA",
+          "kickoff": "2027-01-24T17:00",
+          "venue": "Palestra Porto S. Stefano - Via Degli Atleti, 20 - Loc. Pi MONTE ARGENTARIO (GR)"
+        },
+        {
+          "home": "BASKET DONORATICO",
+          "away": "VALDICORNIA BASKET",
+          "kickoff": "2027-01-25T20:45",
+          "venue": "Palestra Comunale Donoratico - Piazzale Europa CASTAGNETO CARDUCCI (LI)"
+        },
+        {
+          "home": "FOLLONICA BASKET",
+          "away": "ARGENTARIO BASKET",
+          "kickoff": "2027-01-31T16:00",
+          "venue": "Palago 'Raul Micheli' Follonic - Via Sanzio FOLLONICA (GR)"
+        },
+        {
+          "home": "C-MOBILE BASKET CECINA",
+          "away": "PALL. GROSSETO TEAM 90",
+          "kickoff": "2027-02-01T21:00",
+          "venue": "PALAZZETTO Cecina - Via Toscana CECINA (LI)"
+        },
+        {
+          "home": "VALDICORNIA BASKET",
+          "away": "BASKET SAN VINCENZO",
+          "kickoff": "2027-02-03T18:30",
+          "venue": "Palasport Venturina - Via Montale, 1 CAMPIGLIA MARITTIMA (LI)"
+        },
+        {
+          "home": "C-MOBILE BASKET CECINA",
+          "away": "BASKET SAN VINCENZO",
+          "kickoff": "2027-02-06T18:30",
+          "venue": "PALAZZETTO Cecina - Via Toscana CECINA (LI)"
+        },
+        {
+          "home": "PALL. GROSSETO TEAM 90",
+          "away": "VALDICORNIA BASKET",
+          "kickoff": "2027-02-06T20:00",
+          "venue": "PALASPORT Grosseto - Via Austria GROSSETO (GR)"
+        },
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "BASKET DONORATICO",
+          "kickoff": "2027-02-08T18:45",
+          "venue": "Palazz L. Giovani San Vincenz - P.za Giovanni X X I I I SAN VINCENZO (LI)"
+        },
+        {
+          "home": "VALDICORNIA BASKET",
+          "away": "C-MOBILE BASKET CECINA",
+          "kickoff": "2027-02-10T18:30",
+          "venue": "Palasport Venturina - Via Montale, 1 CAMPIGLIA MARITTIMA (LI)"
+        },
+        {
+          "home": "ARGENTARIO BASKET",
+          "away": "PALL. GROSSETO TEAM 90",
+          "kickoff": "2027-02-13T18:30",
+          "venue": "Palestra Porto S. Stefano - Via Degli Atleti, 20 - Loc. Pi MONTE ARGENTARIO (GR)"
+        },
+        {
+          "home": "FOLLONICA BASKET",
+          "away": "BASKET DONORATICO",
+          "kickoff": "2027-02-14T19:30",
+          "venue": "Palago 'Raul Micheli' Follonic - Via Sanzio FOLLONICA (GR)"
+        }
+      ],
       "scores": [
         {
           "home": "FOLLONICA BASKET",
@@ -1980,135 +4968,7 @@
           "away_score": 71
         }
       ],
-      "extra_scores": 0,
-      "schedule": [
-        {
-          "home": "BASKET SAN VINCENZO",
-          "away": "FOLLONICA BASKET",
-          "kickoff": "2026-12-21T18:45",
-          "venue": "Palazz L. Giovani San Vincenz - P.za Giovanni X X I I I SAN VINCENZO (LI)"
-        },
-        {
-          "home": "BASKET DONORATICO",
-          "away": "C-MOBILE BASKET CECINA",
-          "kickoff": "2026-12-21T20:45",
-          "venue": "Palestra Comunale Donoratico - Piazzale Europa CASTAGNETO CARDUCCI (LI)"
-        },
-        {
-          "home": "VALDICORNIA BASKET",
-          "away": "ARGENTARIO BASKET",
-          "kickoff": "2026-12-23T18:30",
-          "venue": "Palasport Venturina - Via Montale, 1 CAMPIGLIA MARITTIMA (LI)"
-        },
-        {
-          "home": "FOLLONICA BASKET",
-          "away": "VALDICORNIA BASKET",
-          "kickoff": "2027-01-10T11:00",
-          "venue": "Palago 'Raul Micheli' Follonic - Via Sanzio FOLLONICA (GR)"
-        },
-        {
-          "home": "ARGENTARIO BASKET",
-          "away": "BASKET DONORATICO",
-          "kickoff": "2027-01-10T18:30",
-          "venue": "Palestra Porto S. Stefano - Via Degli Atleti, 20 - Loc. Pi MONTE ARGENTARIO (GR)"
-        },
-        {
-          "home": "PALL. GROSSETO TEAM 90",
-          "away": "BASKET SAN VINCENZO",
-          "kickoff": "2027-01-16T20:00",
-          "venue": "PALASPORT Grosseto - Via Austria GROSSETO (GR)"
-        },
-        {
-          "home": "BASKET SAN VINCENZO",
-          "away": "ARGENTARIO BASKET",
-          "kickoff": "2027-01-18T18:30",
-          "venue": "Palazz L. Giovani San Vincenz - P.za Giovanni X X I I I SAN VINCENZO (LI)"
-        },
-        {
-          "home": "BASKET DONORATICO",
-          "away": "PALL. GROSSETO TEAM 90",
-          "kickoff": "2027-01-18T20:45",
-          "venue": "Palestra Comunale Donoratico - Piazzale Europa CASTAGNETO CARDUCCI (LI)"
-        },
-        {
-          "home": "C-MOBILE BASKET CECINA",
-          "away": "FOLLONICA BASKET",
-          "kickoff": "2027-01-19T21:15",
-          "venue": "PALAZZETTO Cecina - Via Toscana CECINA (LI)"
-        },
-        {
-          "home": "PALL. GROSSETO TEAM 90",
-          "away": "FOLLONICA BASKET",
-          "kickoff": "2027-01-23T16:00",
-          "venue": "PALASPORT Grosseto - Via Austria GROSSETO (GR)"
-        },
-        {
-          "home": "ARGENTARIO BASKET",
-          "away": "C-MOBILE BASKET CECINA",
-          "kickoff": "2027-01-24T17:00",
-          "venue": "Palestra Porto S. Stefano - Via Degli Atleti, 20 - Loc. Pi MONTE ARGENTARIO (GR)"
-        },
-        {
-          "home": "BASKET DONORATICO",
-          "away": "VALDICORNIA BASKET",
-          "kickoff": "2027-01-25T20:45",
-          "venue": "Palestra Comunale Donoratico - Piazzale Europa CASTAGNETO CARDUCCI (LI)"
-        },
-        {
-          "home": "FOLLONICA BASKET",
-          "away": "ARGENTARIO BASKET",
-          "kickoff": "2027-01-31T16:00",
-          "venue": "Palago 'Raul Micheli' Follonic - Via Sanzio FOLLONICA (GR)"
-        },
-        {
-          "home": "C-MOBILE BASKET CECINA",
-          "away": "PALL. GROSSETO TEAM 90",
-          "kickoff": "2027-02-01T21:00",
-          "venue": "PALAZZETTO Cecina - Via Toscana CECINA (LI)"
-        },
-        {
-          "home": "VALDICORNIA BASKET",
-          "away": "BASKET SAN VINCENZO",
-          "kickoff": "2027-02-03T18:30",
-          "venue": "Palasport Venturina - Via Montale, 1 CAMPIGLIA MARITTIMA (LI)"
-        },
-        {
-          "home": "C-MOBILE BASKET CECINA",
-          "away": "BASKET SAN VINCENZO",
-          "kickoff": "2027-02-06T18:30",
-          "venue": "PALAZZETTO Cecina - Via Toscana CECINA (LI)"
-        },
-        {
-          "home": "PALL. GROSSETO TEAM 90",
-          "away": "VALDICORNIA BASKET",
-          "kickoff": "2027-02-06T20:00",
-          "venue": "PALASPORT Grosseto - Via Austria GROSSETO (GR)"
-        },
-        {
-          "home": "BASKET SAN VINCENZO",
-          "away": "BASKET DONORATICO",
-          "kickoff": "2027-02-08T18:45",
-          "venue": "Palazz L. Giovani San Vincenz - P.za Giovanni X X I I I SAN VINCENZO (LI)"
-        },
-        {
-          "home": "VALDICORNIA BASKET",
-          "away": "C-MOBILE BASKET CECINA",
-          "kickoff": "2027-02-10T18:30",
-          "venue": "Palasport Venturina - Via Montale, 1 CAMPIGLIA MARITTIMA (LI)"
-        },
-        {
-          "home": "ARGENTARIO BASKET",
-          "away": "PALL. GROSSETO TEAM 90",
-          "kickoff": "2027-02-13T18:30",
-          "venue": "Palestra Porto S. Stefano - Via Degli Atleti, 20 - Loc. Pi MONTE ARGENTARIO (GR)"
-        },
-        {
-          "home": "FOLLONICA BASKET",
-          "away": "BASKET DONORATICO",
-          "kickoff": "2027-02-14T19:30",
-          "venue": "Palago 'Raul Micheli' Follonic - Via Sanzio FOLLONICA (GR)"
-        }
-      ]
+      "extra_scores": 0
     },
     "B": {
       "official": {
@@ -2162,6 +5022,134 @@
           "pa": 559
         }
       },
+      "schedule": [
+        {
+          "home": "BAIA DEL MARINAIO SEI ROSE",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "kickoff": "2026-12-21T20:00",
+          "venue": "TENSOSTRUTTURA ROSIGNANO - Via Borsellino ROSIGNANO MARITTIMO (LI)"
+        },
+        {
+          "home": "GRUPPO GRANCHI VOLTERRA",
+          "away": "FORTEZZA BASKET LIVORNO",
+          "kickoff": "2027-01-10T11:00",
+          "venue": "PALESTRA - Via Fonda VOLTERRA (PI)"
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "BAIA DEL MARINAIO SEI ROSE",
+          "kickoff": "2027-01-11T19:30",
+          "venue": "Palestra Via Pera - Via Pera 20 LIVORNO (LI)"
+        },
+        {
+          "home": "G.S. PALL. VALDERA",
+          "away": "T.C.E. ENERGIE U.S. LIVORNO",
+          "kickoff": "2027-01-13T18:00",
+          "venue": "PALAZZETTO - Via Niccolini CAPANNOLI (PI)"
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "GMV BASKET - BIANCA",
+          "kickoff": "2027-01-13T19:00",
+          "venue": "Palestra Via Pera - Via Pera 20 LIVORNO (LI)"
+        },
+        {
+          "home": "GMV BASKET - BIANCA",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "kickoff": "2027-01-16T20:30",
+          "venue": "PALESTRA POSSENTI - VIA POSSENTI SNC PISA (PI)"
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "LIBERTAS LIVORNO 1947",
+          "kickoff": "2027-01-20T20:30",
+          "venue": "PALACOSMELLI - V. Pensieri / V. Allende n. 11 LIVORNO (LI)"
+        },
+        {
+          "home": "BAIA DEL MARINAIO SEI ROSE",
+          "away": "G.S. PALL. VALDERA",
+          "kickoff": "2027-01-21T19:30",
+          "venue": "TENSOSTRUTTURA ROSIGNANO - Via Borsellino ROSIGNANO MARITTIMO (LI)"
+        },
+        {
+          "home": "G.S. PALL. VALDERA",
+          "away": "GMV BASKET - BIANCA",
+          "kickoff": "2027-01-23T18:00",
+          "venue": "PALAZZETTO - Via Niccolini CAPANNOLI (PI)"
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "kickoff": "2027-01-23T18:00",
+          "venue": "Palestra Via Pera - Via Pera 20 LIVORNO (LI)"
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "FORTEZZA BASKET LIVORNO",
+          "kickoff": "2027-01-27T20:30",
+          "venue": "PALACOSMELLI - V. Pensieri / V. Allende n. 11 LIVORNO (LI)"
+        },
+        {
+          "home": "GRUPPO GRANCHI VOLTERRA",
+          "away": "G.S. PALL. VALDERA",
+          "kickoff": "2027-01-30T16:00",
+          "venue": "PALESTRA - Via Fonda VOLTERRA (PI)"
+        },
+        {
+          "home": "GMV BASKET - BIANCA",
+          "away": "LIBERTAS LIVORNO 1947",
+          "kickoff": "2027-01-30T20:30",
+          "venue": "PALESTRA POSSENTI - VIA POSSENTI SNC PISA (PI)"
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "GMV BASKET - BIANCA",
+          "kickoff": "2027-02-03T20:30",
+          "venue": "PALACOSMELLI - V. Pensieri / V. Allende n. 11 LIVORNO (LI)"
+        },
+        {
+          "home": "FORTEZZA BASKET LIVORNO",
+          "away": "BAIA DEL MARINAIO SEI ROSE",
+          "kickoff": "2027-02-03T20:45",
+          "venue": "Palestra 'G.D'Alesio' (Gemini) - Via Oberdan Chiesa,66 LIVORNO (LI)"
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "FORTEZZA BASKET LIVORNO",
+          "kickoff": "2027-02-08T19:30",
+          "venue": "Palestra Via Pera - Via Pera 20 LIVORNO (LI)"
+        },
+        {
+          "home": "GMV BASKET - BIANCA",
+          "away": "BAIA DEL MARINAIO SEI ROSE",
+          "kickoff": "2027-02-08T19:45",
+          "venue": "PALESTRA POSSENTI - VIA POSSENTI SNC PISA (PI)"
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "kickoff": "2027-02-10T20:30",
+          "venue": "PALACOSMELLI - V. Pensieri / V. Allende n. 11 LIVORNO (LI)"
+        },
+        {
+          "home": "G.S. PALL. VALDERA",
+          "away": "LIBERTAS LIVORNO 1947",
+          "kickoff": "2027-02-13T18:00",
+          "venue": "PALAZZETTO - Via Niccolini CAPANNOLI (PI)"
+        },
+        {
+          "home": "FORTEZZA BASKET LIVORNO",
+          "away": "GMV BASKET - BIANCA",
+          "kickoff": "2027-02-14T11:00",
+          "venue": "Palestra 'G.D'Alesio' (Gemini) - Via Oberdan Chiesa,66 LIVORNO (LI)"
+        },
+        {
+          "home": "BAIA DEL MARINAIO SEI ROSE",
+          "away": "T.C.E. ENERGIE U.S. LIVORNO",
+          "kickoff": "2027-02-15T20:30",
+          "venue": "TENSOSTRUTTURA ROSIGNANO - Via Borsellino ROSIGNANO MARITTIMO (LI)"
+        }
+      ],
       "scores": [
         {
           "home": "GMV BASKET - BIANCA",
@@ -2290,135 +5278,7 @@
           "away_score": 58
         }
       ],
-      "extra_scores": 1,
-      "schedule": [
-        {
-          "home": "BAIA DEL MARINAIO SEI ROSE",
-          "away": "GRUPPO GRANCHI VOLTERRA",
-          "kickoff": "2026-12-21T20:00",
-          "venue": "TENSOSTRUTTURA ROSIGNANO - Via Borsellino ROSIGNANO MARITTIMO (LI)"
-        },
-        {
-          "home": "GRUPPO GRANCHI VOLTERRA",
-          "away": "FORTEZZA BASKET LIVORNO",
-          "kickoff": "2027-01-10T11:00",
-          "venue": "PALESTRA - Via Fonda VOLTERRA (PI)"
-        },
-        {
-          "home": "LIBERTAS LIVORNO 1947",
-          "away": "BAIA DEL MARINAIO SEI ROSE",
-          "kickoff": "2027-01-11T19:30",
-          "venue": "Palestra Via Pera - Via Pera 20 LIVORNO (LI)"
-        },
-        {
-          "home": "G.S. PALL. VALDERA",
-          "away": "T.C.E. ENERGIE U.S. LIVORNO",
-          "kickoff": "2027-01-13T18:00",
-          "venue": "PALAZZETTO - Via Niccolini CAPANNOLI (PI)"
-        },
-        {
-          "home": "LIBERTAS LIVORNO 1947",
-          "away": "GMV BASKET - BIANCA",
-          "kickoff": "2027-01-13T19:00",
-          "venue": "Palestra Via Pera - Via Pera 20 LIVORNO (LI)"
-        },
-        {
-          "home": "GMV BASKET - BIANCA",
-          "away": "GRUPPO GRANCHI VOLTERRA",
-          "kickoff": "2027-01-16T20:30",
-          "venue": "PALESTRA POSSENTI - VIA POSSENTI SNC PISA (PI)"
-        },
-        {
-          "home": "T.C.E. ENERGIE U.S. LIVORNO",
-          "away": "LIBERTAS LIVORNO 1947",
-          "kickoff": "2027-01-20T20:30",
-          "venue": "PALACOSMELLI - V. Pensieri / V. Allende n. 11 LIVORNO (LI)"
-        },
-        {
-          "home": "BAIA DEL MARINAIO SEI ROSE",
-          "away": "G.S. PALL. VALDERA",
-          "kickoff": "2027-01-21T19:30",
-          "venue": "TENSOSTRUTTURA ROSIGNANO - Via Borsellino ROSIGNANO MARITTIMO (LI)"
-        },
-        {
-          "home": "G.S. PALL. VALDERA",
-          "away": "GMV BASKET - BIANCA",
-          "kickoff": "2027-01-23T18:00",
-          "venue": "PALAZZETTO - Via Niccolini CAPANNOLI (PI)"
-        },
-        {
-          "home": "LIBERTAS LIVORNO 1947",
-          "away": "GRUPPO GRANCHI VOLTERRA",
-          "kickoff": "2027-01-23T18:00",
-          "venue": "Palestra Via Pera - Via Pera 20 LIVORNO (LI)"
-        },
-        {
-          "home": "T.C.E. ENERGIE U.S. LIVORNO",
-          "away": "FORTEZZA BASKET LIVORNO",
-          "kickoff": "2027-01-27T20:30",
-          "venue": "PALACOSMELLI - V. Pensieri / V. Allende n. 11 LIVORNO (LI)"
-        },
-        {
-          "home": "GRUPPO GRANCHI VOLTERRA",
-          "away": "G.S. PALL. VALDERA",
-          "kickoff": "2027-01-30T16:00",
-          "venue": "PALESTRA - Via Fonda VOLTERRA (PI)"
-        },
-        {
-          "home": "GMV BASKET - BIANCA",
-          "away": "LIBERTAS LIVORNO 1947",
-          "kickoff": "2027-01-30T20:30",
-          "venue": "PALESTRA POSSENTI - VIA POSSENTI SNC PISA (PI)"
-        },
-        {
-          "home": "T.C.E. ENERGIE U.S. LIVORNO",
-          "away": "GMV BASKET - BIANCA",
-          "kickoff": "2027-02-03T20:30",
-          "venue": "PALACOSMELLI - V. Pensieri / V. Allende n. 11 LIVORNO (LI)"
-        },
-        {
-          "home": "FORTEZZA BASKET LIVORNO",
-          "away": "BAIA DEL MARINAIO SEI ROSE",
-          "kickoff": "2027-02-03T20:45",
-          "venue": "Palestra 'G.D'Alesio' (Gemini) - Via Oberdan Chiesa,66 LIVORNO (LI)"
-        },
-        {
-          "home": "LIBERTAS LIVORNO 1947",
-          "away": "FORTEZZA BASKET LIVORNO",
-          "kickoff": "2027-02-08T19:30",
-          "venue": "Palestra Via Pera - Via Pera 20 LIVORNO (LI)"
-        },
-        {
-          "home": "GMV BASKET - BIANCA",
-          "away": "BAIA DEL MARINAIO SEI ROSE",
-          "kickoff": "2027-02-08T19:45",
-          "venue": "PALESTRA POSSENTI - VIA POSSENTI SNC PISA (PI)"
-        },
-        {
-          "home": "T.C.E. ENERGIE U.S. LIVORNO",
-          "away": "GRUPPO GRANCHI VOLTERRA",
-          "kickoff": "2027-02-10T20:30",
-          "venue": "PALACOSMELLI - V. Pensieri / V. Allende n. 11 LIVORNO (LI)"
-        },
-        {
-          "home": "G.S. PALL. VALDERA",
-          "away": "LIBERTAS LIVORNO 1947",
-          "kickoff": "2027-02-13T18:00",
-          "venue": "PALAZZETTO - Via Niccolini CAPANNOLI (PI)"
-        },
-        {
-          "home": "FORTEZZA BASKET LIVORNO",
-          "away": "GMV BASKET - BIANCA",
-          "kickoff": "2027-02-14T11:00",
-          "venue": "Palestra 'G.D'Alesio' (Gemini) - Via Oberdan Chiesa,66 LIVORNO (LI)"
-        },
-        {
-          "home": "BAIA DEL MARINAIO SEI ROSE",
-          "away": "T.C.E. ENERGIE U.S. LIVORNO",
-          "kickoff": "2027-02-15T20:30",
-          "venue": "TENSOSTRUTTURA ROSIGNANO - Via Borsellino ROSIGNANO MARITTIMO (LI)"
-        }
-      ]
+      "extra_scores": 1
     },
     "C": {
       "official": {
@@ -2472,6 +5332,116 @@
           "pa": 391
         }
       },
+      "schedule": [
+        {
+          "home": "JUVE PONTEDERA",
+          "away": "POL. BASKET CERRETESE",
+          "kickoff": "2027-01-10T11:00",
+          "venue": "PAL.TO DELLO SPORT 'E. ZOLI' - Via Costituzione PONTEDERA (PI)"
+        },
+        {
+          "home": "ETRUSCA BASKET",
+          "away": "DREAM BASKET PISA",
+          "kickoff": "2027-01-10T11:30",
+          "venue": "Pal.Fontevivo San miniato - Via Fontevivo, 1 SAN MINIATO (PI)"
+        },
+        {
+          "home": "FOLGORE FUCECCHIO VERDE",
+          "away": "NUOVO BASKET ALTOPASCIO",
+          "kickoff": "2027-01-11T19:00",
+          "venue": "Palasport Fucecchio (FI) - VIA FUCECCHIELLO, 8 FUCECCHIO (FI)"
+        },
+        {
+          "home": "DREAM BASKET PISA",
+          "away": "FOLGORE FUCECCHIO VERDE",
+          "kickoff": "2027-01-16T20:45",
+          "venue": "Paladream Rosso - Via Gioacchino Belli 1 PISA (PI)"
+        },
+        {
+          "home": "GMV BASKET - VERDE",
+          "away": "JUVE PONTEDERA",
+          "kickoff": "2027-01-16T21:00",
+          "venue": "Pal. Comunale - Via Sartori, 28 SAN GIULIANO TERME (PI)"
+        },
+        {
+          "home": "NUOVO BASKET ALTOPASCIO",
+          "away": "ETRUSCA BASKET",
+          "kickoff": "2027-01-17T15:00",
+          "venue": "PALESTRA - Via Marconi 74 ALTOPASCIO (LU)"
+        },
+        {
+          "home": "NUOVO BASKET ALTOPASCIO",
+          "away": "POL. BASKET CERRETESE",
+          "kickoff": "2027-01-23T17:45",
+          "venue": "PALESTRA - Via Marconi 74 ALTOPASCIO (LU)"
+        },
+        {
+          "home": "ETRUSCA BASKET",
+          "away": "JUVE PONTEDERA",
+          "kickoff": "2027-01-23T18:00",
+          "venue": "Pal.Fontevivo San miniato - Via Fontevivo, 1 SAN MINIATO (PI)"
+        },
+        {
+          "home": "FOLGORE FUCECCHIO VERDE",
+          "away": "GMV BASKET - VERDE",
+          "kickoff": "2027-01-26T21:00",
+          "venue": "PALESTRA COMUNALE FUCECCHIO - Via L. Da Vinci FUCECCHIO (FI)"
+        },
+        {
+          "home": "POL. BASKET CERRETESE",
+          "away": "DREAM BASKET PISA",
+          "kickoff": "2027-01-30T18:30",
+          "venue": "Palazzetto Cerreto Guidi - VIA ILDEBRANDINO CERRETO GUIDI (FI)"
+        },
+        {
+          "home": "JUVE PONTEDERA",
+          "away": "FOLGORE FUCECCHIO VERDE",
+          "kickoff": "2027-01-31T15:00",
+          "venue": "PAL.TO DELLO SPORT 'E. ZOLI' - Via Costituzione PONTEDERA (PI)"
+        },
+        {
+          "home": "GMV BASKET - VERDE",
+          "away": "ETRUSCA BASKET",
+          "kickoff": "2027-01-31T18:00",
+          "venue": "Pal. Comunale - Via Sartori, 28 SAN GIULIANO TERME (PI)"
+        },
+        {
+          "home": "ETRUSCA BASKET",
+          "away": "POL. BASKET CERRETESE",
+          "kickoff": "2027-02-07T11:30",
+          "venue": "Pal.Fontevivo San miniato - Via Fontevivo, 1 SAN MINIATO (PI)"
+        },
+        {
+          "home": "GMV BASKET - VERDE",
+          "away": "DREAM BASKET PISA",
+          "kickoff": "2027-02-07T20:00",
+          "venue": "Pal. Comunale - Via Sartori, 28 SAN GIULIANO TERME (PI)"
+        },
+        {
+          "home": "NUOVO BASKET ALTOPASCIO",
+          "away": "JUVE PONTEDERA",
+          "kickoff": "2027-02-08T21:00",
+          "venue": "PALESTRA - Via Marconi 74 ALTOPASCIO (LU)"
+        },
+        {
+          "home": "FOLGORE FUCECCHIO VERDE",
+          "away": "ETRUSCA BASKET",
+          "kickoff": "2027-02-09T21:00",
+          "venue": "PALESTRA COMUNALE FUCECCHIO - Via L. Da Vinci FUCECCHIO (FI)"
+        },
+        {
+          "home": "POL. BASKET CERRETESE",
+          "away": "GMV BASKET - VERDE",
+          "kickoff": "2027-02-14T11:30",
+          "venue": "Palazzetto Cerreto Guidi - VIA ILDEBRANDINO CERRETO GUIDI (FI)"
+        },
+        {
+          "home": "DREAM BASKET PISA",
+          "away": "NUOVO BASKET ALTOPASCIO",
+          "kickoff": "2027-02-14T20:00",
+          "venue": "Paladream Rosso - Via Gioacchino Belli 1 PISA (PI)"
+        }
+      ],
       "scores": [
         {
           "home": "FOLGORE FUCECCHIO VERDE",
@@ -2618,117 +5588,7 @@
           "away_score": 89
         }
       ],
-      "extra_scores": 3,
-      "schedule": [
-        {
-          "home": "JUVE PONTEDERA",
-          "away": "POL. BASKET CERRETESE",
-          "kickoff": "2027-01-10T11:00",
-          "venue": "PAL.TO DELLO SPORT 'E. ZOLI' - Via Costituzione PONTEDERA (PI)"
-        },
-        {
-          "home": "ETRUSCA BASKET",
-          "away": "DREAM BASKET PISA",
-          "kickoff": "2027-01-10T11:30",
-          "venue": "Pal.Fontevivo San miniato - Via Fontevivo, 1 SAN MINIATO (PI)"
-        },
-        {
-          "home": "FOLGORE FUCECCHIO VERDE",
-          "away": "NUOVO BASKET ALTOPASCIO",
-          "kickoff": "2027-01-11T19:00",
-          "venue": "Palasport Fucecchio (FI) - VIA FUCECCHIELLO, 8 FUCECCHIO (FI)"
-        },
-        {
-          "home": "DREAM BASKET PISA",
-          "away": "FOLGORE FUCECCHIO VERDE",
-          "kickoff": "2027-01-16T20:45",
-          "venue": "Paladream Rosso - Via Gioacchino Belli 1 PISA (PI)"
-        },
-        {
-          "home": "GMV BASKET - VERDE",
-          "away": "JUVE PONTEDERA",
-          "kickoff": "2027-01-16T21:00",
-          "venue": "Pal. Comunale - Via Sartori, 28 SAN GIULIANO TERME (PI)"
-        },
-        {
-          "home": "NUOVO BASKET ALTOPASCIO",
-          "away": "ETRUSCA BASKET",
-          "kickoff": "2027-01-17T15:00",
-          "venue": "PALESTRA - Via Marconi 74 ALTOPASCIO (LU)"
-        },
-        {
-          "home": "NUOVO BASKET ALTOPASCIO",
-          "away": "POL. BASKET CERRETESE",
-          "kickoff": "2027-01-23T17:45",
-          "venue": "PALESTRA - Via Marconi 74 ALTOPASCIO (LU)"
-        },
-        {
-          "home": "ETRUSCA BASKET",
-          "away": "JUVE PONTEDERA",
-          "kickoff": "2027-01-23T18:00",
-          "venue": "Pal.Fontevivo San miniato - Via Fontevivo, 1 SAN MINIATO (PI)"
-        },
-        {
-          "home": "FOLGORE FUCECCHIO VERDE",
-          "away": "GMV BASKET - VERDE",
-          "kickoff": "2027-01-26T21:00",
-          "venue": "PALESTRA COMUNALE FUCECCHIO - Via L. Da Vinci FUCECCHIO (FI)"
-        },
-        {
-          "home": "POL. BASKET CERRETESE",
-          "away": "DREAM BASKET PISA",
-          "kickoff": "2027-01-30T18:30",
-          "venue": "Palazzetto Cerreto Guidi - VIA ILDEBRANDINO CERRETO GUIDI (FI)"
-        },
-        {
-          "home": "JUVE PONTEDERA",
-          "away": "FOLGORE FUCECCHIO VERDE",
-          "kickoff": "2027-01-31T15:00",
-          "venue": "PAL.TO DELLO SPORT 'E. ZOLI' - Via Costituzione PONTEDERA (PI)"
-        },
-        {
-          "home": "GMV BASKET - VERDE",
-          "away": "ETRUSCA BASKET",
-          "kickoff": "2027-01-31T18:00",
-          "venue": "Pal. Comunale - Via Sartori, 28 SAN GIULIANO TERME (PI)"
-        },
-        {
-          "home": "ETRUSCA BASKET",
-          "away": "POL. BASKET CERRETESE",
-          "kickoff": "2027-02-07T11:30",
-          "venue": "Pal.Fontevivo San miniato - Via Fontevivo, 1 SAN MINIATO (PI)"
-        },
-        {
-          "home": "GMV BASKET - VERDE",
-          "away": "DREAM BASKET PISA",
-          "kickoff": "2027-02-07T20:00",
-          "venue": "Pal. Comunale - Via Sartori, 28 SAN GIULIANO TERME (PI)"
-        },
-        {
-          "home": "NUOVO BASKET ALTOPASCIO",
-          "away": "JUVE PONTEDERA",
-          "kickoff": "2027-02-08T21:00",
-          "venue": "PALESTRA - Via Marconi 74 ALTOPASCIO (LU)"
-        },
-        {
-          "home": "FOLGORE FUCECCHIO VERDE",
-          "away": "ETRUSCA BASKET",
-          "kickoff": "2027-02-09T21:00",
-          "venue": "PALESTRA COMUNALE FUCECCHIO - Via L. Da Vinci FUCECCHIO (FI)"
-        },
-        {
-          "home": "POL. BASKET CERRETESE",
-          "away": "GMV BASKET - VERDE",
-          "kickoff": "2027-02-14T11:30",
-          "venue": "Palazzetto Cerreto Guidi - VIA ILDEBRANDINO CERRETO GUIDI (FI)"
-        },
-        {
-          "home": "DREAM BASKET PISA",
-          "away": "NUOVO BASKET ALTOPASCIO",
-          "kickoff": "2027-02-14T20:00",
-          "venue": "Paladream Rosso - Via Gioacchino Belli 1 PISA (PI)"
-        }
-      ]
+      "extra_scores": 3
     },
     "D": {
       "official": {
@@ -2782,6 +5642,134 @@
           "pa": 474
         }
       },
+      "schedule": [
+        {
+          "home": "LBL BIANCA",
+          "away": "PALL. MASSA",
+          "kickoff": "2026-12-22T19:00",
+          "venue": "Palestra San Lorenzo - Via di Vaccoli n. 40 - Loc. S LUCCA (LU)"
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "S.C. VELA BASKET",
+          "kickoff": "2026-12-22T20:00",
+          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
+        },
+        {
+          "home": "BCL LUCCA",
+          "away": "PALL. AUDAX CARRARA",
+          "kickoff": "2026-12-29T21:00",
+          "venue": "PALAZZETTO S. CONCORDIO (LU) - PIAZZALE A. MORO, 191 LUCCA (LU)"
+        },
+        {
+          "home": "PALL. MASSA",
+          "away": "BCL LUCCA",
+          "kickoff": "2027-01-07T18:30",
+          "venue": "PALAZZETTO DELLO SPORT - VIA DEGLI OLIVETI 84 MASSA (MS)"
+        },
+        {
+          "home": "POL. PONTREMOLESE",
+          "away": "LUDEC 91",
+          "kickoff": "2027-01-10T18:30",
+          "venue": "PALESTRA COMUNALE FILATTIERA - VIA PRADAROLA FILATTIERA (MS)"
+        },
+        {
+          "home": "S.C. VELA BASKET",
+          "away": "PALL. AUDAX CARRARA",
+          "kickoff": "2027-01-12T21:00",
+          "venue": "Palasport Pisc Com. Camaiore - dello Stadio, 1 CAMAIORE (LU)"
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "PALL. AUDAX CARRARA",
+          "kickoff": "2027-01-17T11:30",
+          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
+        },
+        {
+          "home": "S.C. VELA BASKET",
+          "away": "LBL BIANCA",
+          "kickoff": "2027-01-19T21:00",
+          "venue": "Palasport Pisc Com. Camaiore - dello Stadio, 1 CAMAIORE (LU)"
+        },
+        {
+          "home": "BCL LUCCA",
+          "away": "S.C. VELA BASKET",
+          "kickoff": "2027-01-22T21:00",
+          "venue": "PALAZZETTO S. CONCORDIO (LU) - PIAZZALE A. MORO, 191 LUCCA (LU)"
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "LBL BIANCA",
+          "kickoff": "2027-01-23T18:00",
+          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
+        },
+        {
+          "home": "PALL. AUDAX CARRARA",
+          "away": "PALL. MASSA",
+          "kickoff": "2027-01-26T18:30",
+          "venue": "PALASPORT Avenza - Via Giovan Pietro 12 CARRARA (MS)"
+        },
+        {
+          "home": "PALL. MASSA",
+          "away": "POL. PONTREMOLESE",
+          "kickoff": "2027-01-28T19:00",
+          "venue": "PALAZZETTO DELLO SPORT - VIA DEGLI OLIVETI 84 MASSA (MS)"
+        },
+        {
+          "home": "PALL. AUDAX CARRARA",
+          "away": "LBL BIANCA",
+          "kickoff": "2027-02-02T18:30",
+          "venue": "PALASPORT Avenza - Via Giovan Pietro 12 CARRARA (MS)"
+        },
+        {
+          "home": "S.C. VELA BASKET",
+          "away": "POL. PONTREMOLESE",
+          "kickoff": "2027-02-02T21:00",
+          "venue": "Palasport Pisc Com. Camaiore - dello Stadio, 1 CAMAIORE (LU)"
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "BCL LUCCA",
+          "kickoff": "2027-02-02T21:15",
+          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
+        },
+        {
+          "home": "PALL. MASSA",
+          "away": "S.C. VELA BASKET",
+          "kickoff": "2027-02-04T19:00",
+          "venue": "PALAZZETTO DELLO SPORT - VIA DEGLI OLIVETI 84 MASSA (MS)"
+        },
+        {
+          "home": "POL. PONTREMOLESE",
+          "away": "PALL. AUDAX CARRARA",
+          "kickoff": "2027-02-06T18:00",
+          "venue": "Palasport (parquet) - Via Sforza n. 50 PONTREMOLI (MS)"
+        },
+        {
+          "home": "BCL LUCCA",
+          "away": "LBL BIANCA",
+          "kickoff": "2027-02-06T20:30",
+          "venue": "PALAZZETTO S. CONCORDIO (LU) - PIAZZALE A. MORO, 191 LUCCA (LU)"
+        },
+        {
+          "home": "PALL. AUDAX CARRARA",
+          "away": "BCL LUCCA",
+          "kickoff": "2027-02-09T18:30",
+          "venue": "PALASPORT Avenza - Via Giovan Pietro 12 CARRARA (MS)"
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "PALL. MASSA",
+          "kickoff": "2027-02-09T21:00",
+          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
+        },
+        {
+          "home": "LBL BIANCA",
+          "away": "POL. PONTREMOLESE",
+          "kickoff": "2027-02-13T20:00",
+          "venue": "Palestra San Lorenzo - Via di Vaccoli n. 40 - Loc. S LUCCA (LU)"
+        }
+      ],
       "scores": [
         {
           "home": "PALL. MASSA",
@@ -2910,135 +5898,7 @@
           "away_score": 83
         }
       ],
-      "extra_scores": 1,
-      "schedule": [
-        {
-          "home": "LBL BIANCA",
-          "away": "PALL. MASSA",
-          "kickoff": "2026-12-22T19:00",
-          "venue": "Palestra San Lorenzo - Via di Vaccoli n. 40 - Loc. S LUCCA (LU)"
-        },
-        {
-          "home": "LUDEC 91",
-          "away": "S.C. VELA BASKET",
-          "kickoff": "2026-12-22T20:00",
-          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
-        },
-        {
-          "home": "BCL LUCCA",
-          "away": "PALL. AUDAX CARRARA",
-          "kickoff": "2026-12-29T21:00",
-          "venue": "PALAZZETTO S. CONCORDIO (LU) - PIAZZALE A. MORO, 191 LUCCA (LU)"
-        },
-        {
-          "home": "PALL. MASSA",
-          "away": "BCL LUCCA",
-          "kickoff": "2027-01-07T18:30",
-          "venue": "PALAZZETTO DELLO SPORT - VIA DEGLI OLIVETI 84 MASSA (MS)"
-        },
-        {
-          "home": "POL. PONTREMOLESE",
-          "away": "LUDEC 91",
-          "kickoff": "2027-01-10T18:30",
-          "venue": "PALESTRA COMUNALE FILATTIERA - VIA PRADAROLA FILATTIERA (MS)"
-        },
-        {
-          "home": "S.C. VELA BASKET",
-          "away": "PALL. AUDAX CARRARA",
-          "kickoff": "2027-01-12T21:00",
-          "venue": "Palasport Pisc Com. Camaiore - dello Stadio, 1 CAMAIORE (LU)"
-        },
-        {
-          "home": "LUDEC 91",
-          "away": "PALL. AUDAX CARRARA",
-          "kickoff": "2027-01-17T11:30",
-          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
-        },
-        {
-          "home": "S.C. VELA BASKET",
-          "away": "LBL BIANCA",
-          "kickoff": "2027-01-19T21:00",
-          "venue": "Palasport Pisc Com. Camaiore - dello Stadio, 1 CAMAIORE (LU)"
-        },
-        {
-          "home": "BCL LUCCA",
-          "away": "S.C. VELA BASKET",
-          "kickoff": "2027-01-22T21:00",
-          "venue": "PALAZZETTO S. CONCORDIO (LU) - PIAZZALE A. MORO, 191 LUCCA (LU)"
-        },
-        {
-          "home": "LUDEC 91",
-          "away": "LBL BIANCA",
-          "kickoff": "2027-01-23T18:00",
-          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
-        },
-        {
-          "home": "PALL. AUDAX CARRARA",
-          "away": "PALL. MASSA",
-          "kickoff": "2027-01-26T18:30",
-          "venue": "PALASPORT Avenza - Via Giovan Pietro 12 CARRARA (MS)"
-        },
-        {
-          "home": "PALL. MASSA",
-          "away": "POL. PONTREMOLESE",
-          "kickoff": "2027-01-28T19:00",
-          "venue": "PALAZZETTO DELLO SPORT - VIA DEGLI OLIVETI 84 MASSA (MS)"
-        },
-        {
-          "home": "PALL. AUDAX CARRARA",
-          "away": "LBL BIANCA",
-          "kickoff": "2027-02-02T18:30",
-          "venue": "PALASPORT Avenza - Via Giovan Pietro 12 CARRARA (MS)"
-        },
-        {
-          "home": "S.C. VELA BASKET",
-          "away": "POL. PONTREMOLESE",
-          "kickoff": "2027-02-02T21:00",
-          "venue": "Palasport Pisc Com. Camaiore - dello Stadio, 1 CAMAIORE (LU)"
-        },
-        {
-          "home": "LUDEC 91",
-          "away": "BCL LUCCA",
-          "kickoff": "2027-02-02T21:15",
-          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
-        },
-        {
-          "home": "PALL. MASSA",
-          "away": "S.C. VELA BASKET",
-          "kickoff": "2027-02-04T19:00",
-          "venue": "PALAZZETTO DELLO SPORT - VIA DEGLI OLIVETI 84 MASSA (MS)"
-        },
-        {
-          "home": "POL. PONTREMOLESE",
-          "away": "PALL. AUDAX CARRARA",
-          "kickoff": "2027-02-06T18:00",
-          "venue": "Palasport (parquet) - Via Sforza n. 50 PONTREMOLI (MS)"
-        },
-        {
-          "home": "BCL LUCCA",
-          "away": "LBL BIANCA",
-          "kickoff": "2027-02-06T20:30",
-          "venue": "PALAZZETTO S. CONCORDIO (LU) - PIAZZALE A. MORO, 191 LUCCA (LU)"
-        },
-        {
-          "home": "PALL. AUDAX CARRARA",
-          "away": "BCL LUCCA",
-          "kickoff": "2027-02-09T18:30",
-          "venue": "PALASPORT Avenza - Via Giovan Pietro 12 CARRARA (MS)"
-        },
-        {
-          "home": "LUDEC 91",
-          "away": "PALL. MASSA",
-          "kickoff": "2027-02-09T21:00",
-          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
-        },
-        {
-          "home": "LBL BIANCA",
-          "away": "POL. PONTREMOLESE",
-          "kickoff": "2027-02-13T20:00",
-          "venue": "Palestra San Lorenzo - Via di Vaccoli n. 40 - Loc. S LUCCA (LU)"
-        }
-      ]
+      "extra_scores": 1
     },
     "E": {
       "official": {
@@ -3092,6 +5952,128 @@
           "pa": 516
         }
       },
+      "schedule": [
+        {
+          "home": "BOTTEGONE BASKET JUNIOR",
+          "away": "MONTECATINI BASKET JUNIOR",
+          "kickoff": "2026-12-21T19:00",
+          "venue": "Scuola M. L. King - Via Santi Loc. Bottegone PISTOIA (PT)"
+        },
+        {
+          "home": "PALL. ENDAS PISTOIA",
+          "away": "BASKET MASSA E COZZILE",
+          "kickoff": "2026-12-21T20:30",
+          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
+        },
+        {
+          "home": "MONTECATINI BASKET JUNIOR",
+          "away": "PALL. ENDAS PISTOIA",
+          "kickoff": "2027-01-10T09:15",
+          "venue": "PALAVINCI - CAMPO B - VIA L. DA VINCI 50 MONTECATINI-TERME (PT)"
+        },
+        {
+          "home": "CESTISTICA AUDACE PESCIA",
+          "away": "PALL. PRATO DRAGONS BLU",
+          "kickoff": "2027-01-11T19:30",
+          "venue": "Palazzetto Borrelli Pescia - Via Galilei 22 PESCIA (PT)"
+        },
+        {
+          "home": "LBL ROSSA",
+          "away": "BOTTEGONE BASKET JUNIOR",
+          "kickoff": "2027-01-12T21:15",
+          "venue": "PALESTRA їMATTEOTTIї - Via Matteotti - S. Anna LUCCA (LU)"
+        },
+        {
+          "home": "PALL. PRATO DRAGONS BLU",
+          "away": "BASKET MASSA E COZZILE",
+          "kickoff": "2027-01-16T18:00",
+          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
+        },
+        {
+          "home": "PALL. ENDAS PISTOIA",
+          "away": "BOTTEGONE BASKET JUNIOR",
+          "kickoff": "2027-01-18T20:45",
+          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
+        },
+        {
+          "home": "LBL ROSSA",
+          "away": "CESTISTICA AUDACE PESCIA",
+          "kickoff": "2027-01-19T21:15",
+          "venue": "PALESTRA їMATTEOTTIї - Via Matteotti - S. Anna LUCCA (LU)"
+        },
+        {
+          "home": "BASKET MASSA E COZZILE",
+          "away": "LBL ROSSA",
+          "kickoff": "2027-01-23T16:00",
+          "venue": "PALABRIZZI - VIA TOGLIATTI, 1 MASSA E COZZILE (PT)"
+        },
+        {
+          "home": "CESTISTICA AUDACE PESCIA",
+          "away": "PALL. ENDAS PISTOIA",
+          "kickoff": "2027-01-23T18:30",
+          "venue": "Palazzetto Borrelli Pescia - Via Galilei 22 PESCIA (PT)"
+        },
+        {
+          "home": "PALL. PRATO DRAGONS BLU",
+          "away": "BOTTEGONE BASKET JUNIOR",
+          "kickoff": "2027-01-27T19:00",
+          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
+        },
+        {
+          "home": "MONTECATINI BASKET JUNIOR",
+          "away": "PALL. PRATO DRAGONS BLU",
+          "kickoff": "2027-01-28T19:50",
+          "venue": "PALAVINCI - CAMPO B - VIA L. DA VINCI 50 MONTECATINI-TERME (PT)"
+        },
+        {
+          "home": "CESTISTICA AUDACE PESCIA",
+          "away": "BASKET MASSA E COZZILE",
+          "kickoff": "2027-01-30T18:30",
+          "venue": "Palazzetto Borrelli Pescia - Via Galilei 22 PESCIA (PT)"
+        },
+        {
+          "home": "LBL ROSSA",
+          "away": "MONTECATINI BASKET JUNIOR",
+          "kickoff": "2027-02-02T21:15",
+          "venue": "PALESTRA їMATTEOTTIї - Via Matteotti - S. Anna LUCCA (LU)"
+        },
+        {
+          "home": "PALL. ENDAS PISTOIA",
+          "away": "PALL. PRATO DRAGONS BLU",
+          "kickoff": "2027-02-06T15:30",
+          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
+        },
+        {
+          "home": "MONTECATINI BASKET JUNIOR",
+          "away": "BASKET MASSA E COZZILE",
+          "kickoff": "2027-02-06T18:00",
+          "venue": "PALAVINCI - CAMPO B - VIA L. DA VINCI 50 MONTECATINI-TERME (PT)"
+        },
+        {
+          "home": "BOTTEGONE BASKET JUNIOR",
+          "away": "CESTISTICA AUDACE PESCIA",
+          "kickoff": "2027-02-08T19:00",
+          "venue": "Scuola M. L. King - Via Santi Loc. Bottegone PISTOIA (PT)"
+        },
+        {
+          "home": "BASKET MASSA E COZZILE",
+          "away": "BOTTEGONE BASKET JUNIOR",
+          "kickoff": "2027-02-09T20:00",
+          "venue": "PALABRIZZI - VIA TOGLIATTI, 1 MASSA E COZZILE (PT)"
+        },
+        {
+          "home": "LBL ROSSA",
+          "away": "PALL. ENDAS PISTOIA",
+          "kickoff": "2027-02-09T21:15",
+          "venue": "PALESTRA їMATTEOTTIї - Via Matteotti - S. Anna LUCCA (LU)"
+        },
+        {
+          "home": "CESTISTICA AUDACE PESCIA",
+          "away": "MONTECATINI BASKET JUNIOR",
+          "kickoff": "2027-02-13T18:30",
+          "venue": "Palazzetto Borrelli Pescia - Via Galilei 22 PESCIA (PT)"
+        }
+      ],
       "scores": [
         {
           "home": "MONTECATINI BASKET JUNIOR",
@@ -3226,129 +6208,7 @@
           "away_score": 51
         }
       ],
-      "extra_scores": 1,
-      "schedule": [
-        {
-          "home": "BOTTEGONE BASKET JUNIOR",
-          "away": "MONTECATINI BASKET JUNIOR",
-          "kickoff": "2026-12-21T19:00",
-          "venue": "Scuola M. L. King - Via Santi Loc. Bottegone PISTOIA (PT)"
-        },
-        {
-          "home": "PALL. ENDAS PISTOIA",
-          "away": "BASKET MASSA E COZZILE",
-          "kickoff": "2026-12-21T20:30",
-          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
-        },
-        {
-          "home": "MONTECATINI BASKET JUNIOR",
-          "away": "PALL. ENDAS PISTOIA",
-          "kickoff": "2027-01-10T09:15",
-          "venue": "PALAVINCI - CAMPO B - VIA L. DA VINCI 50 MONTECATINI-TERME (PT)"
-        },
-        {
-          "home": "CESTISTICA AUDACE PESCIA",
-          "away": "PALL. PRATO DRAGONS BLU",
-          "kickoff": "2027-01-11T19:30",
-          "venue": "Palazzetto Borrelli Pescia - Via Galilei 22 PESCIA (PT)"
-        },
-        {
-          "home": "LBL ROSSA",
-          "away": "BOTTEGONE BASKET JUNIOR",
-          "kickoff": "2027-01-12T21:15",
-          "venue": "PALESTRA їMATTEOTTIї - Via Matteotti - S. Anna LUCCA (LU)"
-        },
-        {
-          "home": "PALL. PRATO DRAGONS BLU",
-          "away": "BASKET MASSA E COZZILE",
-          "kickoff": "2027-01-16T18:00",
-          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
-        },
-        {
-          "home": "PALL. ENDAS PISTOIA",
-          "away": "BOTTEGONE BASKET JUNIOR",
-          "kickoff": "2027-01-18T20:45",
-          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
-        },
-        {
-          "home": "LBL ROSSA",
-          "away": "CESTISTICA AUDACE PESCIA",
-          "kickoff": "2027-01-19T21:15",
-          "venue": "PALESTRA їMATTEOTTIї - Via Matteotti - S. Anna LUCCA (LU)"
-        },
-        {
-          "home": "BASKET MASSA E COZZILE",
-          "away": "LBL ROSSA",
-          "kickoff": "2027-01-23T16:00",
-          "venue": "PALABRIZZI - VIA TOGLIATTI, 1 MASSA E COZZILE (PT)"
-        },
-        {
-          "home": "CESTISTICA AUDACE PESCIA",
-          "away": "PALL. ENDAS PISTOIA",
-          "kickoff": "2027-01-23T18:30",
-          "venue": "Palazzetto Borrelli Pescia - Via Galilei 22 PESCIA (PT)"
-        },
-        {
-          "home": "PALL. PRATO DRAGONS BLU",
-          "away": "BOTTEGONE BASKET JUNIOR",
-          "kickoff": "2027-01-27T19:00",
-          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
-        },
-        {
-          "home": "MONTECATINI BASKET JUNIOR",
-          "away": "PALL. PRATO DRAGONS BLU",
-          "kickoff": "2027-01-28T19:50",
-          "venue": "PALAVINCI - CAMPO B - VIA L. DA VINCI 50 MONTECATINI-TERME (PT)"
-        },
-        {
-          "home": "CESTISTICA AUDACE PESCIA",
-          "away": "BASKET MASSA E COZZILE",
-          "kickoff": "2027-01-30T18:30",
-          "venue": "Palazzetto Borrelli Pescia - Via Galilei 22 PESCIA (PT)"
-        },
-        {
-          "home": "LBL ROSSA",
-          "away": "MONTECATINI BASKET JUNIOR",
-          "kickoff": "2027-02-02T21:15",
-          "venue": "PALESTRA їMATTEOTTIї - Via Matteotti - S. Anna LUCCA (LU)"
-        },
-        {
-          "home": "PALL. ENDAS PISTOIA",
-          "away": "PALL. PRATO DRAGONS BLU",
-          "kickoff": "2027-02-06T15:30",
-          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
-        },
-        {
-          "home": "MONTECATINI BASKET JUNIOR",
-          "away": "BASKET MASSA E COZZILE",
-          "kickoff": "2027-02-06T18:00",
-          "venue": "PALAVINCI - CAMPO B - VIA L. DA VINCI 50 MONTECATINI-TERME (PT)"
-        },
-        {
-          "home": "BOTTEGONE BASKET JUNIOR",
-          "away": "CESTISTICA AUDACE PESCIA",
-          "kickoff": "2027-02-08T19:00",
-          "venue": "Scuola M. L. King - Via Santi Loc. Bottegone PISTOIA (PT)"
-        },
-        {
-          "home": "BASKET MASSA E COZZILE",
-          "away": "BOTTEGONE BASKET JUNIOR",
-          "kickoff": "2027-02-09T20:00",
-          "venue": "PALABRIZZI - VIA TOGLIATTI, 1 MASSA E COZZILE (PT)"
-        },
-        {
-          "home": "LBL ROSSA",
-          "away": "PALL. ENDAS PISTOIA",
-          "kickoff": "2027-02-09T21:15",
-          "venue": "PALESTRA їMATTEOTTIї - Via Matteotti - S. Anna LUCCA (LU)"
-        },
-        {
-          "home": "CESTISTICA AUDACE PESCIA",
-          "away": "MONTECATINI BASKET JUNIOR",
-          "kickoff": "2027-02-13T18:30",
-          "venue": "Palazzetto Borrelli Pescia - Via Galilei 22 PESCIA (PT)"
-        }
-      ]
+      "extra_scores": 1
     },
     "F": {
       "official": {
@@ -3409,6 +6269,158 @@
           "pa": 434
         }
       },
+      "schedule": [
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "DIFE LELLA BASKET",
+          "kickoff": "2026-12-21T20:15",
+          "venue": "PALANENNI - Via Pietro Nenni 2 VAIANO (PO)"
+        },
+        {
+          "home": "PALL. PRATO DRAGONS ROSSA",
+          "away": "UNION BASKET CAMPI",
+          "kickoff": "2027-01-09T21:00",
+          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
+        },
+        {
+          "home": "MONTEMURLO BASKET",
+          "away": "DIFE LELLA BASKET",
+          "kickoff": "2027-01-09T21:30",
+          "venue": "PALAZZETTO - Via Pantano MONTEMURLO (PO)"
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "C. MINIBASKET VALBISENZIO",
+          "kickoff": "2027-01-12T20:30",
+          "venue": "S.Media L. Medici Barb.Mugello - Via Mons. Agresti n. 18 BARBERINO DI MUGELLO (FI)"
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "APD SANTO STEFANO",
+          "kickoff": "2027-01-13T19:50",
+          "venue": "PALAMELO - Via Arcoveggio QUARRATA (PT)"
+        },
+        {
+          "home": "DIFE LELLA BASKET",
+          "away": "PALL. PRATO DRAGONS ROSSA",
+          "kickoff": "2027-01-15T21:30",
+          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
+        },
+        {
+          "home": "APD SANTO STEFANO",
+          "away": "UNION BASKET CAMPI",
+          "kickoff": "2027-01-18T19:30",
+          "venue": "Fond Spazio Reale San Donnino - Via Di San Donnino 6 CAMPI BISENZIO (FI)"
+        },
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "MONTEMURLO BASKET",
+          "kickoff": "2027-01-18T21:15",
+          "venue": "PALANENNI - Via Pietro Nenni 2 VAIANO (PO)"
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "MUGELLO BASKET",
+          "kickoff": "2027-01-19T19:50",
+          "venue": "PALAMELO - Via Arcoveggio QUARRATA (PT)"
+        },
+        {
+          "home": "PALL. PRATO DRAGONS ROSSA",
+          "away": "C. MINIBASKET VALBISENZIO",
+          "kickoff": "2027-01-24T09:30",
+          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
+        },
+        {
+          "home": "MONTEMURLO BASKET",
+          "away": "DANY BASKET QUARRATA",
+          "kickoff": "2027-01-24T14:30",
+          "venue": "PALAZZETTO - Via Pantano MONTEMURLO (PO)"
+        },
+        {
+          "home": "UNION BASKET CAMPI",
+          "away": "DIFE LELLA BASKET",
+          "kickoff": "2027-01-24T15:00",
+          "venue": "PALAZZETTO BUZZI - Viale Della Repubblica PRATO (PO)"
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "APD SANTO STEFANO",
+          "kickoff": "2027-01-26T20:30",
+          "venue": "S.Media L. Medici Barb.Mugello - Via Mons. Agresti n. 18 BARBERINO DI MUGELLO (FI)"
+        },
+        {
+          "home": "APD SANTO STEFANO",
+          "away": "DIFE LELLA BASKET",
+          "kickoff": "2027-01-30T17:00",
+          "venue": "Fond Spazio Reale San Donnino - Via Di San Donnino 6 CAMPI BISENZIO (FI)"
+        },
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "UNION BASKET CAMPI",
+          "kickoff": "2027-01-30T20:30",
+          "venue": "PALANENNI - Via Pietro Nenni 2 VAIANO (PO)"
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "MONTEMURLO BASKET",
+          "kickoff": "2027-02-01T18:20",
+          "venue": "S.Media L. Medici Barb.Mugello - Via Mons. Agresti n. 18 BARBERINO DI MUGELLO (FI)"
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "PALL. PRATO DRAGONS ROSSA",
+          "kickoff": "2027-02-03T19:50",
+          "venue": "PALAMELO - Via Arcoveggio QUARRATA (PT)"
+        },
+        {
+          "home": "DIFE LELLA BASKET",
+          "away": "C. MINIBASKET VALBISENZIO",
+          "kickoff": "2027-02-05T21:30",
+          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
+        },
+        {
+          "home": "PALL. PRATO DRAGONS ROSSA",
+          "away": "MUGELLO BASKET",
+          "kickoff": "2027-02-07T11:30",
+          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
+        },
+        {
+          "home": "UNION BASKET CAMPI",
+          "away": "DANY BASKET QUARRATA",
+          "kickoff": "2027-02-07T19:30",
+          "venue": "Palestra V.Barberinese CampiBi - Via Barberinese 159 CAMPI BISENZIO (FI)"
+        },
+        {
+          "home": "APD SANTO STEFANO",
+          "away": "MONTEMURLO BASKET",
+          "kickoff": "2027-02-08T19:30",
+          "venue": "Fond Spazio Reale San Donnino - Via Di San Donnino 6 CAMPI BISENZIO (FI)"
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "DIFE LELLA BASKET",
+          "kickoff": "2027-02-10T19:50",
+          "venue": "PALAMELO - Via Arcoveggio QUARRATA (PT)"
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "UNION BASKET CAMPI",
+          "kickoff": "2027-02-13T20:15",
+          "venue": "S.Media L. Medici Barb.Mugello - Via Mons. Agresti n. 18 BARBERINO DI MUGELLO (FI)"
+        },
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "APD SANTO STEFANO",
+          "kickoff": "2027-02-13T20:30",
+          "venue": "PALANENNI - Via Pietro Nenni 2 VAIANO (PO)"
+        },
+        {
+          "home": "MONTEMURLO BASKET",
+          "away": "PALL. PRATO DRAGONS ROSSA",
+          "kickoff": "2027-02-13T21:30",
+          "venue": "PALAZZETTO - Via Pantano MONTEMURLO (PO)"
+        }
+      ],
       "scores": [
         {
           "home": "PALL. PRATO DRAGONS ROSSA",
@@ -3597,159 +6609,7 @@
           "away_score": 44
         }
       ],
-      "extra_scores": 4,
-      "schedule": [
-        {
-          "home": "C. MINIBASKET VALBISENZIO",
-          "away": "DIFE LELLA BASKET",
-          "kickoff": "2026-12-21T20:15",
-          "venue": "PALANENNI - Via Pietro Nenni 2 VAIANO (PO)"
-        },
-        {
-          "home": "PALL. PRATO DRAGONS ROSSA",
-          "away": "UNION BASKET CAMPI",
-          "kickoff": "2027-01-09T21:00",
-          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
-        },
-        {
-          "home": "MONTEMURLO BASKET",
-          "away": "DIFE LELLA BASKET",
-          "kickoff": "2027-01-09T21:30",
-          "venue": "PALAZZETTO - Via Pantano MONTEMURLO (PO)"
-        },
-        {
-          "home": "MUGELLO BASKET",
-          "away": "C. MINIBASKET VALBISENZIO",
-          "kickoff": "2027-01-12T20:30",
-          "venue": "S.Media L. Medici Barb.Mugello - Via Mons. Agresti n. 18 BARBERINO DI MUGELLO (FI)"
-        },
-        {
-          "home": "DANY BASKET QUARRATA",
-          "away": "APD SANTO STEFANO",
-          "kickoff": "2027-01-13T19:50",
-          "venue": "PALAMELO - Via Arcoveggio QUARRATA (PT)"
-        },
-        {
-          "home": "DIFE LELLA BASKET",
-          "away": "PALL. PRATO DRAGONS ROSSA",
-          "kickoff": "2027-01-15T21:30",
-          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
-        },
-        {
-          "home": "APD SANTO STEFANO",
-          "away": "UNION BASKET CAMPI",
-          "kickoff": "2027-01-18T19:30",
-          "venue": "Fond Spazio Reale San Donnino - Via Di San Donnino 6 CAMPI BISENZIO (FI)"
-        },
-        {
-          "home": "C. MINIBASKET VALBISENZIO",
-          "away": "MONTEMURLO BASKET",
-          "kickoff": "2027-01-18T21:15",
-          "venue": "PALANENNI - Via Pietro Nenni 2 VAIANO (PO)"
-        },
-        {
-          "home": "DANY BASKET QUARRATA",
-          "away": "MUGELLO BASKET",
-          "kickoff": "2027-01-19T19:50",
-          "venue": "PALAMELO - Via Arcoveggio QUARRATA (PT)"
-        },
-        {
-          "home": "PALL. PRATO DRAGONS ROSSA",
-          "away": "C. MINIBASKET VALBISENZIO",
-          "kickoff": "2027-01-24T09:30",
-          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
-        },
-        {
-          "home": "MONTEMURLO BASKET",
-          "away": "DANY BASKET QUARRATA",
-          "kickoff": "2027-01-24T14:30",
-          "venue": "PALAZZETTO - Via Pantano MONTEMURLO (PO)"
-        },
-        {
-          "home": "UNION BASKET CAMPI",
-          "away": "DIFE LELLA BASKET",
-          "kickoff": "2027-01-24T15:00",
-          "venue": "PALAZZETTO BUZZI - Viale Della Repubblica PRATO (PO)"
-        },
-        {
-          "home": "MUGELLO BASKET",
-          "away": "APD SANTO STEFANO",
-          "kickoff": "2027-01-26T20:30",
-          "venue": "S.Media L. Medici Barb.Mugello - Via Mons. Agresti n. 18 BARBERINO DI MUGELLO (FI)"
-        },
-        {
-          "home": "APD SANTO STEFANO",
-          "away": "DIFE LELLA BASKET",
-          "kickoff": "2027-01-30T17:00",
-          "venue": "Fond Spazio Reale San Donnino - Via Di San Donnino 6 CAMPI BISENZIO (FI)"
-        },
-        {
-          "home": "C. MINIBASKET VALBISENZIO",
-          "away": "UNION BASKET CAMPI",
-          "kickoff": "2027-01-30T20:30",
-          "venue": "PALANENNI - Via Pietro Nenni 2 VAIANO (PO)"
-        },
-        {
-          "home": "MUGELLO BASKET",
-          "away": "MONTEMURLO BASKET",
-          "kickoff": "2027-02-01T18:20",
-          "venue": "S.Media L. Medici Barb.Mugello - Via Mons. Agresti n. 18 BARBERINO DI MUGELLO (FI)"
-        },
-        {
-          "home": "DANY BASKET QUARRATA",
-          "away": "PALL. PRATO DRAGONS ROSSA",
-          "kickoff": "2027-02-03T19:50",
-          "venue": "PALAMELO - Via Arcoveggio QUARRATA (PT)"
-        },
-        {
-          "home": "DIFE LELLA BASKET",
-          "away": "C. MINIBASKET VALBISENZIO",
-          "kickoff": "2027-02-05T21:30",
-          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
-        },
-        {
-          "home": "PALL. PRATO DRAGONS ROSSA",
-          "away": "MUGELLO BASKET",
-          "kickoff": "2027-02-07T11:30",
-          "venue": "PALESTRA TOSCANINI - Via Toscanini n. 2 PRATO (PO)"
-        },
-        {
-          "home": "UNION BASKET CAMPI",
-          "away": "DANY BASKET QUARRATA",
-          "kickoff": "2027-02-07T19:30",
-          "venue": "Palestra V.Barberinese CampiBi - Via Barberinese 159 CAMPI BISENZIO (FI)"
-        },
-        {
-          "home": "APD SANTO STEFANO",
-          "away": "MONTEMURLO BASKET",
-          "kickoff": "2027-02-08T19:30",
-          "venue": "Fond Spazio Reale San Donnino - Via Di San Donnino 6 CAMPI BISENZIO (FI)"
-        },
-        {
-          "home": "DANY BASKET QUARRATA",
-          "away": "DIFE LELLA BASKET",
-          "kickoff": "2027-02-10T19:50",
-          "venue": "PALAMELO - Via Arcoveggio QUARRATA (PT)"
-        },
-        {
-          "home": "MUGELLO BASKET",
-          "away": "UNION BASKET CAMPI",
-          "kickoff": "2027-02-13T20:15",
-          "venue": "S.Media L. Medici Barb.Mugello - Via Mons. Agresti n. 18 BARBERINO DI MUGELLO (FI)"
-        },
-        {
-          "home": "C. MINIBASKET VALBISENZIO",
-          "away": "APD SANTO STEFANO",
-          "kickoff": "2027-02-13T20:30",
-          "venue": "PALANENNI - Via Pietro Nenni 2 VAIANO (PO)"
-        },
-        {
-          "home": "MONTEMURLO BASKET",
-          "away": "PALL. PRATO DRAGONS ROSSA",
-          "kickoff": "2027-02-13T21:30",
-          "venue": "PALAZZETTO - Via Pantano MONTEMURLO (PO)"
-        }
-      ]
+      "extra_scores": 4
     },
     "G": {
       "official": {
@@ -3810,6 +6670,170 @@
           "pa": 579
         }
       },
+      "schedule": [
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "D.L.F. FIRENZE BASKET",
+          "kickoff": "2026-12-21T19:30",
+          "venue": "PALACOVERCIANO - Via De Robertis, 21 FIRENZE (FI)"
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "kickoff": "2026-12-22T20:00",
+          "venue": "PALESTRA Scuola Elem M.L.King - Viale Canova 1 FIRENZE (FI)"
+        },
+        {
+          "home": "LAURENZIANA BASKET",
+          "away": "FIRENZE 2",
+          "kickoff": "2027-01-05T21:15",
+          "venue": "PAL.TO SPORT 'P.VALENTI' FI - VIA ALDEROTTI, 26 FIRENZE (FI)"
+        },
+        {
+          "home": "FLORENCE BASKET - BIANCO",
+          "away": "FRECCIA AZZURRA FI BASKET",
+          "kickoff": "2027-01-09T16:00",
+          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "D.L.F. FIRENZE BASKET",
+          "kickoff": "2027-01-10T15:30",
+          "venue": "PALESTRA Scuola Elem M.L.King - Viale Canova 1 FIRENZE (FI)"
+        },
+        {
+          "home": "PALLACANESTRO LIBERI E FORTI",
+          "away": "LAURENZIANA BASKET",
+          "kickoff": "2027-01-12T20:30",
+          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
+        },
+        {
+          "home": "FIRENZE 2",
+          "away": "ENIC PINO BASKET FIRENZE",
+          "kickoff": "2027-01-12T21:00",
+          "venue": "Palestra Kassel - Via Svizzera FIRENZE (FI)"
+        },
+        {
+          "home": "FRECCIA AZZURRA FI BASKET",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "kickoff": "2027-01-17T18:00",
+          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
+        },
+        {
+          "home": "LAURENZIANA BASKET",
+          "away": "D.L.F. FIRENZE BASKET",
+          "kickoff": "2027-01-17T18:00",
+          "venue": "PAL.TO SPORT 'P.VALENTI' FI - VIA ALDEROTTI, 26 FIRENZE (FI)"
+        },
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "BALONCESTO BK FIRENZE",
+          "kickoff": "2027-01-18T19:30",
+          "venue": "PALACOVERCIANO - Via De Robertis, 21 FIRENZE (FI)"
+        },
+        {
+          "home": "FIRENZE 2",
+          "away": "FLORENCE BASKET - BIANCO",
+          "kickoff": "2027-01-19T21:00",
+          "venue": "Palestra Kassel - Via Svizzera FIRENZE (FI)"
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "LAURENZIANA BASKET",
+          "kickoff": "2027-01-23T15:00",
+          "venue": "PALESTRA Scuola Elem M.L.King - Viale Canova 1 FIRENZE (FI)"
+        },
+        {
+          "home": "D.L.F. FIRENZE BASKET",
+          "away": "FRECCIA AZZURRA FI BASKET",
+          "kickoff": "2027-01-24T18:00",
+          "venue": "PALESTRA D.L.F. - Via Paisiello 131 FIRENZE (FI)"
+        },
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "FLORENCE BASKET - BIANCO",
+          "kickoff": "2027-01-25T19:30",
+          "venue": "PALACOVERCIANO - Via De Robertis, 21 FIRENZE (FI)"
+        },
+        {
+          "home": "PALLACANESTRO LIBERI E FORTI",
+          "away": "FIRENZE 2",
+          "kickoff": "2027-01-26T20:30",
+          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
+        },
+        {
+          "home": "FRECCIA AZZURRA FI BASKET",
+          "away": "BALONCESTO BK FIRENZE",
+          "kickoff": "2027-01-30T18:00",
+          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
+        },
+        {
+          "home": "FLORENCE BASKET - BIANCO",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "kickoff": "2027-01-31T15:30",
+          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
+        },
+        {
+          "home": "FIRENZE 2",
+          "away": "D.L.F. FIRENZE BASKET",
+          "kickoff": "2027-02-02T21:00",
+          "venue": "Palestra Kassel - Via Svizzera FIRENZE (FI)"
+        },
+        {
+          "home": "LAURENZIANA BASKET",
+          "away": "ENIC PINO BASKET FIRENZE",
+          "kickoff": "2027-02-02T21:15",
+          "venue": "PAL.TO SPORT 'P.VALENTI' FI - VIA ALDEROTTI, 26 FIRENZE (FI)"
+        },
+        {
+          "home": "LAURENZIANA BASKET",
+          "away": "FRECCIA AZZURRA FI BASKET",
+          "kickoff": "2027-02-07T15:00",
+          "venue": "PAL.TO SPORT 'P.VALENTI' FI - VIA ALDEROTTI, 26 FIRENZE (FI)"
+        },
+        {
+          "home": "D.L.F. FIRENZE BASKET",
+          "away": "FLORENCE BASKET - BIANCO",
+          "kickoff": "2027-02-07T18:00",
+          "venue": "PALESTRA D.L.F. - Via Paisiello 131 FIRENZE (FI)"
+        },
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "kickoff": "2027-02-08T19:30",
+          "venue": "PALACOVERCIANO - Via De Robertis, 21 FIRENZE (FI)"
+        },
+        {
+          "home": "FLORENCE BASKET - BIANCO",
+          "away": "BALONCESTO BK FIRENZE",
+          "kickoff": "2027-02-09T19:30",
+          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
+        },
+        {
+          "home": "FIRENZE 2",
+          "away": "LAURENZIANA BASKET",
+          "kickoff": "2027-02-09T21:00",
+          "venue": "Palestra Kassel - Via Svizzera FIRENZE (FI)"
+        },
+        {
+          "home": "FRECCIA AZZURRA FI BASKET",
+          "away": "ENIC PINO BASKET FIRENZE",
+          "kickoff": "2027-02-13T18:00",
+          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "FIRENZE 2",
+          "kickoff": "2027-02-16T19:15",
+          "venue": "PALESTRA Scuola Elem M.L.King - Viale Canova 1 FIRENZE (FI)"
+        },
+        {
+          "home": "PALLACANESTRO LIBERI E FORTI",
+          "away": "D.L.F. FIRENZE BASKET",
+          "kickoff": "2027-02-16T20:20",
+          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
+        }
+      ],
       "scores": [
         {
           "home": "D.L.F. FIRENZE BASKET",
@@ -3986,171 +7010,7 @@
           "away_score": 82
         }
       ],
-      "extra_scores": 2,
-      "schedule": [
-        {
-          "home": "ENIC PINO BASKET FIRENZE",
-          "away": "D.L.F. FIRENZE BASKET",
-          "kickoff": "2026-12-21T19:30",
-          "venue": "PALACOVERCIANO - Via De Robertis, 21 FIRENZE (FI)"
-        },
-        {
-          "home": "BALONCESTO BK FIRENZE",
-          "away": "PALLACANESTRO LIBERI E FORTI",
-          "kickoff": "2026-12-22T20:00",
-          "venue": "PALESTRA Scuola Elem M.L.King - Viale Canova 1 FIRENZE (FI)"
-        },
-        {
-          "home": "LAURENZIANA BASKET",
-          "away": "FIRENZE 2",
-          "kickoff": "2027-01-05T21:15",
-          "venue": "PAL.TO SPORT 'P.VALENTI' FI - VIA ALDEROTTI, 26 FIRENZE (FI)"
-        },
-        {
-          "home": "FLORENCE BASKET - BIANCO",
-          "away": "FRECCIA AZZURRA FI BASKET",
-          "kickoff": "2027-01-09T16:00",
-          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
-        },
-        {
-          "home": "BALONCESTO BK FIRENZE",
-          "away": "D.L.F. FIRENZE BASKET",
-          "kickoff": "2027-01-10T15:30",
-          "venue": "PALESTRA Scuola Elem M.L.King - Viale Canova 1 FIRENZE (FI)"
-        },
-        {
-          "home": "PALLACANESTRO LIBERI E FORTI",
-          "away": "LAURENZIANA BASKET",
-          "kickoff": "2027-01-12T20:30",
-          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
-        },
-        {
-          "home": "FIRENZE 2",
-          "away": "ENIC PINO BASKET FIRENZE",
-          "kickoff": "2027-01-12T21:00",
-          "venue": "Palestra Kassel - Via Svizzera FIRENZE (FI)"
-        },
-        {
-          "home": "FRECCIA AZZURRA FI BASKET",
-          "away": "PALLACANESTRO LIBERI E FORTI",
-          "kickoff": "2027-01-17T18:00",
-          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
-        },
-        {
-          "home": "LAURENZIANA BASKET",
-          "away": "D.L.F. FIRENZE BASKET",
-          "kickoff": "2027-01-17T18:00",
-          "venue": "PAL.TO SPORT 'P.VALENTI' FI - VIA ALDEROTTI, 26 FIRENZE (FI)"
-        },
-        {
-          "home": "ENIC PINO BASKET FIRENZE",
-          "away": "BALONCESTO BK FIRENZE",
-          "kickoff": "2027-01-18T19:30",
-          "venue": "PALACOVERCIANO - Via De Robertis, 21 FIRENZE (FI)"
-        },
-        {
-          "home": "FIRENZE 2",
-          "away": "FLORENCE BASKET - BIANCO",
-          "kickoff": "2027-01-19T21:00",
-          "venue": "Palestra Kassel - Via Svizzera FIRENZE (FI)"
-        },
-        {
-          "home": "BALONCESTO BK FIRENZE",
-          "away": "LAURENZIANA BASKET",
-          "kickoff": "2027-01-23T15:00",
-          "venue": "PALESTRA Scuola Elem M.L.King - Viale Canova 1 FIRENZE (FI)"
-        },
-        {
-          "home": "D.L.F. FIRENZE BASKET",
-          "away": "FRECCIA AZZURRA FI BASKET",
-          "kickoff": "2027-01-24T18:00",
-          "venue": "PALESTRA D.L.F. - Via Paisiello 131 FIRENZE (FI)"
-        },
-        {
-          "home": "ENIC PINO BASKET FIRENZE",
-          "away": "FLORENCE BASKET - BIANCO",
-          "kickoff": "2027-01-25T19:30",
-          "venue": "PALACOVERCIANO - Via De Robertis, 21 FIRENZE (FI)"
-        },
-        {
-          "home": "PALLACANESTRO LIBERI E FORTI",
-          "away": "FIRENZE 2",
-          "kickoff": "2027-01-26T20:30",
-          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
-        },
-        {
-          "home": "FRECCIA AZZURRA FI BASKET",
-          "away": "BALONCESTO BK FIRENZE",
-          "kickoff": "2027-01-30T18:00",
-          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
-        },
-        {
-          "home": "FLORENCE BASKET - BIANCO",
-          "away": "PALLACANESTRO LIBERI E FORTI",
-          "kickoff": "2027-01-31T15:30",
-          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
-        },
-        {
-          "home": "FIRENZE 2",
-          "away": "D.L.F. FIRENZE BASKET",
-          "kickoff": "2027-02-02T21:00",
-          "venue": "Palestra Kassel - Via Svizzera FIRENZE (FI)"
-        },
-        {
-          "home": "LAURENZIANA BASKET",
-          "away": "ENIC PINO BASKET FIRENZE",
-          "kickoff": "2027-02-02T21:15",
-          "venue": "PAL.TO SPORT 'P.VALENTI' FI - VIA ALDEROTTI, 26 FIRENZE (FI)"
-        },
-        {
-          "home": "LAURENZIANA BASKET",
-          "away": "FRECCIA AZZURRA FI BASKET",
-          "kickoff": "2027-02-07T15:00",
-          "venue": "PAL.TO SPORT 'P.VALENTI' FI - VIA ALDEROTTI, 26 FIRENZE (FI)"
-        },
-        {
-          "home": "D.L.F. FIRENZE BASKET",
-          "away": "FLORENCE BASKET - BIANCO",
-          "kickoff": "2027-02-07T18:00",
-          "venue": "PALESTRA D.L.F. - Via Paisiello 131 FIRENZE (FI)"
-        },
-        {
-          "home": "ENIC PINO BASKET FIRENZE",
-          "away": "PALLACANESTRO LIBERI E FORTI",
-          "kickoff": "2027-02-08T19:30",
-          "venue": "PALACOVERCIANO - Via De Robertis, 21 FIRENZE (FI)"
-        },
-        {
-          "home": "FLORENCE BASKET - BIANCO",
-          "away": "BALONCESTO BK FIRENZE",
-          "kickoff": "2027-02-09T19:30",
-          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
-        },
-        {
-          "home": "FIRENZE 2",
-          "away": "LAURENZIANA BASKET",
-          "kickoff": "2027-02-09T21:00",
-          "venue": "Palestra Kassel - Via Svizzera FIRENZE (FI)"
-        },
-        {
-          "home": "FRECCIA AZZURRA FI BASKET",
-          "away": "ENIC PINO BASKET FIRENZE",
-          "kickoff": "2027-02-13T18:00",
-          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
-        },
-        {
-          "home": "BALONCESTO BK FIRENZE",
-          "away": "FIRENZE 2",
-          "kickoff": "2027-02-16T19:15",
-          "venue": "PALESTRA Scuola Elem M.L.King - Viale Canova 1 FIRENZE (FI)"
-        },
-        {
-          "home": "PALLACANESTRO LIBERI E FORTI",
-          "away": "D.L.F. FIRENZE BASKET",
-          "kickoff": "2027-02-16T20:20",
-          "venue": "PALESTRA SCUOLA VAMBA - Via del Giardino della Bizzarr FIRENZE (FI)"
-        }
-      ]
+      "extra_scores": 2
     },
     "H": {
       "official": {
@@ -4211,6 +7071,176 @@
           "pa": 600
         }
       },
+      "schedule": [
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "A.S. DIL. CUS FIRENZE",
+          "kickoff": "2026-12-20T11:00",
+          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "S.S. VIRTUS CERTALDO",
+          "kickoff": "2026-12-21T20:30",
+          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "BASKET SAN CASCIANO",
+          "kickoff": "2026-12-21T21:15",
+          "venue": "Pal Orlandi - Campo Principale - V. Giovanni XXIII - Montarioso MONTERIGGIONI (SI)"
+        },
+        {
+          "home": "MENS SANA BASKETBALL",
+          "away": "PALL. MAGINOT SIENA",
+          "kickoff": "2027-01-07T20:45",
+          "venue": "PALAESTRA - Viale A. Sclavo 12 SIENA (SI)"
+        },
+        {
+          "home": "PALL. MAGINOT SIENA",
+          "away": "COSTONE SIENA FIDES 1904",
+          "kickoff": "2027-01-09T16:30",
+          "venue": "Pala Vivaldi Virtus Siena - Via Don Perucatti, 7 SIENA (SI)"
+        },
+        {
+          "home": "A.S. DIL. CUS FIRENZE",
+          "away": "POGGIBONSI BASKET",
+          "kickoff": "2027-01-09T18:00",
+          "venue": "PALAZZETTO UNIV. ( MONTALVE) - Via Vittoria della Rovere,40 FIRENZE (FI)"
+        },
+        {
+          "home": "S.S. VIRTUS CERTALDO",
+          "away": "MENS SANA BASKETBALL",
+          "kickoff": "2027-01-10T18:00",
+          "venue": "Palazzetto Sport Certaldo - Localita' Canonica CERTALDO (FI)"
+        },
+        {
+          "home": "BASKET SAN CASCIANO",
+          "away": "FLORENCE BASKET - VIOLA",
+          "kickoff": "2027-01-10T18:00",
+          "venue": "PALESTRA COMUNALE - Via Montopolo SAN CASCIANO IN VAL DI PESA (FI)"
+        },
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "PALL. MAGINOT SIENA",
+          "kickoff": "2027-01-16T16:00",
+          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "S.S. VIRTUS CERTALDO",
+          "kickoff": "2027-01-17T11:30",
+          "venue": "Pal Orlandi - Campo Principale - V. Giovanni XXIII - Montarioso MONTERIGGIONI (SI)"
+        },
+        {
+          "home": "A.S. DIL. CUS FIRENZE",
+          "away": "BASKET SAN CASCIANO",
+          "kickoff": "2027-01-17T15:30",
+          "venue": "PALAZZETTO UNIV. ( MONTALVE) - Via Vittoria della Rovere,40 FIRENZE (FI)"
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "MENS SANA BASKETBALL",
+          "kickoff": "2027-01-18T20:30",
+          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
+        },
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "S.S. VIRTUS CERTALDO",
+          "kickoff": "2027-01-23T16:00",
+          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
+        },
+        {
+          "home": "PALL. MAGINOT SIENA",
+          "away": "A.S. DIL. CUS FIRENZE",
+          "kickoff": "2027-01-23T16:30",
+          "venue": "Pala Vivaldi Virtus Siena - Via Don Perucatti, 7 SIENA (SI)"
+        },
+        {
+          "home": "MENS SANA BASKETBALL",
+          "away": "COSTONE SIENA FIDES 1904",
+          "kickoff": "2027-01-24T11:00",
+          "venue": "PALAESTRA - Viale A. Sclavo 12 SIENA (SI)"
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "BASKET SAN CASCIANO",
+          "kickoff": "2027-01-27T20:15",
+          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
+        },
+        {
+          "home": "S.S. VIRTUS CERTALDO",
+          "away": "A.S. DIL. CUS FIRENZE",
+          "kickoff": "2027-02-01T18:30",
+          "venue": "Palazzetto Sport Certaldo - Localita' Canonica CERTALDO (FI)"
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "POGGIBONSI BASKET",
+          "kickoff": "2027-02-01T21:00",
+          "venue": "Pal Orlandi - Campo Principale - V. Giovanni XXIII - Montarioso MONTERIGGIONI (SI)"
+        },
+        {
+          "home": "MENS SANA BASKETBALL",
+          "away": "FLORENCE BASKET - VIOLA",
+          "kickoff": "2027-02-02T21:00",
+          "venue": "PALAESTRA - Viale A. Sclavo 12 SIENA (SI)"
+        },
+        {
+          "home": "BASKET SAN CASCIANO",
+          "away": "PALL. MAGINOT SIENA",
+          "kickoff": "2027-02-03T19:45",
+          "venue": "PALESTRA COMUNALE - Via Montopolo SAN CASCIANO IN VAL DI PESA (FI)"
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "PALL. MAGINOT SIENA",
+          "kickoff": "2027-02-04T18:45",
+          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
+        },
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "COSTONE SIENA FIDES 1904",
+          "kickoff": "2027-02-06T16:00",
+          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
+        },
+        {
+          "home": "A.S. DIL. CUS FIRENZE",
+          "away": "MENS SANA BASKETBALL",
+          "kickoff": "2027-02-06T18:00",
+          "venue": "PALAZZETTO UNIV. ( MONTALVE) - Via Vittoria della Rovere,40 FIRENZE (FI)"
+        },
+        {
+          "home": "S.S. VIRTUS CERTALDO",
+          "away": "BASKET SAN CASCIANO",
+          "kickoff": "2027-02-07T16:00",
+          "venue": "Palazzetto Sport Certaldo - Localita' Canonica CERTALDO (FI)"
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "FLORENCE BASKET - VIOLA",
+          "kickoff": "2027-02-11T18:45",
+          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "A.S. DIL. CUS FIRENZE",
+          "kickoff": "2027-02-13T17:00",
+          "venue": "Pal Orlandi - Campo Principale - V. Giovanni XXIII - Montarioso MONTERIGGIONI (SI)"
+        },
+        {
+          "home": "PALL. MAGINOT SIENA",
+          "away": "S.S. VIRTUS CERTALDO",
+          "kickoff": "2027-02-13T17:00",
+          "venue": "Pala Vivaldi Virtus Siena - Via Don Perucatti, 7 SIENA (SI)"
+        },
+        {
+          "home": "BASKET SAN CASCIANO",
+          "away": "MENS SANA BASKETBALL",
+          "kickoff": "2027-02-14T18:00",
+          "venue": "PALESTRA COMUNALE - Via Montopolo SAN CASCIANO IN VAL DI PESA (FI)"
+        }
+      ],
       "scores": [
         {
           "home": "BASKET SAN CASCIANO",
@@ -4381,177 +7411,7 @@
           "away_score": 93
         }
       ],
-      "extra_scores": 0,
-      "schedule": [
-        {
-          "home": "FLORENCE BASKET - VIOLA",
-          "away": "A.S. DIL. CUS FIRENZE",
-          "kickoff": "2026-12-20T11:00",
-          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
-        },
-        {
-          "home": "POGGIBONSI BASKET",
-          "away": "S.S. VIRTUS CERTALDO",
-          "kickoff": "2026-12-21T20:30",
-          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
-        },
-        {
-          "home": "COSTONE SIENA FIDES 1904",
-          "away": "BASKET SAN CASCIANO",
-          "kickoff": "2026-12-21T21:15",
-          "venue": "Pal Orlandi - Campo Principale - V. Giovanni XXIII - Montarioso MONTERIGGIONI (SI)"
-        },
-        {
-          "home": "MENS SANA BASKETBALL",
-          "away": "PALL. MAGINOT SIENA",
-          "kickoff": "2027-01-07T20:45",
-          "venue": "PALAESTRA - Viale A. Sclavo 12 SIENA (SI)"
-        },
-        {
-          "home": "PALL. MAGINOT SIENA",
-          "away": "COSTONE SIENA FIDES 1904",
-          "kickoff": "2027-01-09T16:30",
-          "venue": "Pala Vivaldi Virtus Siena - Via Don Perucatti, 7 SIENA (SI)"
-        },
-        {
-          "home": "A.S. DIL. CUS FIRENZE",
-          "away": "POGGIBONSI BASKET",
-          "kickoff": "2027-01-09T18:00",
-          "venue": "PALAZZETTO UNIV. ( MONTALVE) - Via Vittoria della Rovere,40 FIRENZE (FI)"
-        },
-        {
-          "home": "S.S. VIRTUS CERTALDO",
-          "away": "MENS SANA BASKETBALL",
-          "kickoff": "2027-01-10T18:00",
-          "venue": "Palazzetto Sport Certaldo - Localita' Canonica CERTALDO (FI)"
-        },
-        {
-          "home": "BASKET SAN CASCIANO",
-          "away": "FLORENCE BASKET - VIOLA",
-          "kickoff": "2027-01-10T18:00",
-          "venue": "PALESTRA COMUNALE - Via Montopolo SAN CASCIANO IN VAL DI PESA (FI)"
-        },
-        {
-          "home": "FLORENCE BASKET - VIOLA",
-          "away": "PALL. MAGINOT SIENA",
-          "kickoff": "2027-01-16T16:00",
-          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
-        },
-        {
-          "home": "COSTONE SIENA FIDES 1904",
-          "away": "S.S. VIRTUS CERTALDO",
-          "kickoff": "2027-01-17T11:30",
-          "venue": "Pal Orlandi - Campo Principale - V. Giovanni XXIII - Montarioso MONTERIGGIONI (SI)"
-        },
-        {
-          "home": "A.S. DIL. CUS FIRENZE",
-          "away": "BASKET SAN CASCIANO",
-          "kickoff": "2027-01-17T15:30",
-          "venue": "PALAZZETTO UNIV. ( MONTALVE) - Via Vittoria della Rovere,40 FIRENZE (FI)"
-        },
-        {
-          "home": "POGGIBONSI BASKET",
-          "away": "MENS SANA BASKETBALL",
-          "kickoff": "2027-01-18T20:30",
-          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
-        },
-        {
-          "home": "FLORENCE BASKET - VIOLA",
-          "away": "S.S. VIRTUS CERTALDO",
-          "kickoff": "2027-01-23T16:00",
-          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
-        },
-        {
-          "home": "PALL. MAGINOT SIENA",
-          "away": "A.S. DIL. CUS FIRENZE",
-          "kickoff": "2027-01-23T16:30",
-          "venue": "Pala Vivaldi Virtus Siena - Via Don Perucatti, 7 SIENA (SI)"
-        },
-        {
-          "home": "MENS SANA BASKETBALL",
-          "away": "COSTONE SIENA FIDES 1904",
-          "kickoff": "2027-01-24T11:00",
-          "venue": "PALAESTRA - Viale A. Sclavo 12 SIENA (SI)"
-        },
-        {
-          "home": "POGGIBONSI BASKET",
-          "away": "BASKET SAN CASCIANO",
-          "kickoff": "2027-01-27T20:15",
-          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
-        },
-        {
-          "home": "S.S. VIRTUS CERTALDO",
-          "away": "A.S. DIL. CUS FIRENZE",
-          "kickoff": "2027-02-01T18:30",
-          "venue": "Palazzetto Sport Certaldo - Localita' Canonica CERTALDO (FI)"
-        },
-        {
-          "home": "COSTONE SIENA FIDES 1904",
-          "away": "POGGIBONSI BASKET",
-          "kickoff": "2027-02-01T21:00",
-          "venue": "Pal Orlandi - Campo Principale - V. Giovanni XXIII - Montarioso MONTERIGGIONI (SI)"
-        },
-        {
-          "home": "MENS SANA BASKETBALL",
-          "away": "FLORENCE BASKET - VIOLA",
-          "kickoff": "2027-02-02T21:00",
-          "venue": "PALAESTRA - Viale A. Sclavo 12 SIENA (SI)"
-        },
-        {
-          "home": "BASKET SAN CASCIANO",
-          "away": "PALL. MAGINOT SIENA",
-          "kickoff": "2027-02-03T19:45",
-          "venue": "PALESTRA COMUNALE - Via Montopolo SAN CASCIANO IN VAL DI PESA (FI)"
-        },
-        {
-          "home": "POGGIBONSI BASKET",
-          "away": "PALL. MAGINOT SIENA",
-          "kickoff": "2027-02-04T18:45",
-          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
-        },
-        {
-          "home": "FLORENCE BASKET - VIOLA",
-          "away": "COSTONE SIENA FIDES 1904",
-          "kickoff": "2027-02-06T16:00",
-          "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
-        },
-        {
-          "home": "A.S. DIL. CUS FIRENZE",
-          "away": "MENS SANA BASKETBALL",
-          "kickoff": "2027-02-06T18:00",
-          "venue": "PALAZZETTO UNIV. ( MONTALVE) - Via Vittoria della Rovere,40 FIRENZE (FI)"
-        },
-        {
-          "home": "S.S. VIRTUS CERTALDO",
-          "away": "BASKET SAN CASCIANO",
-          "kickoff": "2027-02-07T16:00",
-          "venue": "Palazzetto Sport Certaldo - Localita' Canonica CERTALDO (FI)"
-        },
-        {
-          "home": "POGGIBONSI BASKET",
-          "away": "FLORENCE BASKET - VIOLA",
-          "kickoff": "2027-02-11T18:45",
-          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
-        },
-        {
-          "home": "COSTONE SIENA FIDES 1904",
-          "away": "A.S. DIL. CUS FIRENZE",
-          "kickoff": "2027-02-13T17:00",
-          "venue": "Pal Orlandi - Campo Principale - V. Giovanni XXIII - Montarioso MONTERIGGIONI (SI)"
-        },
-        {
-          "home": "PALL. MAGINOT SIENA",
-          "away": "S.S. VIRTUS CERTALDO",
-          "kickoff": "2027-02-13T17:00",
-          "venue": "Pala Vivaldi Virtus Siena - Via Don Perucatti, 7 SIENA (SI)"
-        },
-        {
-          "home": "BASKET SAN CASCIANO",
-          "away": "MENS SANA BASKETBALL",
-          "kickoff": "2027-02-14T18:00",
-          "venue": "PALESTRA COMUNALE - Via Montopolo SAN CASCIANO IN VAL DI PESA (FI)"
-        }
-      ]
+      "extra_scores": 0
     },
     "I": {
       "official": {
@@ -4605,129 +7465,6 @@
           "pa": 449
         }
       },
-      "scores": [
-        {
-          "home": "SYNERGY BASKET VALDARNO",
-          "away": "SCUOLA BASKET AREZZO",
-          "home_score": 61,
-          "away_score": 51
-        },
-        {
-          "home": "TERRANUOVA BASKET",
-          "away": "BCC V.NO FIORENTINO REGGELLO",
-          "home_score": 56,
-          "away_score": 71
-        },
-        {
-          "home": "CMB VALDARNO",
-          "away": "ARNOPLAST S.R.L. MINIB. ARNO",
-          "home_score": 51,
-          "away_score": 59
-        },
-        {
-          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
-          "away": "TERRANUOVA BASKET",
-          "home_score": 36,
-          "away_score": 90
-        },
-        {
-          "home": "BCC V.NO FIORENTINO REGGELLO",
-          "away": "C.S. PALLACANESTRO POPPI",
-          "home_score": 81,
-          "away_score": 65
-        },
-        {
-          "home": "SCUOLA BASKET AREZZO",
-          "away": "CMB VALDARNO",
-          "home_score": 67,
-          "away_score": 65
-        },
-        {
-          "home": "C.S. PALLACANESTRO POPPI",
-          "away": "TERRANUOVA BASKET",
-          "home_score": 37,
-          "away_score": 88
-        },
-        {
-          "home": "SYNERGY BASKET VALDARNO",
-          "away": "BCC V.NO FIORENTINO REGGELLO",
-          "home_score": 57,
-          "away_score": 88
-        },
-        {
-          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
-          "away": "SCUOLA BASKET AREZZO",
-          "home_score": 72,
-          "away_score": 40
-        },
-        {
-          "home": "TERRANUOVA BASKET",
-          "away": "SYNERGY BASKET VALDARNO",
-          "home_score": 70,
-          "away_score": 24
-        },
-        {
-          "home": "BCC V.NO FIORENTINO REGGELLO",
-          "away": "CMB VALDARNO",
-          "home_score": 65,
-          "away_score": 61
-        },
-        {
-          "home": "SCUOLA BASKET AREZZO",
-          "away": "C.S. PALLACANESTRO POPPI",
-          "home_score": 46,
-          "away_score": 52
-        },
-        {
-          "home": "CMB VALDARNO",
-          "away": "TERRANUOVA BASKET",
-          "home_score": 44,
-          "away_score": 98
-        },
-        {
-          "home": "SYNERGY BASKET VALDARNO",
-          "away": "C.S. PALLACANESTRO POPPI",
-          "home_score": 41,
-          "away_score": 79
-        },
-        {
-          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
-          "away": "BCC V.NO FIORENTINO REGGELLO",
-          "home_score": 65,
-          "away_score": 75
-        },
-        {
-          "home": "BCC V.NO FIORENTINO REGGELLO",
-          "away": "SCUOLA BASKET AREZZO",
-          "home_score": 105,
-          "away_score": 53
-        },
-        {
-          "home": "SYNERGY BASKET VALDARNO",
-          "away": "CMB VALDARNO",
-          "home_score": 56,
-          "away_score": 71
-        },
-        {
-          "home": "SCUOLA BASKET AREZZO",
-          "away": "TERRANUOVA BASKET",
-          "home_score": 33,
-          "away_score": 94
-        },
-        {
-          "home": "CMB VALDARNO",
-          "away": "C.S. PALLACANESTRO POPPI",
-          "home_score": 42,
-          "away_score": 77
-        },
-        {
-          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
-          "away": "SYNERGY BASKET VALDARNO",
-          "home_score": 77,
-          "away_score": 60
-        }
-      ],
-      "extra_scores": 0,
       "schedule": [
         {
           "home": "SCUOLA BASKET AREZZO",
@@ -4861,7 +7598,204 @@
           "kickoff": "2027-02-15T21:00",
           "venue": "Pal.to Comunale S.G.Valdarno - Via Genova SAN GIOVANNI VALDARNO (AR)"
         }
-      ]
+      ],
+      "scores": [
+        {
+          "home": "SYNERGY BASKET VALDARNO",
+          "away": "SCUOLA BASKET AREZZO",
+          "home_score": 61,
+          "away_score": 51
+        },
+        {
+          "home": "TERRANUOVA BASKET",
+          "away": "BCC V.NO FIORENTINO REGGELLO",
+          "home_score": 56,
+          "away_score": 71
+        },
+        {
+          "home": "CMB VALDARNO",
+          "away": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "home_score": 51,
+          "away_score": 59
+        },
+        {
+          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "away": "TERRANUOVA BASKET",
+          "home_score": 36,
+          "away_score": 90
+        },
+        {
+          "home": "BCC V.NO FIORENTINO REGGELLO",
+          "away": "C.S. PALLACANESTRO POPPI",
+          "home_score": 81,
+          "away_score": 65
+        },
+        {
+          "home": "SCUOLA BASKET AREZZO",
+          "away": "CMB VALDARNO",
+          "home_score": 67,
+          "away_score": 65
+        },
+        {
+          "home": "C.S. PALLACANESTRO POPPI",
+          "away": "TERRANUOVA BASKET",
+          "home_score": 37,
+          "away_score": 88
+        },
+        {
+          "home": "SYNERGY BASKET VALDARNO",
+          "away": "BCC V.NO FIORENTINO REGGELLO",
+          "home_score": 57,
+          "away_score": 88
+        },
+        {
+          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "away": "SCUOLA BASKET AREZZO",
+          "home_score": 72,
+          "away_score": 40
+        },
+        {
+          "home": "TERRANUOVA BASKET",
+          "away": "SYNERGY BASKET VALDARNO",
+          "home_score": 70,
+          "away_score": 24
+        },
+        {
+          "home": "BCC V.NO FIORENTINO REGGELLO",
+          "away": "CMB VALDARNO",
+          "home_score": 65,
+          "away_score": 61
+        },
+        {
+          "home": "SCUOLA BASKET AREZZO",
+          "away": "C.S. PALLACANESTRO POPPI",
+          "home_score": 46,
+          "away_score": 52
+        },
+        {
+          "home": "CMB VALDARNO",
+          "away": "TERRANUOVA BASKET",
+          "home_score": 44,
+          "away_score": 98
+        },
+        {
+          "home": "SYNERGY BASKET VALDARNO",
+          "away": "C.S. PALLACANESTRO POPPI",
+          "home_score": 41,
+          "away_score": 79
+        },
+        {
+          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "away": "BCC V.NO FIORENTINO REGGELLO",
+          "home_score": 65,
+          "away_score": 75
+        },
+        {
+          "home": "BCC V.NO FIORENTINO REGGELLO",
+          "away": "SCUOLA BASKET AREZZO",
+          "home_score": 105,
+          "away_score": 53
+        },
+        {
+          "home": "SYNERGY BASKET VALDARNO",
+          "away": "CMB VALDARNO",
+          "home_score": 56,
+          "away_score": 71
+        },
+        {
+          "home": "SCUOLA BASKET AREZZO",
+          "away": "TERRANUOVA BASKET",
+          "home_score": 33,
+          "away_score": 94
+        },
+        {
+          "home": "CMB VALDARNO",
+          "away": "C.S. PALLACANESTRO POPPI",
+          "home_score": 42,
+          "away_score": 77
+        },
+        {
+          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "away": "SYNERGY BASKET VALDARNO",
+          "home_score": 77,
+          "away_score": 60
+        }
+      ],
+      "extra_scores": 0
+    }
+  },
+  "news": {
+    "A": {
+      "since": "2026-12-21T17:20:52+00:00",
+      "checked": "2026-12-21T17:36:06+00:00",
+      "ranks_compared": true,
+      "scores_compared": true,
+      "moves": [],
+      "results": []
+    },
+    "B": {
+      "since": "2026-12-21T17:20:52+00:00",
+      "checked": "2026-12-21T17:36:06+00:00",
+      "ranks_compared": true,
+      "scores_compared": true,
+      "moves": [],
+      "results": []
+    },
+    "C": {
+      "since": "2026-12-21T17:20:52+00:00",
+      "checked": "2026-12-21T17:36:06+00:00",
+      "ranks_compared": true,
+      "scores_compared": true,
+      "moves": [],
+      "results": []
+    },
+    "D": {
+      "since": "2026-12-21T17:20:52+00:00",
+      "checked": "2026-12-21T17:36:06+00:00",
+      "ranks_compared": true,
+      "scores_compared": true,
+      "moves": [],
+      "results": []
+    },
+    "E": {
+      "since": "2026-12-21T17:20:52+00:00",
+      "checked": "2026-12-21T17:36:06+00:00",
+      "ranks_compared": true,
+      "scores_compared": true,
+      "moves": [],
+      "results": []
+    },
+    "F": {
+      "since": "2026-12-21T17:20:52+00:00",
+      "checked": "2026-12-21T17:36:06+00:00",
+      "ranks_compared": true,
+      "scores_compared": true,
+      "moves": [],
+      "results": []
+    },
+    "G": {
+      "since": "2026-12-21T17:20:52+00:00",
+      "checked": "2026-12-21T17:36:06+00:00",
+      "ranks_compared": true,
+      "scores_compared": true,
+      "moves": [],
+      "results": []
+    },
+    "H": {
+      "since": "2026-12-21T17:20:52+00:00",
+      "checked": "2026-12-21T17:36:06+00:00",
+      "ranks_compared": true,
+      "scores_compared": true,
+      "moves": [],
+      "results": []
+    },
+    "I": {
+      "since": "2026-12-21T17:20:52+00:00",
+      "checked": "2026-12-21T17:36:06+00:00",
+      "ranks_compared": true,
+      "scores_compared": true,
+      "moves": [],
+      "results": []
     }
   },
   "rules": "https://toscana.fip.it/wp-content/uploads/2026/02/U19M-Regionale-Formula_2627.pdf"
