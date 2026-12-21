@@ -43,6 +43,9 @@ jobs:
           python-version: '3.12'
       - if: steps.cadence.outputs.refresh == 'true'
         run: pip install -r requirements.txt
+      - name: Assicura disponibilità di pdftotext
+        if: steps.cadence.outputs.refresh == 'true'
+        run: command -v pdftotext || (sudo apt-get update -qq && sudo apt-get install -y poppler-utils)
       - name: Leggi e salva le classifiche FIP
         if: steps.cadence.outputs.refresh == 'true'
         run: |
