@@ -17,13 +17,17 @@ table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{text-align:le
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.grid article{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}.grid h3{margin:0 0 5px;color:var(--orange)}.grid p{display:grid;grid-template-columns:2.1rem minmax(0,1fr);gap:8px;border-top:1px solid var(--line);padding:7px 0;overflow-wrap:anywhere}.grid b{color:var(--muted);font-size:.8rem}footer{border-top:1px solid var(--line);padding-top:12px}
 @media(max-width:740px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:450px){header{padding-top:18px}.grid{grid-template-columns:1fr}td{font-size:.87rem}th:first-child{width:42px}th:nth-child(3){width:42px}th:nth-child(4){width:49px}.bar{gap:6px}}
+
+.forecast-detail{margin:8px 0;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}.forecast-detail summary{cursor:pointer;font-weight:650}.forecast-detail p{margin-top:7px}.forecast-detail ul{padding-left:20px;margin:6px 0}.forecast-detail li{padding:4px 0;font-size:.875rem}
+.forecast-table th:first-child{width:auto}.forecast-table th:nth-child(2){width:3.75rem}.forecast-table th:nth-child(3){width:4.15rem}.forecast-table th:nth-child(4){width:6.25rem}.forecast-table th,.forecast-table td{padding-inline:7px}.forecast-table td:nth-child(3){color:var(--mint)}.forecast-table tbody tr:nth-child(-n+4){background:transparent}.forecast-table tbody tr:nth-child(-n+4) td:first-child{font-weight:650;color:var(--text);border-inline-start:0}.forecast-table tbody tr:nth-child(4) td{border-bottom-color:var(--line)}
+@media(max-width:450px){.forecast-table th:nth-child(2){width:3.2rem}.forecast-table th:nth-child(3){width:3.65rem}.forecast-table th:nth-child(4){width:4.8rem}}
 </style></head>
 <body><main>
 <header>
 <p class="league">Basket regionale maschile · 2026/27</p>
 <h1>U19 Toscana Tracker</h1>
 <p class="subtitle">Classifiche FIP e proiezioni seconda fase</p>
-<nav aria-label="Vai alla sezione"><a href="#classifiche">Classifiche</a><a href="#proiezioni">Incroci T1–T6</a></nav>
+<nav aria-label="Vai alla sezione"><a href="#classifiche">Classifiche</a><a href="#proiezioni">Incroci T1–T6</a><a href="#previsioni">Previsioni</a></nav>
 </header>
 <section id="classifiche" aria-labelledby="titolo-classifiche">
 <div class="panel">
@@ -36,8 +40,37 @@ table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{text-align:le
 <section id="proiezioni" aria-labelledby="titolo-incroci">
 <div class="intro"><p class="eyebrow">Seconda fase</p><h2 id="titolo-incroci">Incroci T1–T6</h2><p class="note">Proiezioni provvisorie, non qualificazioni ufficiali.</p></div>
 <div class="grid" id="phase"></div></section>
+<section id="previsioni" aria-labelledby="titolo-previsioni">
+<div class="intro"><p class="eyebrow">Simulazione della prima fase</p><h2 id="titolo-previsioni">Previsioni</h2><p class="note">Stime, non risultati ufficiali né garanzie di qualificazione.</p></div>
+<div class="panel"><div class="bar"><p class="status" id="forecast-status" role="status">Caricamento…</p><select id="forecast-group" aria-label="Girone da simulare"></select></div>
+<table class="forecast-table" id="forecast-table" aria-labelledby="titolo-previsioni" hidden>
+<thead><tr><th scope="col">Squadra</th><th scope="col"><abbr title="Probabilità di arrivare prima">Prima</abbr></th><th scope="col"><abbr title="Probabilità di chiudere nei primi quattro posti">Top 4</abbr></th><th scope="col"><abbr title="Posizione finale media nelle simulazioni">Pos. media</abbr></th></tr></thead><tbody id="forecast-rows"></tbody></table>
+</div>
+<details class="forecast-detail" id="target-groups" hidden><summary>In quale girone T1–T6 potrebbe finire?</summary><p><label for="target-team">Squadra</label> <select id="target-team"></select></p><p class="note" id="target-odds"></p></details>
+<details class="forecast-detail" id="next-games" hidden><summary>Probabilità delle prossime partite</summary><ul id="game-list"></ul></details>
+<details class="forecast-detail"><summary>Come sono calcolate</summary><p class="note">Il modello Elo pesa vittorie e sconfitte, forza delle avversarie e fattore campo. Simula 12.000 volte le gare senza risultato usando il calendario FIP. Parte dai punti ufficiali e include i risultati del PDF non ancora in classifica solo se le due fonti si possono riconciliare. Negli arrivi a pari punti usa le vittorie negli scontri diretti e, se non bastano, sorteggia: non replica tutti i criteri federali e non è calibrato su stagioni passate.</p><p class="note">Top 4 = accesso alla seconda fase Titolo/Coppa. <a href="https://toscana.fip.it/wp-content/uploads/2026/02/U19M-Regionale-Formula_2627.pdf">Regolamento FIP</a></p></details>
+</section>
 <footer>Tracker non ufficiale · dati aggiornati ogni 3 giorni</footer>
 </main><script>
 const $=id=>document.getElementById(id);let data;const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const g of 'ABCDEFGHI')$('group').add(new Option('Girone '+g,g));function render(){if(!data)return;$('msg').textContent='';let g=$('group').value,s=data.status[g],r=data.groups[g];$('state').textContent=(s?.ok?'Controllo FIP: '+new Date(s.checked).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):s?'Errore di acquisizione: '+s.error:'Controllo in attesa')+'\n'+(data.stamps[g]?'Ultima variazione: '+new Date(data.stamps[g]).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'Nessuna classifica acquisita');$('source').href=data.urls[g];$('rows').innerHTML=r.map(t=>`<tr><td>${t.position}</td><td>${esc(t.team)}</td><td>${t.points}</td><td class="${t.delta>0?'up':t.delta<0?'down':''}">${t.delta===null?'—':t.delta>0?'▲ '+t.delta:t.delta<0?'▼ '+(-t.delta):'='}</td></tr>`).join('');$('phase').innerHTML=Object.entries(data.phase).map(([g,rs])=>`<article><h3>${g}</h3>${rs.map(t=>`<p><b>${t.slot}</b><span>${esc(t.team||'In attesa di dati')}</span></p>`).join('')}</article>`).join('')}
-async function load(){try{let r=await fetch('./data.json',{cache:'no-store'});if(!r.ok)throw Error();data=await r.json();render()}catch{$('msg').textContent='Classifiche non disponibili. Riprova tra poco.'}}$('group').onchange=render;$('refresh').onclick=load;load();
+function estimate(x){return x<1?'&lt;1%':x>99?'&gt;99%':Math.round(x)+'%'}
+function renderTarget(){
+ let f=data?.forecast?.[$('forecast-group').value], t=f?.teams[Number($('target-team').value)];
+ if(!t)return;
+ let v=f.remaining||f.provisional?estimate:x=>Math.round(x)+'%';
+ $('target-odds').textContent=Object.entries(t.targets).sort().map(([g,p])=>g+' '+v(p).replace('&lt;','<').replace('&gt;','>')).concat('Fuori dalle prime 4 '+v(100-t.top4).replace('&lt;','<').replace('&gt;','>')).join(' · ');
+}
+function renderForecast(){
+ let g=$('forecast-group').value, f=data?.forecast?.[g], available=Boolean(f);
+ $('forecast-table').hidden=!available;
+ $('target-groups').hidden=!available;
+ $('next-games').hidden=!(f?.upcoming?.length);
+ $('forecast-status').textContent=!f?'Previsioni non disponibili: calendario e risultati devono coincidere.':f.remaining||f.provisional?f.remaining+' gare ancora senza risultato'+(f.provisional?' · '+f.provisional+' risultati a calendario non ancora in classifica':''):'Prima fase conclusa · piazzamenti ufficiali';
+ if(!f)return;
+ let sel=$('target-team'), previous=sel.selectedOptions[0]?.textContent;sel.replaceChildren(...f.teams.map((t,i)=>new Option(t.team,String(i),false,t.team===previous)));renderTarget();
+ let v=f.remaining||f.provisional?estimate:(x=>Math.round(x)+'%');
+ $('forecast-rows').innerHTML=f.teams.map(t=>`<tr><td>${esc(t.team)}</td><td>${v(t.first)}</td><td>${v(t.top4)}</td><td>${Number(t.expected).toLocaleString('it-IT',{minimumFractionDigits:1,maximumFractionDigits:1})}</td></tr>`).join('');
+ $('game-list').innerHTML=f.upcoming.map(x=>`<li><strong>${esc(x.home)} ${Number(x.home_pct)}%</strong> · ${Number(100-x.home_pct)}% ${esc(x.away)} <span class="note">(${esc(x.date)})</span></li>`).join('');
+}
+async function load(){try{let r=await fetch('./data.json',{cache:'no-store'});if(!r.ok)throw Error();data=await r.json();render();renderForecast()}catch{$('msg').textContent='Classifiche non disponibili. Riprova tra poco.'}}for(const g of 'ABCDEFGHI')$('forecast-group').add(new Option('Girone '+g,g));$('group').onchange=()=>{$('forecast-group').value=$('group').value;render();renderForecast()};$('forecast-group').onchange=()=>{$('group').value=$('forecast-group').value;render();renderForecast()};$('target-team').onchange=renderTarget;$('refresh').onclick=load;load();
 </script></body></html>
