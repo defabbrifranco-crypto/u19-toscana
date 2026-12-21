@@ -274,7 +274,10 @@ function teamImpact(team,game,forecast){
  const win=home?row.home_win:row.away_win, loss=home?row.away_win:row.home_win;
  for(const [label,bucket] of [['Se vince',win],['Se perde',loss]]){
   const line=document.createElement('span'), value=document.createElement('strong');
-  value.textContent=bucket?.[0]>=100?Math.round(bucket[idx]*100/bucket[0])+'%':'campione insufficiente';
+  if(bucket?.[0]>=100){
+   const n=bucket[idx], total=bucket[0], pct=Math.round(1000*n/total)/10;
+   value.textContent=n&&pct===0?'<0,1%':n<total&&pct===100?'>99,9%':pct.toLocaleString('it-IT',{maximumFractionDigits:1})+'%';
+  } else value.textContent='campione insufficiente';
   line.append(label+': ',value);values.append(line);
  }
  box.hidden=false;
