@@ -64,6 +64,11 @@ thead th{background:var(--theme-header)}
 .card-score{min-width:5.5ch;font-variant-numeric:tabular-nums}
 #head-to-head select{width:100%;margin-top:6px}
 #team-preface{margin-top:8px}
+.team-next{border-inline-start:3px solid var(--accent);background:var(--bg);border-radius:8px;padding:8px 11px;margin:10px 0}
+.team-next h3{margin:0 0 4px}
+.team-kickoff,.team-venue{color:var(--muted);font-size:.875rem;overflow-wrap:anywhere}
+.card-schedule{list-style:none;padding:0;margin:6px 0}
+.card-schedule li{padding:7px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 #team-source{display:inline-block;margin-top:8px}
 </style></head>
 <body><main>
@@ -98,6 +103,13 @@ thead th{background:var(--theme-header)}
 </main><dialog id="team-card" aria-labelledby="team-name-title"><div class="card-body">
 <div class="card-head"><div><p class="eyebrow" id="team-group-label">Scheda squadra</p><h2 id="team-name-title"></h2></div><form method="dialog"><button type="submit" autofocus>Chiudi</button></form></div>
 <p class="note" id="team-official-label"></p><div class="card-numbers" id="team-numbers"></div>
+<section id="team-schedule" hidden>
+<div class="team-next"><h3 id="team-next-label">Prossima partita</h3><div id="team-next-match"></div></div>
+<details class="forecast-detail" id="team-remaining"><summary id="team-remaining-label">Calendario rimanente</summary>
+<ul class="card-schedule" id="team-fixtures"></ul>
+<p class="note">Orari italiani. Le date passate senza punteggio non sono considerate gare future. Il calendario FIP può precedere la classifica.</p>
+</details>
+</section>
 <div id="team-calendar"><h3>Casa e trasferta</h3><div id="team-record" class="card-record"></div>
 <h3>Ultime gare per giornata</h3><ul id="team-recent" class="card-games"></ul>
 <details class="forecast-detail" id="head-to-head"><summary>Scontri diretti</summary>
@@ -191,6 +203,42 @@ function gameItems(target,games,message){
 function headToHead(){
  gameItems('opponent-games',cardGames.filter(g=>g.opponent===$('opponent-select').value).reverse(),'Nessun risultato a calendario per questo incrocio.');
 }
+function romeNow(){
+ const f=new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+ const p=Object.fromEntries(f.formatToParts(new Date()).map(x=>[x.type,x.value]));
+ return p.year+'-'+p.month+'-'+p.day+'T'+p.hour+':'+p.minute;
+}
+function scheduleLine(target,game,team,now){
+ const home=game.home===team;
+ const title=document.createElement('strong'),when=document.createElement('div');
+ title.textContent=(home?'In casa · ':'In trasferta · ')+(home?game.away:game.home);
+ const [day,hour]=game.kickoff.split('T');
+ when.className='team-kickoff';
+ when.textContent=day.split('-').reverse().join('/')+' · '+hour+(game.kickoff<now?' · Senza risultato pubblicato':'');
+ target.append(title,when);
+ if(game.venue){
+  const venue=document.createElement('div');venue.className='team-venue';venue.textContent=game.venue;target.append(venue);
+ }
+}
+function teamSchedule(block,team,o){
+ const section=$('team-schedule'),next=$('team-next-match'),list=$('team-fixtures'),details=$('team-remaining');
+ next.replaceChildren();list.replaceChildren();details.open=false;
+ const played=o?o.played+(o.played===1?' gara giocata':' gare giocate')+' in classifica':'';
+ const available=Array.isArray(block?.schedule);
+ section.hidden=!available;
+ $('team-official-label').textContent=played?'FIP · '+played:'Statistiche ufficiali non disponibili per questa squadra.';
+ if(!available)return;
+ const now=romeNow(), all=block.schedule.filter(g=>g.home===team||g.away===team);
+ const future=all.filter(g=>g.kickoff>=now),past=all.filter(g=>g.kickoff<now);
+ $('team-official-label').textContent=[played,future.length+' a calendario'+(past.length?' · '+past.length+' senza risultato dopo la data prevista':'')].filter(Boolean).join(' · ');
+ if(future.length)scheduleLine(next,future[0],team,now);
+ else next.textContent='Nessuna gara futura nel calendario FIP.';
+ $('team-remaining-label').textContent='Calendario rimanente ('+all.length+')';
+ details.hidden=!all.length;
+ for(const game of [...future,...past]){
+  const li=document.createElement('li');scheduleLine(li,game,team,now);list.append(li);
+ }
+}
 function openTeam(position){
  const group=$('group').value,rows=data?.groups?.[group]||[], team=rows.find(t=>t.position===position)?.team;
  if(!team)return;
@@ -199,7 +247,7 @@ function openTeam(position){
  $('team-name-title').innerHTML=teamName(team);
  $('team-group-label').textContent='Girone '+group+' · Scheda squadra';
  $('team-source').href=data.urls[group];
- $('team-official-label').textContent=o?'Classifica ufficiale FIP · '+o.played+(o.played===1?' gara':' gare'):'Statistiche ufficiali non disponibili per questa squadra.';
+ teamSchedule(block,team,o);
  const nums=$('team-numbers');nums.replaceChildren();
  if(o){
   for(const [label,value,detail] of [['Bilancio',o.won+'–'+o.lost,'Vinte–perse'],['Punti fatti',o.played?fmt.format(o.pf/o.played):'—',o.pf+' in totale'],['Punti subiti',o.played?fmt.format(o.pa/o.played):'—',o.pa+' in totale']]){
