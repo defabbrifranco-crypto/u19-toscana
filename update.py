@@ -38,7 +38,9 @@ def fetch(item):
   try:
    official=official_team_stats(soup,names)
    stat={'official':official}
-   games=calendar(soup,url,names)
+   schedule=[]
+   games=calendar(soup,url,names,schedule)
+   stat['schedule']=sorted(schedule,key=lambda g:g['kickoff'])
    stat['scores']=score_rows(games,names)
    model=simulate(g,rows,games,[(official[t]['played'],official[t]['won'],official[t]['lost']) for t in names],FORMULA)
    stat['extra_scores']=model['provisional']
