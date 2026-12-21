@@ -429,39 +429,39 @@
   "status": {
     "A": {
       "ok": true,
-      "checked": "2026-12-21T16:36:50+00:00"
+      "checked": "2026-12-21T16:52:18+00:00"
     },
     "B": {
       "ok": true,
-      "checked": "2026-12-21T16:36:50+00:00"
+      "checked": "2026-12-21T16:52:18+00:00"
     },
     "C": {
       "ok": true,
-      "checked": "2026-12-21T16:36:50+00:00"
+      "checked": "2026-12-21T16:52:18+00:00"
     },
     "D": {
       "ok": true,
-      "checked": "2026-12-21T16:36:50+00:00"
+      "checked": "2026-12-21T16:52:18+00:00"
     },
     "E": {
       "ok": true,
-      "checked": "2026-12-21T16:36:50+00:00"
+      "checked": "2026-12-21T16:52:18+00:00"
     },
     "F": {
       "ok": true,
-      "checked": "2026-12-21T16:36:50+00:00"
+      "checked": "2026-12-21T16:52:18+00:00"
     },
     "G": {
       "ok": true,
-      "checked": "2026-12-21T16:36:50+00:00"
+      "checked": "2026-12-21T16:52:18+00:00"
     },
     "H": {
       "ok": true,
-      "checked": "2026-12-21T16:36:50+00:00"
+      "checked": "2026-12-21T16:52:18+00:00"
     },
     "I": {
       "ok": true,
-      "checked": "2026-12-21T16:36:50+00:00"
+      "checked": "2026-12-21T16:52:18+00:00"
     }
   },
   "phase": {
@@ -632,5 +632,1172 @@
     "G": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85738",
     "H": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85739",
     "I": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=TO&comitato_codice=RTO&sesso=M&codice_campionato=U19S/M&codice_fase=1&codice_girone=85740"
-  }
+  },
+  "forecast": {
+    "A": {
+      "remaining": 21,
+      "provisional": 0,
+      "played": 21,
+      "runs": 12000,
+      "teams": [
+        {
+          "team": "BASKET DONORATICO",
+          "top4": 100.0,
+          "first": 72.8,
+          "expected": 1.3,
+          "modal": 1,
+          "targets": {
+            "T1": 72.8,
+            "T2": 21.6,
+            "T3": 4.9,
+            "T4": 0.7
+          }
+        },
+        {
+          "team": "BASKET SAN VINCENZO",
+          "top4": 99.2,
+          "first": 22.0,
+          "expected": 2.1,
+          "modal": 2,
+          "targets": {
+            "T1": 22.0,
+            "T2": 53.2,
+            "T3": 19.1,
+            "T4": 4.9
+          }
+        },
+        {
+          "team": "ARGENTARIO BASKET",
+          "top4": 94.3,
+          "first": 4.6,
+          "expected": 3.0,
+          "modal": 3,
+          "targets": {
+            "T1": 4.6,
+            "T2": 19.7,
+            "T3": 51.1,
+            "T4": 18.8
+          }
+        },
+        {
+          "team": "C-MOBILE BASKET CECINA",
+          "top4": 75.8,
+          "first": 0.6,
+          "expected": 4.0,
+          "modal": 4,
+          "targets": {
+            "T1": 0.6,
+            "T2": 4.6,
+            "T3": 19.2,
+            "T4": 51.3
+          }
+        },
+        {
+          "team": "FOLLONICA BASKET",
+          "top4": 24.1,
+          "first": 0.0,
+          "expected": 5.0,
+          "modal": 5,
+          "targets": {
+            "T1": 0.0,
+            "T2": 0.8,
+            "T3": 4.7,
+            "T4": 18.6
+          }
+        },
+        {
+          "team": "VALDICORNIA BASKET",
+          "top4": 6.0,
+          "first": 0.0,
+          "expected": 5.9,
+          "modal": 6,
+          "targets": {
+            "T1": 0.0,
+            "T2": 0.1,
+            "T3": 0.8,
+            "T4": 5.1
+          }
+        },
+        {
+          "team": "PALL. GROSSETO TEAM 90",
+          "top4": 0.7,
+          "first": 0.0,
+          "expected": 6.7,
+          "modal": 7,
+          "targets": {
+            "T1": 0.0,
+            "T2": 0.0,
+            "T3": 0.1,
+            "T4": 0.6
+          }
+        }
+      ],
+      "upcoming": [
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "FOLLONICA BASKET",
+          "date": "21/12/26 - 18:45",
+          "home_pct": 68
+        },
+        {
+          "home": "BASKET DONORATICO",
+          "away": "C-MOBILE BASKET CECINA",
+          "date": "21/12/26 - 20:45",
+          "home_pct": 69
+        },
+        {
+          "home": "VALDICORNIA BASKET",
+          "away": "ARGENTARIO BASKET",
+          "date": "23/12/26 - 18:30",
+          "home_pct": 46
+        },
+        {
+          "home": "FOLLONICA BASKET",
+          "away": "VALDICORNIA BASKET",
+          "date": "10/01/27 - 11:00",
+          "home_pct": 61
+        }
+      ]
+    },
+    "B": {
+      "remaining": 21,
+      "provisional": 1,
+      "played": 21,
+      "runs": 12000,
+      "teams": [
+        {
+          "team": "GRUPPO GRANCHI VOLTERRA",
+          "top4": 100.0,
+          "first": 67.5,
+          "expected": 1.4,
+          "modal": 1,
+          "targets": {
+            "T2": 67.5,
+            "T3": 23.9,
+            "T4": 7.5,
+            "T5": 1.1
+          }
+        },
+        {
+          "team": "FORTEZZA BASKET LIVORNO",
+          "top4": 99.9,
+          "first": 27.6,
+          "expected": 1.9,
+          "modal": 2,
+          "targets": {
+            "T2": 27.6,
+            "T3": 53.5,
+            "T4": 15.6,
+            "T5": 3.2
+          }
+        },
+        {
+          "team": "BAIA DEL MARINAIO SEI ROSE",
+          "top4": 95.6,
+          "first": 4.2,
+          "expected": 3.0,
+          "modal": 3,
+          "targets": {
+            "T2": 4.2,
+            "T3": 17.3,
+            "T4": 52.9,
+            "T5": 21.2
+          }
+        },
+        {
+          "team": "T.C.E. ENERGIE U.S. LIVORNO",
+          "top4": 81.9,
+          "first": 0.7,
+          "expected": 3.9,
+          "modal": 4,
+          "targets": {
+            "T2": 0.7,
+            "T3": 4.9,
+            "T4": 20.7,
+            "T5": 55.5
+          }
+        },
+        {
+          "team": "LIBERTAS LIVORNO 1947",
+          "top4": 16.6,
+          "first": 0.0,
+          "expected": 5.3,
+          "modal": 5,
+          "targets": {
+            "T2": 0.0,
+            "T3": 0.3,
+            "T4": 2.7,
+            "T5": 13.5
+          }
+        },
+        {
+          "team": "G.S. PALL. VALDERA",
+          "top4": 3.4,
+          "first": 0.0,
+          "expected": 6.0,
+          "modal": 6,
+          "targets": {
+            "T2": 0.0,
+            "T3": 0.0,
+            "T4": 0.2,
+            "T5": 3.2
+          }
+        },
+        {
+          "team": "GMV BASKET - BIANCA",
+          "top4": 2.6,
+          "first": 0.0,
+          "expected": 6.4,
+          "modal": 7,
+          "targets": {
+            "T2": 0.0,
+            "T3": 0.0,
+            "T4": 0.3,
+            "T5": 2.4
+          }
+        }
+      ],
+      "upcoming": [
+        {
+          "home": "BAIA DEL MARINAIO SEI ROSE",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "date": "21/12/26 - 20:00",
+          "home_pct": 51
+        },
+        {
+          "home": "GRUPPO GRANCHI VOLTERRA",
+          "away": "FORTEZZA BASKET LIVORNO",
+          "date": "10/01/27 - 11:00",
+          "home_pct": 60
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "BAIA DEL MARINAIO SEI ROSE",
+          "date": "11/01/27 - 19:30",
+          "home_pct": 49
+        },
+        {
+          "home": "G.S. PALL. VALDERA",
+          "away": "T.C.E. ENERGIE U.S. LIVORNO",
+          "date": "13/01/27 - 18:00",
+          "home_pct": 49
+        }
+      ]
+    },
+    "C": {
+      "remaining": 18,
+      "provisional": 3,
+      "played": 24,
+      "runs": 12000,
+      "teams": [
+        {
+          "team": "GMV BASKET - VERDE",
+          "top4": 100.0,
+          "first": 81.6,
+          "expected": 1.2,
+          "modal": 1,
+          "targets": {
+            "T3": 81.6,
+            "T4": 15.4,
+            "T5": 2.9,
+            "T6": 0.1
+          }
+        },
+        {
+          "team": "ETRUSCA BASKET",
+          "top4": 99.7,
+          "first": 13.9,
+          "expected": 2.2,
+          "modal": 2,
+          "targets": {
+            "T3": 13.9,
+            "T4": 57.0,
+            "T5": 25.5,
+            "T6": 3.4
+          }
+        },
+        {
+          "team": "DREAM BASKET PISA",
+          "top4": 99.6,
+          "first": 4.6,
+          "expected": 2.7,
+          "modal": 3,
+          "targets": {
+            "T3": 4.6,
+            "T4": 26.9,
+            "T5": 64.2,
+            "T6": 4.0
+          }
+        },
+        {
+          "team": "JUVE PONTEDERA",
+          "top4": 72.7,
+          "first": 0.0,
+          "expected": 4.3,
+          "modal": 4,
+          "targets": {
+            "T3": 0.0,
+            "T4": 0.6,
+            "T5": 5.4,
+            "T6": 66.7
+          }
+        },
+        {
+          "team": "FOLGORE FUCECCHIO VERDE",
+          "top4": 18.6,
+          "first": 0.0,
+          "expected": 5.3,
+          "modal": 5,
+          "targets": {
+            "T3": 0.0,
+            "T4": 0.2,
+            "T5": 1.6,
+            "T6": 16.8
+          }
+        },
+        {
+          "team": "NUOVO BASKET ALTOPASCIO",
+          "top4": 6.5,
+          "first": 0.0,
+          "expected": 6.0,
+          "modal": 6,
+          "targets": {
+            "T3": 0.0,
+            "T4": 0.0,
+            "T5": 0.2,
+            "T6": 6.3
+          }
+        },
+        {
+          "team": "POL. BASKET CERRETESE",
+          "top4": 2.9,
+          "first": 0.0,
+          "expected": 6.4,
+          "modal": 7,
+          "targets": {
+            "T3": 0.0,
+            "T4": 0.0,
+            "T5": 0.1,
+            "T6": 2.8
+          }
+        }
+      ],
+      "upcoming": [
+        {
+          "home": "JUVE PONTEDERA",
+          "away": "POL. BASKET CERRETESE",
+          "date": "10/01/27 - 11:00",
+          "home_pct": 65
+        },
+        {
+          "home": "ETRUSCA BASKET",
+          "away": "DREAM BASKET PISA",
+          "date": "10/01/27 - 11:30",
+          "home_pct": 60
+        },
+        {
+          "home": "FOLGORE FUCECCHIO VERDE",
+          "away": "NUOVO BASKET ALTOPASCIO",
+          "date": "11/01/27 - 19:00",
+          "home_pct": 60
+        },
+        {
+          "home": "DREAM BASKET PISA",
+          "away": "FOLGORE FUCECCHIO VERDE",
+          "date": "16/01/27 - 20:45",
+          "home_pct": 69
+        }
+      ]
+    },
+    "D": {
+      "remaining": 21,
+      "provisional": 1,
+      "played": 21,
+      "runs": 12000,
+      "teams": [
+        {
+          "team": "S.C. VELA BASKET",
+          "top4": 99.8,
+          "first": 82.6,
+          "expected": 1.2,
+          "modal": 1,
+          "targets": {
+            "T4": 82.6,
+            "T5": 12.8,
+            "T6": 3.5,
+            "T1": 0.9
+          }
+        },
+        {
+          "team": "POL. PONTREMOLESE",
+          "top4": 92.8,
+          "first": 8.7,
+          "expected": 2.7,
+          "modal": 2,
+          "targets": {
+            "T4": 8.7,
+            "T5": 39.8,
+            "T6": 27.3,
+            "T1": 17.0
+          }
+        },
+        {
+          "team": "PALL. MASSA",
+          "top4": 89.2,
+          "first": 6.3,
+          "expected": 3.0,
+          "modal": 3,
+          "targets": {
+            "T4": 6.3,
+            "T5": 28.3,
+            "T6": 32.7,
+            "T1": 21.9
+          }
+        },
+        {
+          "team": "LBL BIANCA",
+          "top4": 51.2,
+          "first": 0.7,
+          "expected": 4.3,
+          "modal": 5,
+          "targets": {
+            "T4": 0.7,
+            "T5": 6.1,
+            "T6": 15.2,
+            "T1": 29.2
+          }
+        },
+        {
+          "team": "LUDEC 91",
+          "top4": 65.3,
+          "first": 1.7,
+          "expected": 3.9,
+          "modal": 5,
+          "targets": {
+            "T4": 1.7,
+            "T5": 12.9,
+            "T6": 21.1,
+            "T1": 29.6
+          }
+        },
+        {
+          "team": "PALL. AUDAX CARRARA",
+          "top4": 1.2,
+          "first": 0.0,
+          "expected": 6.3,
+          "modal": 6,
+          "targets": {
+            "T4": 0.0,
+            "T5": 0.0,
+            "T6": 0.1,
+            "T1": 1.0
+          }
+        },
+        {
+          "team": "BCL LUCCA",
+          "top4": 0.4,
+          "first": 0.0,
+          "expected": 6.5,
+          "modal": 7,
+          "targets": {
+            "T4": 0.0,
+            "T5": 0.0,
+            "T6": 0.0,
+            "T1": 0.4
+          }
+        }
+      ],
+      "upcoming": [
+        {
+          "home": "LBL BIANCA",
+          "away": "PALL. MASSA",
+          "date": "22/12/26 - 19:00",
+          "home_pct": 53
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "S.C. VELA BASKET",
+          "date": "22/12/26 - 20:00",
+          "home_pct": 47
+        },
+        {
+          "home": "BCL LUCCA",
+          "away": "PALL. AUDAX CARRARA",
+          "date": "29/12/26 - 21:00",
+          "home_pct": 57
+        },
+        {
+          "home": "PALL. MASSA",
+          "away": "BCL LUCCA",
+          "date": "07/01/27 - 18:30",
+          "home_pct": 72
+        }
+      ]
+    },
+    "E": {
+      "remaining": 20,
+      "provisional": 1,
+      "played": 22,
+      "runs": 12000,
+      "teams": [
+        {
+          "team": "BOTTEGONE BASKET JUNIOR",
+          "top4": 99.9,
+          "first": 79.4,
+          "expected": 1.3,
+          "modal": 1,
+          "targets": {
+            "T5": 79.4,
+            "T6": 15.6,
+            "T1": 4.0,
+            "T2": 0.8
+          }
+        },
+        {
+          "team": "BASKET MASSA E COZZILE",
+          "top4": 87.2,
+          "first": 6.8,
+          "expected": 3.0,
+          "modal": 3,
+          "targets": {
+            "T5": 6.8,
+            "T6": 30.8,
+            "T1": 31.8,
+            "T2": 17.9
+          }
+        },
+        {
+          "team": "PALL. PRATO DRAGONS BLU",
+          "top4": 97.2,
+          "first": 12.3,
+          "expected": 2.5,
+          "modal": 2,
+          "targets": {
+            "T5": 12.3,
+            "T6": 41.8,
+            "T1": 31.1,
+            "T2": 11.9
+          }
+        },
+        {
+          "team": "PALL. ENDAS PISTOIA",
+          "top4": 68.6,
+          "first": 1.3,
+          "expected": 4.0,
+          "modal": 4,
+          "targets": {
+            "T5": 1.3,
+            "T6": 9.0,
+            "T1": 21.1,
+            "T2": 37.1
+          }
+        },
+        {
+          "team": "CESTISTICA AUDACE PESCIA",
+          "top4": 29.2,
+          "first": 0.2,
+          "expected": 5.0,
+          "modal": 5,
+          "targets": {
+            "T5": 0.2,
+            "T6": 2.2,
+            "T1": 7.3,
+            "T2": 19.5
+          }
+        },
+        {
+          "team": "LBL ROSSA",
+          "top4": 17.5,
+          "first": 0.0,
+          "expected": 5.4,
+          "modal": 6,
+          "targets": {
+            "T5": 0.0,
+            "T6": 0.5,
+            "T1": 4.6,
+            "T2": 12.4
+          }
+        },
+        {
+          "team": "MONTECATINI BASKET JUNIOR",
+          "top4": 0.5,
+          "first": 0.0,
+          "expected": 6.8,
+          "modal": 7,
+          "targets": {
+            "T5": 0.0,
+            "T6": 0.0,
+            "T1": 0.1,
+            "T2": 0.4
+          }
+        }
+      ],
+      "upcoming": [
+        {
+          "home": "BOTTEGONE BASKET JUNIOR",
+          "away": "MONTECATINI BASKET JUNIOR",
+          "date": "21/12/26 - 19:00",
+          "home_pct": 78
+        },
+        {
+          "home": "PALL. ENDAS PISTOIA",
+          "away": "BASKET MASSA E COZZILE",
+          "date": "21/12/26 - 20:30",
+          "home_pct": 55
+        },
+        {
+          "home": "MONTECATINI BASKET JUNIOR",
+          "away": "PALL. ENDAS PISTOIA",
+          "date": "10/01/27 - 09:15",
+          "home_pct": 46
+        },
+        {
+          "home": "CESTISTICA AUDACE PESCIA",
+          "away": "PALL. PRATO DRAGONS BLU",
+          "date": "11/01/27 - 19:30",
+          "home_pct": 49
+        }
+      ]
+    },
+    "F": {
+      "remaining": 25,
+      "provisional": 4,
+      "played": 31,
+      "runs": 12000,
+      "teams": [
+        {
+          "team": "MUGELLO BASKET",
+          "top4": 100.0,
+          "first": 90.9,
+          "expected": 1.1,
+          "modal": 1,
+          "targets": {
+            "T6": 90.9,
+            "T1": 7.6,
+            "T2": 1.2,
+            "T3": 0.2
+          }
+        },
+        {
+          "team": "DANY BASKET QUARRATA",
+          "top4": 88.8,
+          "first": 2.1,
+          "expected": 3.3,
+          "modal": 3,
+          "targets": {
+            "T6": 2.1,
+            "T1": 24.9,
+            "T2": 31.5,
+            "T3": 30.3
+          }
+        },
+        {
+          "team": "UNION BASKET CAMPI",
+          "top4": 97.8,
+          "first": 5.6,
+          "expected": 2.6,
+          "modal": 2,
+          "targets": {
+            "T6": 5.6,
+            "T1": 47.9,
+            "T2": 29.2,
+            "T3": 14.9
+          }
+        },
+        {
+          "team": "C. MINIBASKET VALBISENZIO",
+          "top4": 80.9,
+          "first": 1.3,
+          "expected": 3.6,
+          "modal": 3,
+          "targets": {
+            "T6": 1.3,
+            "T1": 18.8,
+            "T2": 31.1,
+            "T3": 29.7
+          }
+        },
+        {
+          "team": "MONTEMURLO BASKET",
+          "top4": 14.0,
+          "first": 0.0,
+          "expected": 5.5,
+          "modal": 5,
+          "targets": {
+            "T6": 0.0,
+            "T1": 0.1,
+            "T2": 2.8,
+            "T3": 11.0
+          }
+        },
+        {
+          "team": "PALL. PRATO DRAGONS ROSSA",
+          "top4": 2.4,
+          "first": 0.0,
+          "expected": 6.7,
+          "modal": 7,
+          "targets": {
+            "T6": 0.0,
+            "T1": 0.0,
+            "T2": 0.3,
+            "T3": 2.0
+          }
+        },
+        {
+          "team": "APD SANTO STEFANO",
+          "top4": 16.1,
+          "first": 0.0,
+          "expected": 5.6,
+          "modal": 6,
+          "targets": {
+            "T6": 0.0,
+            "T1": 0.7,
+            "T2": 3.8,
+            "T3": 11.7
+          }
+        },
+        {
+          "team": "DIFE LELLA BASKET",
+          "top4": 0.2,
+          "first": 0.0,
+          "expected": 7.8,
+          "modal": 8,
+          "targets": {
+            "T6": 0.0,
+            "T1": 0.0,
+            "T2": 0.1,
+            "T3": 0.1
+          }
+        }
+      ],
+      "upcoming": [
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "DIFE LELLA BASKET",
+          "date": "21/12/26 - 20:15",
+          "home_pct": 72
+        },
+        {
+          "home": "PALL. PRATO DRAGONS ROSSA",
+          "away": "UNION BASKET CAMPI",
+          "date": "09/01/27 - 21:00",
+          "home_pct": 43
+        },
+        {
+          "home": "MONTEMURLO BASKET",
+          "away": "DIFE LELLA BASKET",
+          "date": "09/01/27 - 21:30",
+          "home_pct": 67
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "C. MINIBASKET VALBISENZIO",
+          "date": "12/01/27 - 20:30",
+          "home_pct": 69
+        }
+      ]
+    },
+    "G": {
+      "remaining": 27,
+      "provisional": 2,
+      "played": 29,
+      "runs": 12000,
+      "teams": [
+        {
+          "team": "ENIC PINO BASKET FIRENZE",
+          "top4": 99.9,
+          "first": 71.4,
+          "expected": 1.4,
+          "modal": 1,
+          "targets": {
+            "T1": 71.4,
+            "T2": 21.8,
+            "T3": 5.5,
+            "T4": 1.2
+          }
+        },
+        {
+          "team": "FIRENZE 2",
+          "top4": 98.8,
+          "first": 22.5,
+          "expected": 2.1,
+          "modal": 2,
+          "targets": {
+            "T1": 22.5,
+            "T2": 50.4,
+            "T3": 19.6,
+            "T4": 6.3
+          }
+        },
+        {
+          "team": "BALONCESTO BK FIRENZE",
+          "top4": 94.4,
+          "first": 4.9,
+          "expected": 3.1,
+          "modal": 3,
+          "targets": {
+            "T1": 4.9,
+            "T2": 20.0,
+            "T3": 45.2,
+            "T4": 24.3
+          }
+        },
+        {
+          "team": "FLORENCE BASKET - BIANCO",
+          "top4": 87.5,
+          "first": 1.1,
+          "expected": 3.7,
+          "modal": 4,
+          "targets": {
+            "T1": 1.1,
+            "T2": 7.3,
+            "T3": 26.0,
+            "T4": 53.0
+          }
+        },
+        {
+          "team": "D.L.F. FIRENZE BASKET",
+          "top4": 15.9,
+          "first": 0.0,
+          "expected": 5.2,
+          "modal": 5,
+          "targets": {
+            "T1": 0.0,
+            "T2": 0.5,
+            "T3": 3.0,
+            "T4": 12.5
+          }
+        },
+        {
+          "team": "LAURENZIANA BASKET",
+          "top4": 3.2,
+          "first": 0.0,
+          "expected": 5.9,
+          "modal": 6,
+          "targets": {
+            "T1": 0.0,
+            "T2": 0.1,
+            "T3": 0.6,
+            "T4": 2.6
+          }
+        },
+        {
+          "team": "FRECCIA AZZURRA FI BASKET",
+          "top4": 0.2,
+          "first": 0.0,
+          "expected": 7.0,
+          "modal": 7,
+          "targets": {
+            "T1": 0.0,
+            "T2": 0.0,
+            "T3": 0.0,
+            "T4": 0.2
+          }
+        },
+        {
+          "team": "PALLACANESTRO LIBERI E FORTI",
+          "top4": 0.0,
+          "first": 0.0,
+          "expected": 7.6,
+          "modal": 8,
+          "targets": {
+            "T1": 0.0,
+            "T2": 0.0,
+            "T3": 0.0,
+            "T4": 0.0
+          }
+        }
+      ],
+      "upcoming": [
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "D.L.F. FIRENZE BASKET",
+          "date": "21/12/26 - 19:30",
+          "home_pct": 72
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "date": "22/12/26 - 20:00",
+          "home_pct": 75
+        },
+        {
+          "home": "LAURENZIANA BASKET",
+          "away": "FIRENZE 2",
+          "date": "05/01/27 - 21:15",
+          "home_pct": 43
+        },
+        {
+          "home": "FLORENCE BASKET - BIANCO",
+          "away": "FRECCIA AZZURRA FI BASKET",
+          "date": "09/01/27 - 16:00",
+          "home_pct": 71
+        }
+      ]
+    },
+    "H": {
+      "remaining": 28,
+      "provisional": 0,
+      "played": 28,
+      "runs": 12000,
+      "teams": [
+        {
+          "team": "A.S. DIL. CUS FIRENZE",
+          "top4": 99.0,
+          "first": 44.8,
+          "expected": 1.8,
+          "modal": 1,
+          "targets": {
+            "T5": 44.8,
+            "T3": 32.1,
+            "T6": 17.9,
+            "T1": 4.2
+          }
+        },
+        {
+          "team": "S.S. VIRTUS CERTALDO",
+          "top4": 99.1,
+          "first": 42.5,
+          "expected": 1.8,
+          "modal": 1,
+          "targets": {
+            "T5": 42.5,
+            "T3": 37.9,
+            "T6": 15.1,
+            "T1": 3.6
+          }
+        },
+        {
+          "team": "BASKET SAN CASCIANO",
+          "top4": 92.5,
+          "first": 11.9,
+          "expected": 2.8,
+          "modal": 3,
+          "targets": {
+            "T5": 11.9,
+            "T3": 24.8,
+            "T6": 42.0,
+            "T1": 13.8
+          }
+        },
+        {
+          "team": "POGGIBONSI BASKET",
+          "top4": 49.3,
+          "first": 0.4,
+          "expected": 4.7,
+          "modal": 4,
+          "targets": {
+            "T5": 0.4,
+            "T3": 2.5,
+            "T6": 11.6,
+            "T1": 34.8
+          }
+        },
+        {
+          "team": "COSTONE SIENA FIDES 1904",
+          "top4": 37.7,
+          "first": 0.3,
+          "expected": 4.9,
+          "modal": 5,
+          "targets": {
+            "T5": 0.3,
+            "T3": 2.0,
+            "T6": 9.2,
+            "T1": 26.3
+          }
+        },
+        {
+          "team": "PALL. MAGINOT SIENA",
+          "top4": 10.9,
+          "first": 0.0,
+          "expected": 6.3,
+          "modal": 7,
+          "targets": {
+            "T5": 0.0,
+            "T3": 0.3,
+            "T6": 1.7,
+            "T1": 8.9
+          }
+        },
+        {
+          "team": "FLORENCE BASKET - VIOLA",
+          "top4": 9.9,
+          "first": 0.0,
+          "expected": 6.3,
+          "modal": 7,
+          "targets": {
+            "T5": 0.0,
+            "T3": 0.5,
+            "T6": 2.3,
+            "T1": 7.1
+          }
+        },
+        {
+          "team": "MENS SANA BASKETBALL",
+          "top4": 1.5,
+          "first": 0.0,
+          "expected": 7.3,
+          "modal": 8,
+          "targets": {
+            "T5": 0.0,
+            "T3": 0.0,
+            "T6": 0.2,
+            "T1": 1.3
+          }
+        }
+      ],
+      "upcoming": [
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "A.S. DIL. CUS FIRENZE",
+          "date": "20/12/26 - 11:00",
+          "home_pct": 43
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "S.S. VIRTUS CERTALDO",
+          "date": "21/12/26 - 20:30",
+          "home_pct": 48
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "BASKET SAN CASCIANO",
+          "date": "21/12/26 - 21:15",
+          "home_pct": 51
+        },
+        {
+          "home": "MENS SANA BASKETBALL",
+          "away": "PALL. MAGINOT SIENA",
+          "date": "07/01/27 - 20:45",
+          "home_pct": 53
+        }
+      ]
+    },
+    "I": {
+      "remaining": 22,
+      "provisional": 0,
+      "played": 20,
+      "runs": 12000,
+      "teams": [
+        {
+          "team": "BCC V.NO FIORENTINO REGGELLO",
+          "top4": 100.0,
+          "first": 72.8,
+          "expected": 1.3,
+          "modal": 1,
+          "targets": {
+            "T4": 72.8,
+            "T6": 21.6,
+            "T2": 5.0,
+            "T5": 0.6
+          }
+        },
+        {
+          "team": "TERRANUOVA BASKET",
+          "top4": 99.8,
+          "first": 22.9,
+          "expected": 2.0,
+          "modal": 2,
+          "targets": {
+            "T4": 22.9,
+            "T6": 57.1,
+            "T2": 16.4,
+            "T5": 3.4
+          }
+        },
+        {
+          "team": "C.S. PALLACANESTRO POPPI",
+          "top4": 93.2,
+          "first": 3.1,
+          "expected": 3.3,
+          "modal": 3,
+          "targets": {
+            "T4": 3.1,
+            "T6": 13.8,
+            "T2": 44.4,
+            "T5": 31.8
+          }
+        },
+        {
+          "team": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "top4": 86.5,
+          "first": 1.2,
+          "expected": 3.7,
+          "modal": 4,
+          "targets": {
+            "T4": 1.2,
+            "T6": 7.3,
+            "T2": 32.0,
+            "T5": 46.0
+          }
+        },
+        {
+          "team": "CMB VALDARNO",
+          "top4": 7.6,
+          "first": 0.0,
+          "expected": 5.8,
+          "modal": 6,
+          "targets": {
+            "T4": 0.0,
+            "T6": 0.1,
+            "T2": 0.9,
+            "T5": 6.6
+          }
+        },
+        {
+          "team": "SYNERGY BASKET VALDARNO",
+          "top4": 5.4,
+          "first": 0.0,
+          "expected": 6.1,
+          "modal": 7,
+          "targets": {
+            "T4": 0.0,
+            "T6": 0.0,
+            "T2": 0.5,
+            "T5": 4.9
+          }
+        },
+        {
+          "team": "SCUOLA BASKET AREZZO",
+          "top4": 7.5,
+          "first": 0.0,
+          "expected": 5.9,
+          "modal": 7,
+          "targets": {
+            "T4": 0.0,
+            "T6": 0.0,
+            "T2": 0.8,
+            "T5": 6.7
+          }
+        }
+      ],
+      "upcoming": [
+        {
+          "home": "SCUOLA BASKET AREZZO",
+          "away": "SYNERGY BASKET VALDARNO",
+          "date": "21/12/26 - 20:30",
+          "home_pct": 59
+        },
+        {
+          "home": "BCC V.NO FIORENTINO REGGELLO",
+          "away": "TERRANUOVA BASKET",
+          "date": "21/12/26 - 21:00",
+          "home_pct": 61
+        },
+        {
+          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "away": "CMB VALDARNO",
+          "date": "22/12/26 - 20:00",
+          "home_pct": 66
+        },
+        {
+          "home": "C.S. PALLACANESTRO POPPI",
+          "away": "BCC V.NO FIORENTINO REGGELLO",
+          "date": "09/01/27 - 18:00",
+          "home_pct": 50
+        }
+      ]
+    }
+  },
+  "rules": "https://toscana.fip.it/wp-content/uploads/2026/02/U19M-Regionale-Formula_2627.pdf"
 }
