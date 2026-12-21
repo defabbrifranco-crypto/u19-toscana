@@ -3,6 +3,7 @@ import random
 import re
 import subprocess
 from collections import Counter
+from datetime import datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import urlparse
@@ -16,7 +17,7 @@ DATE = re.compile(r"\d{2}/\d{2}/\d{2,4}\s*-\s*\d{1,2}:\d{2}")
 def key(s):
     return re.sub(r"\W+", "", s.casefold(), flags=re.UNICODE)
 
-def calendar(soup, group_url, names):
+def calendar(soup, group_url, names, schedule=None):
     link = next((a['href'] for a in soup.find_all('a', href=True)
                  if a.get_text(' ', strip=True) == 'Scarica calendario'), '')
     link = re.sub(r'\s+', '', link)
@@ -38,13 +39,14 @@ def calendar(soup, group_url, names):
         path=Path(work)/'calendar.pdf'
         path.write_bytes(payload)
         txt=subprocess.run(['pdftotext','-layout',str(path),'-'],check=True,capture_output=True,timeout=12).stdout.decode()
-    return fixtures(txt,names)
+    return fixtures(txt,names,schedule)
 
-def fixtures(txt,names):
+def fixtures(txt,names,schedule=None):
     ids={key(s):i for i,s in enumerate(names)}
     if len(ids)!=len(names): raise ValueError("nomi ambigui")
     games=[]
-    for line in txt.splitlines():
+    lines=txt.splitlines()
+    for i,line in enumerate(lines):
         bits=re.split(r'\s{2,}',line.strip())
         if len(bits)<3: continue
         a,b,stamp=bits[-3:]
@@ -56,11 +58,35 @@ def fixtures(txt,names):
             games.append((h,v,(sh,sv),None))
         elif DATE.fullmatch(stamp):
             games.append((h,v,None,stamp))
+            if schedule is not None:
+                day, hour = re.split(r"\s*-\s*", stamp)
+                date = datetime.strptime(day+" "+hour, "%d/%m/"+("%Y" if len(day)==10 else "%y")+" %H:%M")
+                venue = scheduled_venue(lines,i)
+                game = dict(home=names[h],away=names[v],kickoff=date.isoformat(timespec="minutes"))
+                if venue: game["venue"] = venue
+                schedule.append(game)
     n=len(names)
     pairs=Counter((h,a) for h,a,_,_ in games)
     if pairs!=Counter({(h,a):1 for h in range(n) for a in range(n) if h!=a}):
         raise ValueError(f"calendario incompleto: {len(games)}/{n*(n-1)}")
     return games
+
+def scheduled_venue(lines,i):
+    # A scheduled record has a match number before the venue (possibly
+    # on the same line). Never assume lines of a played match are venues.
+    if re.match(r"^\s*\d{6}\s+",lines[i]):
+        rest=lines[i+1:]
+    else:
+        rest=lines[i+1:]
+        first=next((j for j,line in enumerate(rest[:10]) if line.strip() and not re.fullmatch(r"pag\. \d+ di \d+",line.strip())),None)
+        if first is None: return None
+        match=re.fullmatch(r"\s*\d{6}(?:\s+(.*?))?\s*",rest[first])
+        if not match: return None
+        rest=([match[1]] if match[1] else [])+rest[first+1:]
+    line=next((line.strip() for line in rest[:10] if line.strip() and not re.fullmatch(r"pag\. \d+ di \d+",line.strip())),"")
+    if len(line)<=250 and re.search(r".+\s+-\s+.+\([A-Z]{2}\)$",line):
+        return " ".join(line.split())
+    return None
 
 def official_games(soup,names):
     for table in soup.find_all('table'):
