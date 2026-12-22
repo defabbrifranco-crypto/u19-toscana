@@ -212,17 +212,17 @@ thead th{background:var(--theme-header)}
 <section id="banco-virtuale" aria-labelledby="titolo-banco">
 <details id="virtual-bank">
 <summary id="titolo-banco">Banco virtuale · pronostici e quote</summary>
-<p class="note"><strong>Solo gioco:</strong> crediti fittizi, nessun denaro, acquisto, prelievo o premio reale.</p>
-<div id="virtual-wallet" aria-live="polite">100 crediti virtuali</div>
+<p class="note"><strong>Solo gioco:</strong> sburocrediti fittizi, nessun denaro, acquisto, prelievo o premio reale.</p>
+<div id="virtual-wallet" aria-live="polite">100 sburocrediti virtuali</div>
 <p class="note" id="virtual-asof"></p>
 <label for="virtual-match">Partite del girone selezionato</label>
 <select id="virtual-match"></select>
 <fieldset id="virtual-choices"><legend>Esito pronosticato</legend></fieldset>
-<div class="virtual-stake"><label for="virtual-stake">Crediti da giocare</label><input id="virtual-stake" type="number" min="1" max="20" step="1" value="5" inputmode="numeric" aria-label="Crediti virtuali da giocare"><button id="virtual-confirm" type="button" disabled>Registra pronostico</button></div>
+<div class="virtual-stake"><label for="virtual-stake">Sburocrediti da giocare</label><input id="virtual-stake" type="number" min="1" max="20" step="1" value="5" inputmode="numeric" aria-label="Sburocrediti virtuali da giocare"><button id="virtual-confirm" type="button" disabled>Registra pronostico</button></div>
 <p id="virtual-preview" class="note"></p>
 <p id="virtual-message" role="status"></p>
 <details id="virtual-history"><summary id="virtual-history-title">I miei pronostici</summary><ul id="virtual-ledger"></ul><button id="virtual-reset" type="button">Azzera il gioco locale</button></details>
-<p class="note">Quote teoriche = 1 / probabilità stimata dal modello Elo o dalle frequenze simulate, senza margine. Vincita virtuale comprensiva dei crediti giocati. Una scelta per partita; quota fissata alla registrazione. Gli esiti vengono aggiornati con i risultati FIP. Tutto resta su questo browser.</p>
+<p class="note">Quote teoriche = 1 / probabilità stimata dal modello Elo o dalle frequenze simulate, senza margine. Vincita virtuale comprensiva dei sburocrediti giocati. Una scelta per partita; quota fissata alla registrazione. Gli esiti vengono aggiornati con i risultati FIP. Tutto resta su questo browser.</p>
 </details>
 </section>
 <footer>Tracker non ufficiale · dati aggiornati ogni 3 giorni<details class="logo-credits"><summary>Fonti degli stemmi</summary><p>Stemmi delle società, usati per identificare le squadre. Fonti: <a href="https://fip.it/risultati/">portale FIP</a> e <a href="https://www.pallacanestrogrosseto.it/">PALL. GROSSETO TEAM 90</a> · <a href="https://www.legapallacanestro.com/serie-a2/libertas-livorno-1947">LIBERTAS LIVORNO 1947</a> · <a href="https://basketpontremoli.it/">POL. PONTREMOLESE</a> · <a href="https://www.cestisticapescia.com/">CESTISTICA AUDACE PESCIA</a> · <a href="https://www.certaldobasket.it/">S.S. VIRTUS CERTALDO</a> · <a href="https://www.etruscabasket.com/wp-content/uploads/2025/09/mod.iscrizioni-giovanili-2025-26.pdf#page=1">ETRUSCA BASKET</a> · <a href="https://www.regione.toscana.it/documents/10180/1240551/Censimento%20delle%20fonti%20e%20degli%20archivi%20dello%20sport%20toscano_provincia%20di%20Massa.pdf/2f05cf37-826a-43fc-8bdf-552920bf1206#page=9">PALL. AUDAX CARRARA</a> · <a href="https://trasparenza.consiglio.regione.toscana.it/sites/default/files/concessioni-2024-11/Minibasket%20Arno.pdf#page=1">ARNOPLAST S.R.L. MINIB. ARNO</a> · <a href="https://www.sba-arezzo.it/wp-content/uploads/2024/08/MODELLO-ORGANIZZATIVO-E-DI-CONTROLLO.pdf#page=15">SCUOLA BASKET AREZZO</a>.</p></details></footer>
@@ -641,14 +641,14 @@ function renderVirtual(group){
  if(!virtualMarkets.size)match.add(new Option('Nessuna partita disponibile',''));
  else if(same&&virtualMarkets.has(prior))match.value=prior;
  match.disabled=!virtualMarkets.size;
- $('virtual-wallet').textContent=virtualStorageOK?virtualFormat(virtualBalance(virtualState))+' crediti virtuali':'Registro locale non disponibile';
+ $('virtual-wallet').textContent=virtualStorageOK?virtualFormat(virtualBalance(virtualState))+' sburocrediti virtuali':'Registro locale non disponibile';
  const last=data.status?.[group]?.checked;
  $('virtual-asof').textContent=last?'Quote del girone '+group+' · dati '+new Date(last).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'Quote non disponibili per il girone '+group;
  const count=virtualState.filter(p=>p.result===null).length;
  $('virtual-history-title').textContent='I miei pronostici ('+virtualState.length+', '+count+' in attesa)';
  $('virtual-ledger').innerHTML=virtualState.length?virtualState.slice().reverse().map(p=>{
- const outcome=p.result===null?'In attesa del risultato FIP':p.result===p.side?'Esatto · +'+virtualFormat(p.stake*p.quote)+' crediti restituiti':'Non esatto';
- return '<li><strong>'+esc(p.home)+' – '+esc(p.away)+'</strong><span>Girone '+esc(p.group)+' · '+esc(virtualDate(p.kickoff))+'<br>'+esc(p.side==='home'?p.home:p.away)+' · quota '+virtualFormat(p.quote)+' · '+p.stake+' crediti</span><br><span class="virtual-result">'+esc(outcome)+'</span></li>';
+ const outcome=p.result===null?'In attesa del risultato FIP':p.result===p.side?'Esatto · +'+virtualFormat(p.stake*p.quote)+' sburocrediti restituiti':'Non esatto';
+ return '<li><strong>'+esc(p.home)+' – '+esc(p.away)+'</strong><span>Girone '+esc(p.group)+' · '+esc(virtualDate(p.kickoff))+'<br>'+esc(p.side==='home'?p.home:p.away)+' · quota '+virtualFormat(p.quote)+' · '+p.stake+' sburocrediti</span><br><span class="virtual-result">'+esc(outcome)+'</span></li>';
  }).join(''):'<li>Nessun pronostico registrato.</li>';
  drawVirtualMarket();
 }
@@ -670,13 +670,13 @@ function updateVirtualPreview(){
  const m=virtualMarkets.get($('virtual-match').value),side=document.querySelector('input[name="virtual-side"]:checked')?.value;
  const n=Number($('virtual-stake').value),q=m&&side?m[side+'Quote']:null,valid=Number.isInteger(n)&&n>=1&&n<=20&&n*100<=virtualBalance(virtualState);
  $('virtual-confirm').disabled=!virtualStorageOK||!m||!q||!valid||m.kickoff<=romeNow();
- $('virtual-preview').textContent=!virtualStorageOK?'Il browser non consente di salvare il registro.':!m?'Sono disponibili solo partite future con risultati e quote aggiornabili.':!valid?'Scegli da 1 a 20 crediti, entro il saldo disponibile.':q?'Se indovini: '+virtualFormat(n*q)+' crediti restituiti (giocata inclusa).':'Seleziona un esito.';
+ $('virtual-preview').textContent=!virtualStorageOK?'Il browser non consente di salvare il registro.':!m?'Sono disponibili solo partite future con risultati e quote aggiornabili.':!valid?'Scegli da 1 a 20 sburocrediti, entro il saldo disponibile.':q?'Se indovini: '+virtualFormat(n*q)+' sburocrediti restituiti (giocata inclusa).':'Seleziona un esito.';
 }
 function placeVirtual(){
  const side=document.querySelector('input[name="virtual-side"]:checked')?.value,id=$('virtual-match').value,n=Number($('virtual-stake').value);
  const state=readVirtual(),settled=settleVirtual(state,data).state,m=marketList(virtualGroup,romeNow(),data,settled).find(r=>r.id===id);
  if(!virtualStorageOK||!m||!['home','away'].includes(side)||!Number.isInteger(n)||n<1||n>20||n*100>virtualBalance(settled)){
-  renderVirtual(virtualGroup);$('virtual-message').textContent='Pronostico non registrato: partita chiusa o crediti insufficienti.';return;
+  renderVirtual(virtualGroup);$('virtual-message').textContent='Pronostico non registrato: partita chiusa o sburocrediti insufficienti.';return;
  }
  const entry={id:m.id,group:m.group,home:m.home,away:m.away,kickoff:m.kickoff,side,stake:n,quote:m[side+'Quote'],result:null};
  if(!saveVirtual([...settled,entry])){$('virtual-message').textContent='Salvataggio non riuscito: nessun pronostico registrato.';renderVirtual(virtualGroup);return;}
@@ -684,7 +684,7 @@ function placeVirtual(){
 }
 $('virtual-match').onchange=()=>{$('virtual-message').textContent='';drawVirtualMarket()};
 $('virtual-choices').onchange=updateVirtualPreview;$('virtual-stake').oninput=updateVirtualPreview;$('virtual-confirm').onclick=placeVirtual;
-$('virtual-reset').onclick=()=>{if(confirm('Azzerare tutti i pronostici locali e ripartire da 100 crediti virtuali?')){
+$('virtual-reset').onclick=()=>{if(confirm('Azzerare tutti i pronostici locali e ripartire da 100 sburocrediti virtuali?')){
  try{localStorage.removeItem(VIRTUAL_KEY);virtualStorageOK=true;renderVirtual(virtualGroup);$('virtual-message').textContent='Gioco virtuale azzerato.';}catch{$('virtual-message').textContent='Impossibile azzerare il registro locale.';}
 }};
 window.addEventListener('storage',e=>{if(e.key===VIRTUAL_KEY&&data){virtualStorageOK=true;renderVirtual(virtualGroup);}});
