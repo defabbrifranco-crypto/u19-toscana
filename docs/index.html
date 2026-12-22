@@ -101,6 +101,22 @@ thead th{background:var(--theme-header)}
 #compare-meetings-list li{padding:7px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
 #compare-teams[hidden]{display:none}
 #team-source{display:inline-block;margin-top:8px}
+#championship-trend{margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:11px;background:var(--surface)}
+#championship-trend h3{margin:0 0 2px;font-size:1rem}
+.trend-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:9px 0}
+.trend-controls label{font-size:.77rem;color:var(--muted);min-width:0}
+.trend-controls select{width:100%;min-width:0;font-size:.81rem;padding:5px;margin-top:3px}
+#trend-mode{max-width:100%;font-size:.8rem;margin:0 0 3px;padding:4px 6px}
+#trend-chart{display:block;width:100%;max-width:560px;height:154px;margin:0 auto}
+#trend-chart[hidden],#championship-trend[hidden],#trend-details[hidden]{display:none}
+#trend-chart text{font-size:10px;fill:var(--muted)}
+#trend-legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.81rem;margin:5px 0}
+.trend-dot{display:inline-block;width:12px;height:3px;vertical-align:middle;margin-right:5px;background:var(--accent)}
+.trend-dot.alt{background:transparent;border-top:2px dashed #ffc279}
+#trend-note,#trend-summary{font-size:.75rem;line-height:1.35;margin:5px 0;color:var(--muted)}
+#trend-details{margin-top:5px;font-size:.8rem}
+#trend-details table{margin-top:5px;font-size:.76rem;table-layout:fixed}
+#trend-details th,#trend-details td{white-space:normal;overflow-wrap:anywhere;padding:4px}
 </style></head>
 <body><main>
 <header>
@@ -115,6 +131,19 @@ thead th{background:var(--theme-header)}
 <table aria-labelledby="titolo-classifiche"><thead><tr><th scope="col">Pos.</th><th scope="col">Squadra</th><th scope="col">Pt</th><th scope="col"><abbr title="Variazione di posizione">Var.</abbr></th></tr></thead><tbody id="rows"><tr><td colspan="4">Caricamento classifica…</td></tr></tbody></table>
 <div class="panel-foot"><div class="note"><strong id="cutoff" hidden></strong>Tocca una squadra per le statistiche · variazione dall’ultima classifica diversa</div><a id="source" target="_blank" rel="noopener">Fonte FIP</a></div>
 </div>
+<section id="championship-trend" aria-labelledby="trend-title" hidden>
+<h3 id="trend-title">Andamento del campionato</h3>
+<div id="trend-controls" class="trend-controls">
+<label>Squadra<select id="trend-team-a"></select></label>
+<label>Confronta con<select id="trend-team-b"></select></label>
+</div>
+<select id="trend-mode" aria-label="Indicatore del grafico"><option value="rank">Posizione per punti</option><option value="points">Punti conquistati</option></select>
+<svg id="trend-chart" role="img" aria-label="Andamento delle squadre" viewBox="0 0 320 154"></svg>
+<div id="trend-legend"></div>
+<p id="trend-summary" aria-live="polite"></p>
+<p id="trend-note"></p>
+<details id="trend-details"><summary>Valori del grafico</summary><table aria-label="Valori per numero di gare"><thead id="trend-head"></thead><tbody id="trend-values"></tbody></table></details>
+</section>
 <details class="forecast-detail" id="group-news">
 <summary id="group-news-title">Dall’ultimo aggiornamento</summary>
 <p id="group-news-note" class="note"></p>
@@ -180,8 +209,76 @@ thead th{background:var(--theme-header)}
 <a id="team-source" target="_blank" rel="noopener">Dati FIP del girone ↗</a>
 </div></dialog>
 <script>
-const $=id=>document.getElementById(id);let data;const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const g of 'ABCDEFGHI')$('group').add(new Option('Girone '+g,g));function render(){if(!data)return;$('msg').textContent='';let g=$('group').value,s=data.status[g],r=data.groups[g];applyLeaderTheme(r);displayCutoff(r);renderNews(g);initComparison(g);$('state').textContent=(s?.ok?'Controllo FIP: '+new Date(s.checked).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):s?'Errore di acquisizione: '+s.error:'Controllo in attesa')+'\n'+(data.stamps[g]?'Ultima variazione: '+new Date(data.stamps[g]).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'Nessuna classifica acquisita');$('source').href=data.urls[g];$('rows').innerHTML=r.map(t=>`<tr><td>${t.position}</td><td><button class="team-open" type="button" data-position="${Number(t.position)}" aria-haspopup="dialog">${teamName(t.team)}</button></td><td>${t.points}</td><td class="${t.delta>0?'up':t.delta<0?'down':''}">${t.delta===null?'—':t.delta>0?'▲ '+t.delta:t.delta<0?'▼ '+(-t.delta):'='}</td></tr>`).join('');$('phase').innerHTML=Object.entries(data.phase).map(([g,rs])=>`<article><h3>${g}</h3>${rs.map(t=>`<p><b>${t.slot}</b><span>${teamName(t.team||'In attesa di dati')}</span></p>`).join('')}</article>`).join('')}
+const $=id=>document.getElementById(id);let data;const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const g of 'ABCDEFGHI')$('group').add(new Option('Girone '+g,g));function render(){if(!data)return;$('msg').textContent='';let g=$('group').value,s=data.status[g],r=data.groups[g];applyLeaderTheme(r);displayCutoff(r);renderNews(g);initComparison(g);initTrend(g);$('state').textContent=(s?.ok?'Controllo FIP: '+new Date(s.checked).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):s?'Errore di acquisizione: '+s.error:'Controllo in attesa')+'\n'+(data.stamps[g]?'Ultima variazione: '+new Date(data.stamps[g]).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'Nessuna classifica acquisita');$('source').href=data.urls[g];$('rows').innerHTML=r.map(t=>`<tr><td>${t.position}</td><td><button class="team-open" type="button" data-position="${Number(t.position)}" aria-haspopup="dialog">${teamName(t.team)}</button></td><td>${t.points}</td><td class="${t.delta>0?'up':t.delta<0?'down':''}">${t.delta===null?'—':t.delta>0?'▲ '+t.delta:t.delta<0?'▼ '+(-t.delta):'='}</td></tr>`).join('');$('phase').innerHTML=Object.entries(data.phase).map(([g,rs])=>`<article><h3>${g}</h3>${rs.map(t=>`<p><b>${t.slot}</b><span>${teamName(t.team||'In attesa di dati')}</span></p>`).join('')}</article>`).join('')}
 const themes = {"BASKET DONORATICO":["#96c8f3","#0d161e","#16232d","#356287","#183146","#184872"],"BASKET SAN VINCENZO":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"ARGENTARIO BASKET":["#9697f3","#0d0e1e","#16162d","#353687","#181946","#181972"],"C-MOBILE BASKET CECINA":["#96c6f3","#0d161e","#16222d","#356087","#183046","#184772"],"FOLLONICA BASKET":["#96e0f3","#0d1b1e","#16292d","#357787","#183d46","#165668"],"VALDICORNIA BASKET":["#9fa8e9","#0f111c","#191b2b","#3e457f","#1d2142","#212969"],"PALL. GROSSETO TEAM 90":["#f3969d","#1e0d0f","#2d1618","#87353c","#46181c","#72181f"],"GRUPPO GRANCHI VOLTERRA":["#96b1f3","#0d121e","#161d2d","#354e87","#182646","#183272"],"FORTEZZA BASKET LIVORNO":["#a8dbe1","#111a1b","#1b2729","#457278","#213b3e","#27575c"],"BAIA DEL MARINAIO SEI ROSE":["#a2a3e7","#10101c","#19192a","#40417d","#1e1f40","#232566"],"T.C.E. ENERGIE U.S. LIVORNO":["#f3969a","#1e0d0e","#2d1617","#873538","#46181a","#72181b"],"LIBERTAS LIVORNO 1947":["#f29b96","#1e0e0e","#2d1716","#873a36","#461b18","#721d18"],"G.S. PALL. VALDERA":["#a1b1e8","#0f121c","#191d2a","#3f4d7e","#1e2541","#223267"],"GMV BASKET - BIANCA":["#a4e5c7","#101b16","#1a2a22","#427b61","#1f3f31","#215a41"],"GMV BASKET - VERDE":["#a4e5c7","#101b16","#1a2a22","#427b61","#1f3f31","#215a41"],"ETRUSCA BASKET":["#f39a96","#1e0e0d","#2d1716","#873835","#461a18","#721b18"],"DREAM BASKET PISA":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"JUVE PONTEDERA":["#9a97f2","#0e0e1e","#17172d","#393686","#1a1946","#1b1971"],"FOLGORE FUCECCHIO VERDE":["#9beeb3","#0e1d13","#172c1d","#3a834f","#1b4427","#19592b"],"NUOVO BASKET ALTOPASCIO":["#a1a4e7","#0f101c","#191a2a","#3f417d","#1e1f41","#232567"],"POL. BASKET CERRETESE":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"S.C. VELA BASKET":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"POL. PONTREMOLESE":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"PALL. MASSA":["#f3cd96","#1e170d","#2d2416","#876635","#463418","#6d4917"],"LBL BIANCA":["#f1989d","#1e0e0f","#2d1718","#85373b","#45191b","#701a1e"],"LUDEC 91":["#a9a1e8","#110f1c","#1b192a","#463f7e","#211e41","#2a2267"],"PALL. AUDAX CARRARA":["#96d2f3","#0d181e","#16252d","#356a87","#183646","#185272"],"BCL LUCCA":["#f396a6","#1e0d10","#2d161a","#873544","#461820","#721827"],"BOTTEGONE BASKET JUNIOR":["#f3e196","#1e1b0d","#2d2916","#877835","#463d18","#5e4d14"],"BASKET MASSA E COZZILE":["#f3b596","#1e130d","#2d1e16","#875135","#462818","#723618"],"PALL. PRATO DRAGONS BLU":["#9bb7ee","#0e131d","#181e2c","#3a5283","#1b2844","#1d376d"],"PALL. ENDAS PISTOIA":["#cee7a2","#171c10","#242a19","#677d40","#34401e","#42581d"],"CESTISTICA AUDACE PESCIA":["#96f3e9","#0d1e1c","#162d2b","#35877f","#184642","#135950"],"LBL ROSSA":["#f1989d","#1e0e0f","#2d1718","#85373b","#45191b","#701a1e"],"MONTECATINI BASKET JUNIOR":["#f39a96","#1e0e0d","#2d1716","#873935","#461a18","#721c18"],"MUGELLO BASKET":["#edb99c","#1d140e","#2c1f18","#82553a","#432a1b","#6c3a1d"],"DANY BASKET QUARRATA":["#a8bae1","#11141b","#1b1f29","#455578","#212a3e","#293b61"],"UNION BASKET CAMPI":["#a2b0e7","#10121c","#191d2a","#404c7d","#1e2541","#233167"],"C. MINIBASKET VALBISENZIO":["#9696f3","#0d0d1e","#16162d","#353587","#181846","#181872"],"MONTEMURLO BASKET":["#f3cf96","#1e180d","#2d2416","#876835","#463418","#684716"],"PALL. PRATO DRAGONS ROSSA":["#9bb7ee","#0e131d","#181e2c","#3a5283","#1b2844","#1d376d"],"APD SANTO STEFANO":["#f3df96","#1e1a0d","#2d2816","#877635","#463d18","#5e4d14"],"DIFE LELLA BASKET":["#f3ca96","#1e170d","#2d2316","#876335","#463218","#6d4617"],"ENIC PINO BASKET FIRENZE":["#f3969a","#1e0d0e","#2d1617","#873539","#46181a","#72181c"],"FIRENZE 2":["#a8c2e1","#11151b","#1b2129","#455c78","#212e3e","#294261"],"BALONCESTO BK FIRENZE":["#cd97f1","#170e1e","#24172d","#663786","#331946","#4d1971"],"FLORENCE BASKET - BIANCO":["#d19eeb","#180f1d","#25182b","#6a3c80","#361c42","#521f6a"],"D.L.F. FIRENZE BASKET":["#9696f3","#0d0e1e","#16162d","#353687","#181846","#181872"],"LAURENZIANA BASKET":["#f29a97","#1e0e0e","#2d1716","#873936","#461a18","#711c18"],"FRECCIA AZZURRA FI BASKET":["#f3af96","#1e120d","#2d1c16","#874b36","#462418","#723018"],"PALLACANESTRO LIBERI E FORTI":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"A.S. DIL. CUS FIRENZE":["#f3969a","#1e0d0e","#2d1617","#873539","#46181a","#72181c"],"S.S. VIRTUS CERTALDO":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"BASKET SAN CASCIANO":["#e5aea3","#1c1210","#2a1c1a","#7c4b41","#40241f","#652f25"],"POGGIBONSI BASKET":["#f3ec96","#1e1d0d","#2d2c16","#878235","#464318","#544e12"],"COSTONE SIENA FIDES 1904":["#f3b796","#1e130d","#2d1e16","#875235","#462818","#723818"],"FLORENCE BASKET - VIOLA":["#d19eeb","#180f1d","#25182b","#6a3c80","#361c42","#521f6a"],"MENS SANA BASKETBALL":["#99efd5","#0e1d19","#172c26","#38846d","#1a4537","#175b45"],"BCC V.NO FIORENTINO REGGELLO":["#96f3c0","#0d1e15","#162d21","#35875a","#18462d","#135931"],"TERRANUOVA BASKET":["#f1989b","#1e0e0e","#2d1717","#853739","#45191a","#701a1c"],"ARNOPLAST S.R.L. MINIB. ARNO":["#f3c196","#1e150d","#2d2116","#875b35","#462d18","#724118"],"CMB VALDARNO":["#f3bb96","#1e140d","#2d1f16","#875635","#462a18","#723b18"],"SYNERGY BASKET VALDARNO":["#f3f396","#1e1e0d","#2d2d16","#878735","#464618","#4f4f11"],"SCUOLA BASKET AREZZO":["#f3c196","#1e150d","#2d2116","#875b35","#462d18","#724118"]};
+// Serie dalle partite pubblicate in ordine di giornata FIP. Nessuna classifica storica inventata.
+function championshipSeries(rows,scores){
+ const series=new Map(rows.map(r=>[r.team,[0]])), pairs=new Set();
+ if(!Array.isArray(scores)||!scores.length||series.size!==rows.length)return null;
+ for(const m of scores){
+  const k=JSON.stringify([m.home,m.away]);
+  if(pairs.has(k)||m.home===m.away||!series.has(m.home)||!series.has(m.away)||
+     !Number.isFinite(m.home_score)||!Number.isFinite(m.away_score)||m.home_score===m.away_score)return null;
+  pairs.add(k);
+  for(const [team,won] of [[m.home,m.home_score>m.away_score],[m.away,m.away_score>m.home_score]]){
+   const line=series.get(team);line.push(line.at(-1)+(won?2:0));
+  }
+ }
+ const common=Math.min(...Array.from(series.values(),line=>line.length-1));
+ return {series,common};
+}
+function initTrend(g){
+ const box=$('championship-trend'),a=$('trend-team-a'),b=$('trend-team-b'),rows=data.groups[g]||[];
+ const prior=[a.value,b.value],same=box.dataset.group===g;
+ box.dataset.group=g;box.hidden=rows.length<2;
+ if(box.hidden)return;
+ a.replaceChildren(...rows.map(r=>new Option(r.team,r.team)));
+ b.replaceChildren(new Option('Nessuna',''),...rows.map(r=>new Option(r.team,r.team)));
+ a.value=same&&rows.some(r=>r.team===prior[0])?prior[0]:rows[0].team;
+ b.value=same&&(prior[1]===''||rows.some(r=>r.team===prior[1]))?prior[1]:rows[1].team;
+ if(!same)$('trend-details').open=false;
+ drawTrend();
+}
+function drawTrend(){
+ const g=$('championship-trend').dataset.group,rows=data.groups[g]||[],block=data.team_stats?.[g];
+ const model=championshipSeries(rows,block?.scores),a=$('trend-team-a'),b=$('trend-team-b'),svg=$('trend-chart');
+ if(b.value===a.value)b.value='';
+ for(const opt of b.options)opt.disabled=opt.value===a.value;
+ const names=[a.value,b.value].filter(Boolean),rank=$('trend-mode').value==='rank';
+ const summary=$('trend-summary'),note=$('trend-note'),legend=$('trend-legend'),detail=$('trend-details');
+ svg.replaceChildren();legend.replaceChildren();$('trend-head').replaceChildren();$('trend-values').replaceChildren();
+ const current=names.map(n=>rows.find(r=>r.team===n)).filter(Boolean);
+ summary.textContent=current.map(r=>r.team+': '+r.position+'º ('+r.points+' pt)').join(' · ');
+ if(summary.textContent)summary.textContent='Classifica FIP attuale: '+summary.textContent;
+ const max=model?(rank?model.common:Math.max(...names.map(n=>model.series.get(n)?.length-1||0))):0;
+ svg.toggleAttribute('hidden',!max);detail.hidden=!max;
+ if(!max){note.textContent='Andamento non ricostruibile: risultati insufficienti per questo girone.';return;}
+ const vals=names.map(n=>{
+  const line=model.series.get(n);
+  return rank?Array.from({length:max},(_,i)=>1+Array.from(model.series.values()).filter(v=>v[i+1]>line[i+1]).length):line.slice(1);
+ });
+ const high=rank?rows.length:Math.max(2,...vals.flat());
+ const y=v=>rank?15+(v-1)*108/Math.max(1,high-1):123-v*108/high;
+ const x=i=>30+(i)*(280/Math.max(1,max-1));
+ const NS='http://www.w3.org/2000/svg';
+ function el(tag,attrs={},txt){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(txt!==undefined)e.textContent=txt;return e;}
+ const ticks=rank?Array.from({length:high},(_,i)=>i+1):[0,Math.round(high/2),high];
+ for(const t of [...new Set(ticks)]){svg.append(el('line',{x1:30,y1:y(t),x2:310,y2:y(t),stroke:'var(--line)','stroke-opacity':'.72'}),el('text',{x:25,y:y(t)+3,'text-anchor':'end'},rank?t+'º':t));}
+ for(let i=0;i<max;i++){if(max>10&&i%2&&i!==max-1)continue;svg.append(el('text',{x:x(i),y:139,'text-anchor':'middle'},i+1));}
+ svg.append(el('text',{x:170,y:153,'text-anchor':'middle'},'Gare disputate (ordine di giornata)'));
+ const colors=['var(--accent)','#ffc279'];
+ vals.forEach((v,j)=>{
+  svg.append(el('polyline',{points:v.map((n,i)=>x(i)+','+y(n)).join(' '),fill:'none',stroke:colors[j],'stroke-width':2.4,'stroke-linecap':'round','stroke-linejoin':'round',...(j?{'stroke-dasharray':'5 3'}:{})}));
+  v.forEach((n,i)=>{const dot=el('circle',{cx:x(i),cy:y(n),r:j?2.3:3,fill:j?'var(--surface)':colors[j],stroke:colors[j],'stroke-width':1.4});dot.append(el('title',{},names[j]+' · gara '+(i+1)+': '+n+(rank?'º':' pt')));svg.append(dot);});
+  const label=document.createElement('span');label.innerHTML='<i class="trend-dot'+(j?' alt':'')+'" aria-hidden="true"></i>'+esc(names[j]);legend.append(label);
+ });
+ svg.setAttribute('aria-label',(rank?'Posizione per punti a parità di gare':'Punti conquistati')+' · '+names.join(' / ')+' · '+max+' gare');
+ $('trend-head').innerHTML='<tr><th scope="col">Gare</th>'+names.map(n=>'<th scope="col">'+esc(n)+'</th>').join('')+'</tr>';
+ for(let i=0;i<max;i++)$('trend-values').insertAdjacentHTML('beforeend','<tr><th scope="row">'+(i+1)+'</th>'+vals.map(v=>'<td>'+(v[i]===undefined?'—':v[i]+(rank?'º':' pt'))+'</td>').join('')+'</tr>');
+ note.textContent=(rank?'Ricostruzione a parità di gare, fino a '+max+' per ogni squadra. Pari punti = stessa posizione; non è lo storico ufficiale (spareggi esclusi).':'Due punti per vittoria, senza eventuali penalizzazioni.')+' Ordine delle giornate FIP, non date effettive dei recuperi.'+(block.extra_scores?' Il calendario include risultati non ancora in classifica.':'');
+}
+$('trend-team-a').onchange=drawTrend;$('trend-team-b').onchange=drawTrend;$('trend-mode').onchange=drawTrend;
+
 function renderNews(group){
  const box=$('group-news'), title=$('group-news-title'), note=$('group-news-note'), list=$('group-news-list');
  if(box.dataset.group!==group){box.open=false;box.dataset.group=group;}
