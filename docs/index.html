@@ -117,13 +117,37 @@ thead th{background:var(--theme-header)}
 #trend-details{margin-top:5px;font-size:.8rem}
 #trend-details table{margin-top:5px;font-size:.76rem;table-layout:fixed}
 #trend-details th,#trend-details td{white-space:normal;overflow-wrap:anywhere;padding:4px}
+#virtual-bank{margin:12px 0;padding:13px;border:1px solid var(--line);border-radius:11px;background:var(--surface)}
+#virtual-bank h2{margin:4px 0 2px;font-size:1.16rem}
+#virtual-bank .note{font-size:.77rem;line-height:1.4;margin:5px 0}
+#virtual-wallet{font-size:1.25rem;font-weight:800;color:var(--accent);margin:7px 0}
+#virtual-bank label{font-size:.82rem;color:var(--muted)}
+#virtual-match{display:block;width:100%;margin:4px 0 8px;min-width:0;font-size:.81rem;padding:6px}
+#virtual-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;border:0;padding:0;margin:6px 0 8px;min-width:0}
+#virtual-choices legend{font-size:.76rem;color:var(--muted);padding:0 0 4px}
+.virtual-choice{border:1px solid var(--line);border-radius:9px;padding:8px;overflow-wrap:anywhere;cursor:pointer;background:var(--bg);display:block;text-align:left}
+.virtual-choice:has(input:checked){border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.virtual-choice input{width:auto;vertical-align:middle;accent-color:var(--accent)}
+.virtual-choice .team-name{display:flex;align-items:center;font-size:.74rem;line-height:1.25;gap:4px;margin-top:3px}
+.virtual-choice .team-mark{width:24px;height:24px;flex-shrink:0}
+.virtual-choice strong{display:block;font-size:1.28rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.virtual-choice small{display:block;margin-top:2px;color:var(--muted)}
+.virtual-stake{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+#virtual-stake{width:80px;max-width:100%;font-size:.9rem;padding:5px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:6px}
+#virtual-confirm{font-size:.85rem;min-height:38px;white-space:normal}
+#virtual-message{min-height:1.2em;margin:5px 0;font-size:.8rem;color:var(--accent)}
+#virtual-history ul{padding:0;list-style:none;font-size:.78rem}
+#virtual-history li{border-bottom:1px solid var(--line);padding:7px 0;overflow-wrap:anywhere}
+#virtual-history li strong{display:block}
+#virtual-history .virtual-result{color:var(--muted)}
+#virtual-reset{font-size:.76rem;margin-top:8px}
 </style></head>
 <body><main>
 <header>
 <p class="league">Basket regionale maschile · 2026/27</p>
 <h1>U19 Toscana Tracker</h1>
 <p class="subtitle">Classifiche FIP e proiezioni seconda fase</p>
-<nav aria-label="Vai alla sezione"><a href="#classifiche">Classifiche</a><a href="#proiezioni">Incroci T1–T6</a><a href="#previsioni">Previsioni</a></nav><p class="theme-caption" id="theme-caption" hidden></p>
+<nav aria-label="Vai alla sezione"><a href="#classifiche">Classifiche</a><a href="#proiezioni">Incroci T1–T6</a><a href="#previsioni">Previsioni</a><a href="#banco-virtuale">Banco virtuale</a></nav><p class="theme-caption" id="theme-caption" hidden></p>
 </header>
 <section id="classifiche" aria-labelledby="titolo-classifiche">
 <div class="panel">
@@ -185,6 +209,22 @@ thead th{background:var(--theme-header)}
 <details class="forecast-detail" id="next-games" hidden><summary>Probabilità delle prossime partite</summary><ul id="game-list"></ul></details>
 <details class="forecast-detail"><summary>Come sono calcolate</summary><p class="note">Il modello Elo pesa vittorie e sconfitte, forza delle avversarie, fattore campo e margine dei risultati, con un limite per le vittorie molto larghe. Simula 12.000 volte le gare senza risultato usando il calendario FIP. Parte dai punti ufficiali e include i risultati del PDF non ancora in classifica solo se le due fonti si possono riconciliare. Negli arrivi a pari punti usa le vittorie negli scontri diretti e, se non bastano, sorteggia: non replica tutti i criteri federali. Il margine ha migliorato un confronto retrospettivo su 217 partite di questa prima fase, per ordine di calendario; non dimostra l’accuratezza a fine stagione.</p><p class="note">Top 4 = accesso alla seconda fase Titolo/Coppa. <a href="https://toscana.fip.it/wp-content/uploads/2026/02/U19M-Regionale-Formula_2627.pdf">Regolamento FIP</a></p></details>
 </section>
+<section id="banco-virtuale" aria-labelledby="titolo-banco">
+<details id="virtual-bank">
+<summary id="titolo-banco">Banco virtuale · pronostici e quote</summary>
+<p class="note"><strong>Solo gioco:</strong> crediti fittizi, nessun denaro, acquisto, prelievo o premio reale.</p>
+<div id="virtual-wallet" aria-live="polite">100 crediti virtuali</div>
+<p class="note" id="virtual-asof"></p>
+<label for="virtual-match">Partite del girone selezionato</label>
+<select id="virtual-match"></select>
+<fieldset id="virtual-choices"><legend>Esito pronosticato</legend></fieldset>
+<div class="virtual-stake"><label for="virtual-stake">Crediti da giocare</label><input id="virtual-stake" type="number" min="1" max="20" step="1" value="5" inputmode="numeric" aria-label="Crediti virtuali da giocare"><button id="virtual-confirm" type="button" disabled>Registra pronostico</button></div>
+<p id="virtual-preview" class="note"></p>
+<p id="virtual-message" role="status"></p>
+<details id="virtual-history"><summary id="virtual-history-title">I miei pronostici</summary><ul id="virtual-ledger"></ul><button id="virtual-reset" type="button">Azzera il gioco locale</button></details>
+<p class="note">Quote teoriche = 1 / probabilità stimata dal modello Elo o dalle frequenze simulate, senza margine. Vincita virtuale comprensiva dei crediti giocati. Una scelta per partita; esiti aggiornati dai risultati FIP. Tutto resta su questo browser.</p>
+</details>
+</section>
 <footer>Tracker non ufficiale · dati aggiornati ogni 3 giorni<details class="logo-credits"><summary>Fonti degli stemmi</summary><p>Stemmi delle società, usati per identificare le squadre. Fonti: <a href="https://fip.it/risultati/">portale FIP</a> e <a href="https://www.pallacanestrogrosseto.it/">PALL. GROSSETO TEAM 90</a> · <a href="https://www.legapallacanestro.com/serie-a2/libertas-livorno-1947">LIBERTAS LIVORNO 1947</a> · <a href="https://basketpontremoli.it/">POL. PONTREMOLESE</a> · <a href="https://www.cestisticapescia.com/">CESTISTICA AUDACE PESCIA</a> · <a href="https://www.certaldobasket.it/">S.S. VIRTUS CERTALDO</a> · <a href="https://www.etruscabasket.com/wp-content/uploads/2025/09/mod.iscrizioni-giovanili-2025-26.pdf#page=1">ETRUSCA BASKET</a> · <a href="https://www.regione.toscana.it/documents/10180/1240551/Censimento%20delle%20fonti%20e%20degli%20archivi%20dello%20sport%20toscano_provincia%20di%20Massa.pdf/2f05cf37-826a-43fc-8bdf-552920bf1206#page=9">PALL. AUDAX CARRARA</a> · <a href="https://trasparenza.consiglio.regione.toscana.it/sites/default/files/concessioni-2024-11/Minibasket%20Arno.pdf#page=1">ARNOPLAST S.R.L. MINIB. ARNO</a> · <a href="https://www.sba-arezzo.it/wp-content/uploads/2024/08/MODELLO-ORGANIZZATIVO-E-DI-CONTROLLO.pdf#page=15">SCUOLA BASKET AREZZO</a>.</p></details></footer>
 </main><dialog id="team-card" aria-labelledby="team-name-title"><div class="card-body">
 <div class="card-head"><div><p class="eyebrow" id="team-group-label">Scheda squadra</p><h2 id="team-name-title"></h2></div><form method="dialog"><button type="submit" autofocus>Chiudi</button></form></div>
@@ -209,7 +249,7 @@ thead th{background:var(--theme-header)}
 <a id="team-source" target="_blank" rel="noopener">Dati FIP del girone ↗</a>
 </div></dialog>
 <script>
-const $=id=>document.getElementById(id);let data;const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const g of 'ABCDEFGHI')$('group').add(new Option('Girone '+g,g));function render(){if(!data)return;$('msg').textContent='';let g=$('group').value,s=data.status[g],r=data.groups[g];applyLeaderTheme(r);displayCutoff(r);renderNews(g);initComparison(g);initTrend(g);$('state').textContent=(s?.ok?'Controllo FIP: '+new Date(s.checked).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):s?'Errore di acquisizione: '+s.error:'Controllo in attesa')+'\n'+(data.stamps[g]?'Ultima variazione: '+new Date(data.stamps[g]).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'Nessuna classifica acquisita');$('source').href=data.urls[g];$('rows').innerHTML=r.map(t=>`<tr><td>${t.position}</td><td><button class="team-open" type="button" data-position="${Number(t.position)}" aria-haspopup="dialog">${teamName(t.team)}</button></td><td>${t.points}</td><td class="${t.delta>0?'up':t.delta<0?'down':''}">${t.delta===null?'—':t.delta>0?'▲ '+t.delta:t.delta<0?'▼ '+(-t.delta):'='}</td></tr>`).join('');$('phase').innerHTML=Object.entries(data.phase).map(([g,rs])=>`<article><h3>${g}</h3>${rs.map(t=>`<p><b>${t.slot}</b><span>${teamName(t.team||'In attesa di dati')}</span></p>`).join('')}</article>`).join('')}
+const $=id=>document.getElementById(id);let data;const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const g of 'ABCDEFGHI')$('group').add(new Option('Girone '+g,g));function render(){if(!data)return;$('msg').textContent='';let g=$('group').value,s=data.status[g],r=data.groups[g];applyLeaderTheme(r);displayCutoff(r);renderNews(g);initComparison(g);initTrend(g);renderVirtual(g);$('state').textContent=(s?.ok?'Controllo FIP: '+new Date(s.checked).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):s?'Errore di acquisizione: '+s.error:'Controllo in attesa')+'\n'+(data.stamps[g]?'Ultima variazione: '+new Date(data.stamps[g]).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'Nessuna classifica acquisita');$('source').href=data.urls[g];$('rows').innerHTML=r.map(t=>`<tr><td>${t.position}</td><td><button class="team-open" type="button" data-position="${Number(t.position)}" aria-haspopup="dialog">${teamName(t.team)}</button></td><td>${t.points}</td><td class="${t.delta>0?'up':t.delta<0?'down':''}">${t.delta===null?'—':t.delta>0?'▲ '+t.delta:t.delta<0?'▼ '+(-t.delta):'='}</td></tr>`).join('');$('phase').innerHTML=Object.entries(data.phase).map(([g,rs])=>`<article><h3>${g}</h3>${rs.map(t=>`<p><b>${t.slot}</b><span>${teamName(t.team||'In attesa di dati')}</span></p>`).join('')}</article>`).join('')}
 const themes = {"BASKET DONORATICO":["#96c8f3","#0d161e","#16232d","#356287","#183146","#184872"],"BASKET SAN VINCENZO":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"ARGENTARIO BASKET":["#9697f3","#0d0e1e","#16162d","#353687","#181946","#181972"],"C-MOBILE BASKET CECINA":["#96c6f3","#0d161e","#16222d","#356087","#183046","#184772"],"FOLLONICA BASKET":["#96e0f3","#0d1b1e","#16292d","#357787","#183d46","#165668"],"VALDICORNIA BASKET":["#9fa8e9","#0f111c","#191b2b","#3e457f","#1d2142","#212969"],"PALL. GROSSETO TEAM 90":["#f3969d","#1e0d0f","#2d1618","#87353c","#46181c","#72181f"],"GRUPPO GRANCHI VOLTERRA":["#96b1f3","#0d121e","#161d2d","#354e87","#182646","#183272"],"FORTEZZA BASKET LIVORNO":["#a8dbe1","#111a1b","#1b2729","#457278","#213b3e","#27575c"],"BAIA DEL MARINAIO SEI ROSE":["#a2a3e7","#10101c","#19192a","#40417d","#1e1f40","#232566"],"T.C.E. ENERGIE U.S. LIVORNO":["#f3969a","#1e0d0e","#2d1617","#873538","#46181a","#72181b"],"LIBERTAS LIVORNO 1947":["#f29b96","#1e0e0e","#2d1716","#873a36","#461b18","#721d18"],"G.S. PALL. VALDERA":["#a1b1e8","#0f121c","#191d2a","#3f4d7e","#1e2541","#223267"],"GMV BASKET - BIANCA":["#a4e5c7","#101b16","#1a2a22","#427b61","#1f3f31","#215a41"],"GMV BASKET - VERDE":["#a4e5c7","#101b16","#1a2a22","#427b61","#1f3f31","#215a41"],"ETRUSCA BASKET":["#f39a96","#1e0e0d","#2d1716","#873835","#461a18","#721b18"],"DREAM BASKET PISA":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"JUVE PONTEDERA":["#9a97f2","#0e0e1e","#17172d","#393686","#1a1946","#1b1971"],"FOLGORE FUCECCHIO VERDE":["#9beeb3","#0e1d13","#172c1d","#3a834f","#1b4427","#19592b"],"NUOVO BASKET ALTOPASCIO":["#a1a4e7","#0f101c","#191a2a","#3f417d","#1e1f41","#232567"],"POL. BASKET CERRETESE":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"S.C. VELA BASKET":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"POL. PONTREMOLESE":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"PALL. MASSA":["#f3cd96","#1e170d","#2d2416","#876635","#463418","#6d4917"],"LBL BIANCA":["#f1989d","#1e0e0f","#2d1718","#85373b","#45191b","#701a1e"],"LUDEC 91":["#a9a1e8","#110f1c","#1b192a","#463f7e","#211e41","#2a2267"],"PALL. AUDAX CARRARA":["#96d2f3","#0d181e","#16252d","#356a87","#183646","#185272"],"BCL LUCCA":["#f396a6","#1e0d10","#2d161a","#873544","#461820","#721827"],"BOTTEGONE BASKET JUNIOR":["#f3e196","#1e1b0d","#2d2916","#877835","#463d18","#5e4d14"],"BASKET MASSA E COZZILE":["#f3b596","#1e130d","#2d1e16","#875135","#462818","#723618"],"PALL. PRATO DRAGONS BLU":["#9bb7ee","#0e131d","#181e2c","#3a5283","#1b2844","#1d376d"],"PALL. ENDAS PISTOIA":["#cee7a2","#171c10","#242a19","#677d40","#34401e","#42581d"],"CESTISTICA AUDACE PESCIA":["#96f3e9","#0d1e1c","#162d2b","#35877f","#184642","#135950"],"LBL ROSSA":["#f1989d","#1e0e0f","#2d1718","#85373b","#45191b","#701a1e"],"MONTECATINI BASKET JUNIOR":["#f39a96","#1e0e0d","#2d1716","#873935","#461a18","#721c18"],"MUGELLO BASKET":["#edb99c","#1d140e","#2c1f18","#82553a","#432a1b","#6c3a1d"],"DANY BASKET QUARRATA":["#a8bae1","#11141b","#1b1f29","#455578","#212a3e","#293b61"],"UNION BASKET CAMPI":["#a2b0e7","#10121c","#191d2a","#404c7d","#1e2541","#233167"],"C. MINIBASKET VALBISENZIO":["#9696f3","#0d0d1e","#16162d","#353587","#181846","#181872"],"MONTEMURLO BASKET":["#f3cf96","#1e180d","#2d2416","#876835","#463418","#684716"],"PALL. PRATO DRAGONS ROSSA":["#9bb7ee","#0e131d","#181e2c","#3a5283","#1b2844","#1d376d"],"APD SANTO STEFANO":["#f3df96","#1e1a0d","#2d2816","#877635","#463d18","#5e4d14"],"DIFE LELLA BASKET":["#f3ca96","#1e170d","#2d2316","#876335","#463218","#6d4617"],"ENIC PINO BASKET FIRENZE":["#f3969a","#1e0d0e","#2d1617","#873539","#46181a","#72181c"],"FIRENZE 2":["#a8c2e1","#11151b","#1b2129","#455c78","#212e3e","#294261"],"BALONCESTO BK FIRENZE":["#cd97f1","#170e1e","#24172d","#663786","#331946","#4d1971"],"FLORENCE BASKET - BIANCO":["#d19eeb","#180f1d","#25182b","#6a3c80","#361c42","#521f6a"],"D.L.F. FIRENZE BASKET":["#9696f3","#0d0e1e","#16162d","#353687","#181846","#181872"],"LAURENZIANA BASKET":["#f29a97","#1e0e0e","#2d1716","#873936","#461a18","#711c18"],"FRECCIA AZZURRA FI BASKET":["#f3af96","#1e120d","#2d1c16","#874b36","#462418","#723018"],"PALLACANESTRO LIBERI E FORTI":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"A.S. DIL. CUS FIRENZE":["#f3969a","#1e0d0e","#2d1617","#873539","#46181a","#72181c"],"S.S. VIRTUS CERTALDO":["#c7c7c7","#161616","#222222","#5e5e5e","#2f2f2f","#454545"],"BASKET SAN CASCIANO":["#e5aea3","#1c1210","#2a1c1a","#7c4b41","#40241f","#652f25"],"POGGIBONSI BASKET":["#f3ec96","#1e1d0d","#2d2c16","#878235","#464318","#544e12"],"COSTONE SIENA FIDES 1904":["#f3b796","#1e130d","#2d1e16","#875235","#462818","#723818"],"FLORENCE BASKET - VIOLA":["#d19eeb","#180f1d","#25182b","#6a3c80","#361c42","#521f6a"],"MENS SANA BASKETBALL":["#99efd5","#0e1d19","#172c26","#38846d","#1a4537","#175b45"],"BCC V.NO FIORENTINO REGGELLO":["#96f3c0","#0d1e15","#162d21","#35875a","#18462d","#135931"],"TERRANUOVA BASKET":["#f1989b","#1e0e0e","#2d1717","#853739","#45191a","#701a1c"],"ARNOPLAST S.R.L. MINIB. ARNO":["#f3c196","#1e150d","#2d2116","#875b35","#462d18","#724118"],"CMB VALDARNO":["#f3bb96","#1e140d","#2d1f16","#875635","#462a18","#723b18"],"SYNERGY BASKET VALDARNO":["#f3f396","#1e1e0d","#2d2d16","#878735","#464618","#4f4f11"],"SCUOLA BASKET AREZZO":["#f3c196","#1e150d","#2d2116","#875b35","#462d18","#724118"]};
 // Serie dalle partite pubblicate in ordine di giornata FIP. Nessuna classifica storica inventata.
 function championshipSeries(rows,scores){
@@ -527,6 +567,129 @@ function gameItems(target,games,message){
 function headToHead(){
  gameItems('opponent-games',cardGames.filter(g=>g.opponent===$('opponent-select').value).reverse(),'Nessun risultato a calendario per questo incrocio.');
 }
+// Pronostici puramente virtuali, senza acquisto, trasferimento, riscatto o rete.
+const VIRTUAL_KEY='u19-toscana-pronostici-2026-27-v1';
+const VIRTUAL_START=10000;
+const virtualID=(g,h,a)=>JSON.stringify([g,h,a]);
+const virtualQuote=p=>Number.isFinite(p)&&p>0&&p<100?Math.round(10000/p):null;
+const virtualFormat=c=>(c/100).toLocaleString('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2});
+let virtualMarkets=new Map(),virtualGroup='',virtualState=[],virtualStorageOK=true;
+function readVirtual(){
+ try{
+  const raw=localStorage.getItem(VIRTUAL_KEY);
+  if(raw===null)return [];
+  const arr=JSON.parse(raw);
+  if(!Array.isArray(arr)||arr.length>420)throw Error('Registro non valido');
+  const ids=new Set();
+  for(const p of arr){
+   if(!p||!(/^[A-I]$/).test(p.group)||typeof p.home!=='string'||typeof p.away!=='string'||p.home===p.away||
+      p.id!==virtualID(p.group,p.home,p.away)||ids.has(p.id)||!['home','away'].includes(p.side)||
+      !Number.isInteger(p.stake)||p.stake<1||p.stake>20||!Number.isInteger(p.quote)||p.quote<101||p.quote>10000||
+      ![null,'home','away'].includes(p.result)||typeof p.kickoff!=='string')throw Error('Registro non valido');
+   ids.add(p.id);
+  }
+  return arr;
+ }catch{virtualStorageOK=false;return [];}
+}
+function saveVirtual(state){
+ if(!virtualStorageOK)return false;
+ try{localStorage.setItem(VIRTUAL_KEY,JSON.stringify(state));return true;}catch{virtualStorageOK=false;return false;}
+}
+function virtualBalance(state){
+ return state.reduce((sum,p)=>sum-p.stake*100+(p.result===p.side?p.stake*p.quote:0),VIRTUAL_START);
+}
+function settleVirtual(state,d){
+ let changed=false;
+ const next=state.map(p=>{
+  const st=d?.status?.[p.group],block=d?.team_stats?.[p.group];
+  if(!st?.ok||!Array.isArray(block?.scores))return p;
+  const r=block.scores.find(r=>r.home===p.home&&r.away===p.away);
+  const known=r&&Number.isFinite(r.home_score)&&Number.isFinite(r.away_score)&&r.home_score!==r.away_score;
+  // Conserva l'ultimo esito noto se il gruppo è temporaneamente privo di dati.
+  const result=known?(r.home_score>r.away_score?'home':'away'):p.result;
+  if(result===p.result)return p;
+  changed=true;return {...p,result};
+ });
+ return {state:next,changed};
+}
+function marketList(g,now,d,state){
+ if(!d?.status?.[g]?.ok||!Array.isArray(d?.forecast?.[g]?.upcoming)||!Array.isArray(d?.team_stats?.[g]?.schedule))return [];
+ const b=d.team_stats[g],known=new Set((b.scores||[]).map(r=>virtualID(g,r.home,r.away))),placed=new Set(state.map(p=>p.id));
+ const model=d.forecast[g],probs=new Map();
+ // Le frequenze di tutte le partite derivano dalle stesse 12.000 simulazioni.
+ for(const item of model.impacts||[]){
+  const home=item.home_win?.[0],away=item.away_win?.[0];
+  if(Number.isFinite(home)&&Number.isFinite(away)&&home>=0&&away>=0&&home+away>0)
+   probs.set(virtualID(g,item.home,item.away),Math.round(100*home/(home+away)));
+ }
+ // Dove pubblicata, preferisci la probabilità Elo diretta alla frequenza campionata.
+ for(const r of model.upcoming)probs.set(virtualID(g,r.home,r.away),r.home_pct);
+ return b.schedule.map(r=>({...r,id:virtualID(g,r.home,r.away),group:g})).filter(r=>
+  typeof r.kickoff==='string'&&r.kickoff>now&&!known.has(r.id)&&!placed.has(r.id)&&virtualQuote(probs.get(r.id))!==null
+ ).map(r=>({...r,homePct:probs.get(r.id),homeQuote:virtualQuote(probs.get(r.id)),awayQuote:virtualQuote(100-probs.get(r.id))}))
+ .sort((a,b)=>a.kickoff.localeCompare(b.kickoff));
+}
+function virtualDate(k){const [day,hour]=k.split('T');return day.split('-').reverse().join('/')+' '+hour;}
+function renderVirtual(group){
+ if(!data)return;
+ const match=$('virtual-match'),prior=match.value,same=virtualGroup===group;
+ virtualGroup=group;virtualState=readVirtual();
+ const settled=settleVirtual(virtualState,data);
+ if(settled.changed&&saveVirtual(settled.state))virtualState=settled.state;
+ virtualMarkets=new Map(marketList(group,romeNow(),data,virtualState).map(m=>[m.id,m]));
+ match.replaceChildren(...Array.from(virtualMarkets.values(),m=>new Option(virtualDate(m.kickoff)+' · '+m.home+' – '+m.away,m.id)));
+ if(!virtualMarkets.size)match.add(new Option('Nessuna partita disponibile',''));
+ else if(same&&virtualMarkets.has(prior))match.value=prior;
+ match.disabled=!virtualMarkets.size;
+ $('virtual-wallet').textContent=virtualStorageOK?virtualFormat(virtualBalance(virtualState))+' crediti virtuali':'Registro locale non disponibile';
+ const last=data.status?.[group]?.checked;
+ $('virtual-asof').textContent=last?'Quote del girone '+group+' · dati '+new Date(last).toLocaleString('it-IT',{timeZone:'Europe/Rome'}):'Quote non disponibili per il girone '+group;
+ const count=virtualState.filter(p=>p.result===null).length;
+ $('virtual-history-title').textContent='I miei pronostici ('+virtualState.length+', '+count+' in attesa)';
+ $('virtual-ledger').innerHTML=virtualState.length?virtualState.slice().reverse().map(p=>{
+ const outcome=p.result===null?'In attesa del risultato FIP':p.result===p.side?'Esatto · +'+virtualFormat(p.stake*p.quote)+' crediti restituiti':'Non esatto';
+ return '<li><strong>'+esc(p.home)+' – '+esc(p.away)+'</strong><span>Girone '+esc(p.group)+' · '+esc(virtualDate(p.kickoff))+'<br>'+esc(p.side==='home'?p.home:p.away)+' · quota '+virtualFormat(p.quote)+' · '+p.stake+' crediti</span><br><span class="virtual-result">'+esc(outcome)+'</span></li>';
+ }).join(''):'<li>Nessun pronostico registrato.</li>';
+ drawVirtualMarket();
+}
+function drawVirtualMarket(){
+ const m=virtualMarkets.get($('virtual-match').value),box=$('virtual-choices');
+ box.innerHTML='<legend>Esito pronosticato</legend>';
+ if(m){
+  for(const side of ['home','away']){
+   const label=document.createElement('label'),q=m[side+'Quote'],pct=side==='home'?m.homePct:100-m.homePct;
+   label.className='virtual-choice';
+   label.innerHTML='<input type="radio" name="virtual-side" value="'+side+'"> '+(side==='home'?'Casa':'Trasferta')+teamName(m[side])+'<strong>'+virtualFormat(q)+'</strong><small>Probabilità stimata '+pct+'%</small>';
+   box.append(label);
+  }
+ }
+ $('virtual-stake').disabled=!m||!virtualStorageOK;
+ updateVirtualPreview();
+}
+function updateVirtualPreview(){
+ const m=virtualMarkets.get($('virtual-match').value),side=document.querySelector('input[name="virtual-side"]:checked')?.value;
+ const n=Number($('virtual-stake').value),q=m&&side?m[side+'Quote']:null,valid=Number.isInteger(n)&&n>=1&&n<=20&&n*100<=virtualBalance(virtualState);
+ $('virtual-confirm').disabled=!virtualStorageOK||!m||!q||!valid||m.kickoff<=romeNow();
+ $('virtual-preview').textContent=!virtualStorageOK?'Il browser non consente di salvare il registro.':!m?'Sono disponibili solo partite future con risultati e quote aggiornabili.':!valid?'Scegli da 1 a 20 crediti, entro il saldo disponibile.':q?'Se indovini: '+virtualFormat(n*q)+' crediti restituiti (giocata inclusa).':'Seleziona un esito.';
+}
+function placeVirtual(){
+ const side=document.querySelector('input[name="virtual-side"]:checked')?.value,id=$('virtual-match').value,n=Number($('virtual-stake').value);
+ const state=readVirtual(),settled=settleVirtual(state,data).state,m=marketList(virtualGroup,romeNow(),data,settled).find(r=>r.id===id);
+ if(!virtualStorageOK||!m||!['home','away'].includes(side)||!Number.isInteger(n)||n<1||n>20||n*100>virtualBalance(settled)){
+  renderVirtual(virtualGroup);$('virtual-message').textContent='Pronostico non registrato: partita chiusa o crediti insufficienti.';return;
+ }
+ const entry={id:m.id,group:m.group,home:m.home,away:m.away,kickoff:m.kickoff,side,stake:n,quote:m[side+'Quote'],result:null};
+ if(!saveVirtual([...settled,entry])){$('virtual-message').textContent='Salvataggio non riuscito: nessun pronostico registrato.';renderVirtual(virtualGroup);return;}
+ renderVirtual(virtualGroup);$('virtual-message').textContent='Pronostico registrato: '+m[side]+' · quota '+virtualFormat(entry.quote)+'.';
+}
+$('virtual-match').onchange=()=>{$('virtual-message').textContent='';drawVirtualMarket()};
+$('virtual-choices').onchange=updateVirtualPreview;$('virtual-stake').oninput=updateVirtualPreview;$('virtual-confirm').onclick=placeVirtual;
+$('virtual-reset').onclick=()=>{if(confirm('Azzerare tutti i pronostici locali e ripartire da 100 crediti virtuali?')){
+ try{localStorage.removeItem(VIRTUAL_KEY);virtualStorageOK=true;renderVirtual(virtualGroup);$('virtual-message').textContent='Gioco virtuale azzerato.';}catch{$('virtual-message').textContent='Impossibile azzerare il registro locale.';}
+}};
+window.addEventListener('storage',e=>{if(e.key===VIRTUAL_KEY&&data){virtualStorageOK=true;renderVirtual(virtualGroup);}});
+$('virtual-bank').addEventListener('toggle',()=>{if($('virtual-bank').open&&data)renderVirtual(virtualGroup||$('group').value)});
+
 function romeNow(){
  const f=new Intl.DateTimeFormat('it-IT',{timeZone:'Europe/Rome',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
  const p=Object.fromEntries(f.formatToParts(new Date()).map(x=>[x.type,x.value]));
