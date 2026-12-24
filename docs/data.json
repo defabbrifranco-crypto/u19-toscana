@@ -3,45 +3,45 @@
     "A": [
       {
         "team": "BASKET DONORATICO",
-        "points": 12,
+        "points": 14,
         "position": 1,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "BASKET SAN VINCENZO",
         "points": 10,
         "position": 2,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "ARGENTARIO BASKET",
         "points": 8,
         "position": 3,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "C-MOBILE BASKET CECINA",
         "points": 6,
         "position": 4,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "FOLLONICA BASKET",
-        "points": 4,
+        "points": 6,
         "position": 5,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "VALDICORNIA BASKET",
         "points": 2,
         "position": 6,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "PALL. GROSSETO TEAM 90",
         "points": 0,
         "position": 7,
-        "delta": null
+        "delta": 0
       }
     ],
     "B": [
@@ -49,325 +49,325 @@
         "team": "GRUPPO GRANCHI VOLTERRA",
         "points": 12,
         "position": 1,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "FORTEZZA BASKET LIVORNO",
-        "points": 10,
+        "points": 12,
         "position": 2,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "BAIA DEL MARINAIO SEI ROSE",
-        "points": 8,
+        "points": 10,
         "position": 3,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "T.C.E. ENERGIE U.S. LIVORNO",
         "points": 6,
         "position": 4,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "LIBERTAS LIVORNO 1947",
         "points": 2,
         "position": 5,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "G.S. PALL. VALDERA",
         "points": 2,
         "position": 6,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "GMV BASKET - BIANCA",
         "points": 0,
         "position": 7,
-        "delta": null
+        "delta": 0
       }
     ],
     "C": [
       {
         "team": "GMV BASKET - VERDE",
-        "points": 12,
+        "points": 14,
         "position": 1,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "ETRUSCA BASKET",
         "points": 10,
         "position": 2,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "DREAM BASKET PISA",
-        "points": 8,
+        "points": 10,
         "position": 3,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "JUVE PONTEDERA",
         "points": 6,
         "position": 4,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "FOLGORE FUCECCHIO VERDE",
         "points": 4,
         "position": 5,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "NUOVO BASKET ALTOPASCIO",
         "points": 2,
         "position": 6,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "POL. BASKET CERRETESE",
-        "points": 0,
+        "points": 2,
         "position": 7,
-        "delta": null
+        "delta": 0
       }
     ],
     "D": [
       {
         "team": "S.C. VELA BASKET",
-        "points": 12,
+        "points": 14,
         "position": 1,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "POL. PONTREMOLESE",
-        "points": 8,
+        "points": 10,
         "position": 2,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "PALL. MASSA",
         "points": 8,
         "position": 3,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "LBL BIANCA",
         "points": 6,
         "position": 4,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "LUDEC 91",
         "points": 6,
         "position": 5,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "PALL. AUDAX CARRARA",
         "points": 0,
         "position": 6,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "BCL LUCCA",
         "points": 0,
         "position": 7,
-        "delta": null
+        "delta": 0
       }
     ],
     "E": [
       {
         "team": "BOTTEGONE BASKET JUNIOR",
-        "points": 12,
+        "points": 14,
         "position": 1,
-        "delta": null
+        "delta": 0
+      },
+      {
+        "team": "PALL. PRATO DRAGONS BLU",
+        "points": 10,
+        "position": 2,
+        "delta": 1
       },
       {
         "team": "BASKET MASSA E COZZILE",
         "points": 8,
-        "position": 2,
-        "delta": null
-      },
-      {
-        "team": "PALL. PRATO DRAGONS BLU",
-        "points": 8,
         "position": 3,
-        "delta": null
+        "delta": -1
       },
       {
         "team": "PALL. ENDAS PISTOIA",
-        "points": 6,
+        "points": 8,
         "position": 4,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "CESTISTICA AUDACE PESCIA",
         "points": 4,
         "position": 5,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "LBL ROSSA",
         "points": 4,
         "position": 6,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "MONTECATINI BASKET JUNIOR",
         "points": 0,
         "position": 7,
-        "delta": null
+        "delta": 0
       }
     ],
     "F": [
       {
         "team": "MUGELLO BASKET",
-        "points": 14,
+        "points": 16,
         "position": 1,
-        "delta": null
+        "delta": 0
+      },
+      {
+        "team": "UNION BASKET CAMPI",
+        "points": 12,
+        "position": 2,
+        "delta": 1
+      },
+      {
+        "team": "C. MINIBASKET VALBISENZIO",
+        "points": 10,
+        "position": 3,
+        "delta": 1
       },
       {
         "team": "DANY BASKET QUARRATA",
         "points": 10,
-        "position": 2,
-        "delta": null
-      },
-      {
-        "team": "UNION BASKET CAMPI",
-        "points": 10,
-        "position": 3,
-        "delta": null
-      },
-      {
-        "team": "C. MINIBASKET VALBISENZIO",
-        "points": 6,
         "position": 4,
-        "delta": null
+        "delta": -2
       },
       {
         "team": "MONTEMURLO BASKET",
         "points": 6,
         "position": 5,
-        "delta": null
+        "delta": 0
+      },
+      {
+        "team": "APD SANTO STEFANO",
+        "points": 6,
+        "position": 6,
+        "delta": 1
       },
       {
         "team": "PALL. PRATO DRAGONS ROSSA",
         "points": 4,
-        "position": 6,
-        "delta": null
-      },
-      {
-        "team": "APD SANTO STEFANO",
-        "points": 4,
         "position": 7,
-        "delta": null
+        "delta": -1
       },
       {
         "team": "DIFE LELLA BASKET",
         "points": 0,
         "position": 8,
-        "delta": null
+        "delta": 0
       }
     ],
     "G": [
       {
         "team": "ENIC PINO BASKET FIRENZE",
-        "points": 14,
+        "points": 16,
         "position": 1,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "FIRENZE 2",
-        "points": 10,
+        "points": 12,
         "position": 2,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "BALONCESTO BK FIRENZE",
-        "points": 10,
+        "points": 12,
         "position": 3,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "FLORENCE BASKET - BIANCO",
-        "points": 8,
+        "points": 10,
         "position": 4,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "D.L.F. FIRENZE BASKET",
         "points": 6,
         "position": 5,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "LAURENZIANA BASKET",
         "points": 4,
         "position": 6,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "FRECCIA AZZURRA FI BASKET",
         "points": 2,
         "position": 7,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "PALLACANESTRO LIBERI E FORTI",
         "points": 0,
         "position": 8,
-        "delta": null
+        "delta": 0
       }
     ],
     "H": [
       {
-        "team": "A.S. DIL. CUS FIRENZE",
-        "points": 12,
-        "position": 1,
-        "delta": null
-      },
-      {
         "team": "S.S. VIRTUS CERTALDO",
-        "points": 12,
-        "position": 2,
-        "delta": null
+        "points": 14,
+        "position": 1,
+        "delta": 1
       },
       {
         "team": "BASKET SAN CASCIANO",
-        "points": 10,
+        "points": 12,
+        "position": 2,
+        "delta": 1
+      },
+      {
+        "team": "A.S. DIL. CUS FIRENZE",
+        "points": 12,
         "position": 3,
-        "delta": null
+        "delta": -2
       },
       {
         "team": "POGGIBONSI BASKET",
         "points": 6,
         "position": 4,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "COSTONE SIENA FIDES 1904",
         "points": 6,
         "position": 5,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "PALL. MAGINOT SIENA",
         "points": 4,
         "position": 6,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "FLORENCE BASKET - VIOLA",
         "points": 4,
         "position": 7,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "MENS SANA BASKETBALL",
         "points": 2,
         "position": 8,
-        "delta": null
+        "delta": 0
       }
     ],
     "I": [
@@ -375,93 +375,93 @@
         "team": "BCC V.NO FIORENTINO REGGELLO",
         "points": 12,
         "position": 1,
-        "delta": null
+        "delta": 0
       },
       {
         "team": "TERRANUOVA BASKET",
-        "points": 10,
+        "points": 12,
         "position": 2,
-        "delta": null
+        "delta": 0
+      },
+      {
+        "team": "ARNOPLAST S.R.L. MINIB. ARNO",
+        "points": 8,
+        "position": 3,
+        "delta": 1
       },
       {
         "team": "C.S. PALLACANESTRO POPPI",
         "points": 6,
-        "position": 3,
-        "delta": null
+        "position": 4,
+        "delta": -1
       },
       {
-        "team": "ARNOPLAST S.R.L. MINIB. ARNO",
-        "points": 6,
-        "position": 4,
-        "delta": null
+        "team": "SCUOLA BASKET AREZZO",
+        "points": 4,
+        "position": 5,
+        "delta": 2
       },
       {
         "team": "CMB VALDARNO",
         "points": 2,
-        "position": 5,
-        "delta": null
+        "position": 6,
+        "delta": -1
       },
       {
         "team": "SYNERGY BASKET VALDARNO",
         "points": 2,
-        "position": 6,
-        "delta": null
-      },
-      {
-        "team": "SCUOLA BASKET AREZZO",
-        "points": 2,
         "position": 7,
-        "delta": null
+        "delta": -1
       }
     ]
   },
   "stamps": {
-    "A": "2026-12-21T16:34:48+00:00",
-    "B": "2026-12-21T16:34:48+00:00",
-    "C": "2026-12-21T16:34:48+00:00",
-    "D": "2026-12-21T16:34:48+00:00",
-    "E": "2026-12-21T16:34:48+00:00",
-    "F": "2026-12-21T16:34:48+00:00",
-    "G": "2026-12-21T16:34:48+00:00",
-    "H": "2026-12-21T16:34:48+00:00",
-    "I": "2026-12-21T16:34:48+00:00"
+    "A": "2026-12-24T21:15:58+00:00",
+    "B": "2026-12-24T21:15:58+00:00",
+    "C": "2026-12-24T21:15:58+00:00",
+    "D": "2026-12-24T21:15:58+00:00",
+    "E": "2026-12-24T21:15:58+00:00",
+    "F": "2026-12-24T21:15:58+00:00",
+    "G": "2026-12-24T21:15:58+00:00",
+    "H": "2026-12-24T21:15:58+00:00",
+    "I": "2026-12-24T21:15:58+00:00"
   },
   "status": {
     "A": {
       "ok": true,
-      "checked": "2026-12-21T17:36:06+00:00"
+      "checked": "2026-12-24T21:15:58+00:00"
     },
     "B": {
       "ok": true,
-      "checked": "2026-12-21T17:36:06+00:00"
+      "checked": "2026-12-24T21:15:58+00:00"
     },
     "C": {
       "ok": true,
-      "checked": "2026-12-21T17:36:06+00:00"
+      "checked": "2026-12-24T21:15:58+00:00"
     },
     "D": {
       "ok": true,
-      "checked": "2026-12-21T17:36:06+00:00"
+      "checked": "2026-12-24T21:15:58+00:00"
     },
     "E": {
       "ok": true,
-      "checked": "2026-12-21T17:36:06+00:00"
+      "checked": "2026-12-24T21:15:58+00:00"
     },
     "F": {
       "ok": true,
-      "checked": "2026-12-21T17:36:06+00:00"
+      "checked": "2026-12-24T21:15:58+00:00"
     },
     "G": {
       "ok": true,
-      "checked": "2026-12-21T17:36:06+00:00"
+      "checked": "2026-12-24T21:15:58+00:00"
     },
     "H": {
       "ok": true,
-      "checked": "2026-12-21T17:36:06+00:00"
+      "checked": "2026-12-24T21:15:58+00:00"
     },
     "I": {
       "ok": true,
-      "checked": "2026-12-21T17:36:06+00:00"
+      "checked": "2026-12-24T21:15:58+00:00"
     }
   },
   "phase": {
@@ -472,11 +472,11 @@
       },
       {
         "slot": "2F",
-        "team": "DANY BASKET QUARRATA"
+        "team": "UNION BASKET CAMPI"
       },
       {
         "slot": "3E",
-        "team": "PALL. PRATO DRAGONS BLU"
+        "team": "BASKET MASSA E COZZILE"
       },
       {
         "slot": "4D",
@@ -502,7 +502,7 @@
       },
       {
         "slot": "3F",
-        "team": "UNION BASKET CAMPI"
+        "team": "C. MINIBASKET VALBISENZIO"
       },
       {
         "slot": "4E",
@@ -510,7 +510,7 @@
       },
       {
         "slot": "3I",
-        "team": "C.S. PALLACANESTRO POPPI"
+        "team": "ARNOPLAST S.R.L. MINIB. ARNO"
       },
       {
         "slot": "2G",
@@ -532,7 +532,7 @@
       },
       {
         "slot": "4F",
-        "team": "C. MINIBASKET VALBISENZIO"
+        "team": "DANY BASKET QUARRATA"
       },
       {
         "slot": "3G",
@@ -540,7 +540,7 @@
       },
       {
         "slot": "2H",
-        "team": "S.S. VIRTUS CERTALDO"
+        "team": "BASKET SAN CASCIANO"
       }
     ],
     "T4": [
@@ -588,11 +588,11 @@
       },
       {
         "slot": "1H",
-        "team": "A.S. DIL. CUS FIRENZE"
+        "team": "S.S. VIRTUS CERTALDO"
       },
       {
         "slot": "4I",
-        "team": "ARNOPLAST S.R.L. MINIB. ARNO"
+        "team": "C.S. PALLACANESTRO POPPI"
       }
     ],
     "T6": [
@@ -602,7 +602,7 @@
       },
       {
         "slot": "2E",
-        "team": "BASKET MASSA E COZZILE"
+        "team": "PALL. PRATO DRAGONS BLU"
       },
       {
         "slot": "3D",
@@ -614,7 +614,7 @@
       },
       {
         "slot": "3H",
-        "team": "BASKET SAN CASCIANO"
+        "team": "A.S. DIL. CUS FIRENZE"
       },
       {
         "slot": "2I",
@@ -635,508 +635,466 @@
   },
   "forecast": {
     "A": {
-      "remaining": 21,
-      "provisional": 0,
-      "played": 21,
+      "remaining": 18,
+      "provisional": 1,
+      "played": 24,
       "runs": 12000,
       "teams": [
         {
           "team": "BASKET DONORATICO",
           "top4": 100.0,
-          "first": 74.6,
-          "expected": 1.3,
+          "first": 87.8,
+          "expected": 1.1,
           "modal": 1,
           "targets": {
-            "T1": 74.6,
-            "T2": 21.4,
-            "T3": 3.6,
-            "T4": 0.4
+            "T1": 87.8,
+            "T2": 10.3,
+            "T3": 1.7,
+            "T4": 0.1
           }
         },
         {
           "team": "BASKET SAN VINCENZO",
-          "top4": 99.4,
-          "first": 22.2,
-          "expected": 2.0,
+          "top4": 97.7,
+          "first": 7.5,
+          "expected": 2.5,
           "modal": 2,
           "targets": {
-            "T1": 22.2,
-            "T2": 58.8,
-            "T3": 14.9,
-            "T4": 3.5
+            "T1": 7.5,
+            "T2": 52.6,
+            "T3": 27.7,
+            "T4": 9.8
           }
         },
         {
           "team": "ARGENTARIO BASKET",
-          "top4": 91.8,
-          "first": 2.7,
-          "expected": 3.2,
+          "top4": 95.8,
+          "first": 4.6,
+          "expected": 2.8,
           "modal": 3,
           "targets": {
-            "T1": 2.7,
-            "T2": 14.2,
-            "T3": 51.6,
-            "T4": 23.3
+            "T1": 4.6,
+            "T2": 30.9,
+            "T3": 44.2,
+            "T4": 16.0
           }
         },
         {
           "team": "C-MOBILE BASKET CECINA",
-          "top4": 78.0,
-          "first": 0.5,
-          "expected": 3.9,
+          "top4": 61.4,
+          "first": 0.0,
+          "expected": 4.2,
           "modal": 4,
           "targets": {
-            "T1": 0.5,
-            "T2": 5.0,
-            "T3": 23.5,
-            "T4": 49.0
+            "T1": 0.0,
+            "T2": 3.6,
+            "T3": 15.2,
+            "T4": 42.6
           }
         },
         {
           "team": "FOLLONICA BASKET",
-          "top4": 25.5,
+          "top4": 43.9,
           "first": 0.0,
-          "expected": 4.9,
+          "expected": 4.5,
           "modal": 5,
           "targets": {
             "T1": 0.0,
-            "T2": 0.7,
-            "T3": 5.7,
-            "T4": 19.1
+            "T2": 2.4,
+            "T3": 11.2,
+            "T4": 30.3
           }
         },
         {
           "team": "VALDICORNIA BASKET",
-          "top4": 4.8,
+          "top4": 0.8,
           "first": 0.0,
-          "expected": 6.0,
+          "expected": 6.3,
           "modal": 6,
           "targets": {
             "T1": 0.0,
             "T2": 0.0,
-            "T3": 0.7,
-            "T4": 4.1
+            "T3": 0.0,
+            "T4": 0.7
           }
         },
         {
           "team": "PALL. GROSSETO TEAM 90",
-          "top4": 0.6,
+          "top4": 0.4,
           "first": 0.0,
-          "expected": 6.7,
+          "expected": 6.6,
           "modal": 7,
           "targets": {
             "T1": 0.0,
             "T2": 0.0,
-            "T3": 0.1,
-            "T4": 0.5
+            "T3": 0.0,
+            "T4": 0.4
           }
         }
       ],
       "impacts": [
         {
-          "home": "BASKET SAN VINCENZO",
-          "away": "FOLLONICA BASKET",
-          "home_win": [
-            8392,
-            8391,
-            1665
-          ],
-          "away_win": [
-            3608,
-            3535,
-            1391
-          ]
-        },
-        {
-          "home": "BASKET DONORATICO",
-          "away": "C-MOBILE BASKET CECINA",
-          "home_win": [
-            8439,
-            8439,
-            6229
-          ],
-          "away_win": [
-            3561,
-            3557,
-            3129
-          ]
-        },
-        {
-          "home": "VALDICORNIA BASKET",
-          "away": "ARGENTARIO BASKET",
-          "home_win": [
-            5720,
-            469,
-            4951
-          ],
-          "away_win": [
-            6280,
-            110,
-            6067
-          ]
-        },
-        {
           "home": "FOLLONICA BASKET",
           "away": "VALDICORNIA BASKET",
           "home_win": [
-            7725,
-            2497,
-            101
+            8405,
+            4241,
+            6
           ],
           "away_win": [
-            4275,
-            559,
-            478
+            3595,
+            1025,
+            87
           ]
         },
         {
           "home": "ARGENTARIO BASKET",
           "away": "BASKET DONORATICO",
           "home_win": [
-            5093,
-            4907,
-            5089
+            5416,
+            5334,
+            5416
           ],
           "away_win": [
-            6907,
-            6111,
-            6907
+            6584,
+            6160,
+            6584
           ]
         },
         {
           "home": "PALL. GROSSETO TEAM 90",
           "away": "BASKET SAN VINCENZO",
           "home_win": [
-            4107,
-            52,
-            4047
+            4505,
+            43,
+            4289
           ],
           "away_win": [
-            7893,
-            15,
-            7879
+            7495,
+            9,
+            7433
           ]
         },
         {
           "home": "BASKET DONORATICO",
           "away": "PALL. GROSSETO TEAM 90",
           "home_win": [
-            9691,
-            9691,
-            25
+            9840,
+            9840,
+            15
           ],
           "away_win": [
-            2309,
-            2305,
-            42
+            2160,
+            2160,
+            37
           ]
         },
         {
           "home": "BASKET SAN VINCENZO",
           "away": "ARGENTARIO BASKET",
           "home_win": [
-            8076,
-            8070,
-            7212
+            7451,
+            7417,
+            6992
           ],
           "away_win": [
-            3924,
-            3856,
-            3806
+            4549,
+            4305,
+            4502
           ]
         },
         {
           "home": "C-MOBILE BASKET CECINA",
           "away": "FOLLONICA BASKET",
           "home_win": [
-            7508,
-            6956,
-            754
+            7084,
+            5986,
+            1450
           ],
           "away_win": [
-            4492,
-            2402,
-            2302
+            4916,
+            1387,
+            3816
           ]
         },
         {
           "home": "PALL. GROSSETO TEAM 90",
           "away": "FOLLONICA BASKET",
           "home_win": [
-            5694,
-            62,
-            937
+            5360,
+            52,
+            1717
           ],
           "away_win": [
-            6306,
-            5,
-            2119
+            6640,
+            0,
+            3549
           ]
         },
         {
           "home": "ARGENTARIO BASKET",
           "away": "C-MOBILE BASKET CECINA",
           "home_win": [
-            6779,
-            6662,
-            4730
+            7256,
+            7239,
+            3777
           ],
           "away_win": [
-            5221,
-            4356,
-            4628
+            4744,
+            4255,
+            3596
           ]
         },
         {
           "home": "BASKET DONORATICO",
           "away": "VALDICORNIA BASKET",
           "home_win": [
-            9505,
-            9505,
-            310
+            9822,
+            9822,
+            42
           ],
           "away_win": [
-            2495,
-            2491,
-            269
+            2178,
+            2178,
+            51
           ]
         },
         {
           "home": "FOLLONICA BASKET",
           "away": "ARGENTARIO BASKET",
           "home_win": [
-            6577,
-            2366,
-            5649
+            6528,
+            3672,
+            6029
           ],
           "away_win": [
-            5423,
-            690,
-            5369
+            5472,
+            1594,
+            5465
           ]
         },
         {
           "home": "C-MOBILE BASKET CECINA",
           "away": "PALL. GROSSETO TEAM 90",
           "home_win": [
-            8498,
-            7049,
-            3
+            8440,
+            5715,
+            2
           ],
           "away_win": [
-            3502,
-            2309,
-            64
+            3560,
+            1658,
+            50
           ]
         },
         {
           "home": "VALDICORNIA BASKET",
           "away": "BASKET SAN VINCENZO",
           "home_win": [
-            4460,
-            383,
-            4400
+            4401,
+            78,
+            4164
           ],
           "away_win": [
-            7540,
-            196,
-            7526
+            7599,
+            15,
+            7558
           ]
         },
         {
           "home": "C-MOBILE BASKET CECINA",
           "away": "BASKET SAN VINCENZO",
           "home_win": [
-            5989,
-            5152,
+            5996,
+            4345,
+            5721
+          ],
+          "away_win": [
+            6004,
+            3028,
+            6001
+          ]
+        },
+        {
+          "home": "PALL. GROSSETO TEAM 90",
+          "away": "VALDICORNIA BASKET",
+          "home_win": [
+            6918,
+            50,
+            14
+          ],
+          "away_win": [
+            5082,
+            2,
+            79
+          ]
+        },
+        {
+          "home": "FOLLONICA BASKET",
+          "away": "BASKET DONORATICO",
+          "home_win": [
+            4970,
+            2837,
+            4970
+          ],
+          "away_win": [
+            7030,
+            2429,
+            7030
+          ]
+        },
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "BASKET DONORATICO",
+          "home_win": [
+            5917,
+            5881,
             5917
           ],
           "away_win": [
-            6011,
-            4206,
-            6009
-          ]
-        },
-        {
-          "home": "PALL. GROSSETO TEAM 90",
-          "away": "VALDICORNIA BASKET",
-          "home_win": [
-            6570,
-            65,
-            131
-          ],
-          "away_win": [
-            5430,
-            2,
-            448
-          ]
-        },
-        {
-          "home": "FOLLONICA BASKET",
-          "away": "BASKET DONORATICO",
-          "home_win": [
-            4769,
-            1704,
-            4765
-          ],
-          "away_win": [
-            7231,
-            1352,
-            7231
-          ]
-        },
-        {
-          "home": "BASKET SAN VINCENZO",
-          "away": "BASKET DONORATICO",
-          "home_win": [
-            6433,
-            6425,
-            6429
-          ],
-          "away_win": [
-            5567,
-            5501,
-            5567
+            6083,
+            5841,
+            6083
           ]
         },
         {
           "home": "VALDICORNIA BASKET",
           "away": "C-MOBILE BASKET CECINA",
           "home_win": [
-            5512,
-            541,
-            3718
+            5270,
+            92,
+            2580
           ],
           "away_win": [
-            6488,
-            38,
-            5640
+            6730,
+            1,
+            4793
           ]
         },
         {
           "home": "ARGENTARIO BASKET",
           "away": "PALL. GROSSETO TEAM 90",
           "home_win": [
-            8392,
-            7945,
-            9
+            8698,
+            8488,
+            10
           ],
           "away_win": [
-            3608,
-            3073,
-            58
+            3302,
+            3006,
+            42
           ]
         }
       ],
       "upcoming": [
         {
-          "home": "BASKET SAN VINCENZO",
-          "away": "FOLLONICA BASKET",
-          "date": "21/12/26 - 18:45",
-          "home_pct": 70
-        },
-        {
-          "home": "BASKET DONORATICO",
-          "away": "C-MOBILE BASKET CECINA",
-          "date": "21/12/26 - 20:45",
-          "home_pct": 70
-        },
-        {
-          "home": "VALDICORNIA BASKET",
-          "away": "ARGENTARIO BASKET",
-          "date": "23/12/26 - 18:30",
-          "home_pct": 48
-        },
-        {
           "home": "FOLLONICA BASKET",
           "away": "VALDICORNIA BASKET",
           "date": "10/01/27 - 11:00",
-          "home_pct": 64
+          "home_pct": 70
+        },
+        {
+          "home": "ARGENTARIO BASKET",
+          "away": "BASKET DONORATICO",
+          "date": "10/01/27 - 18:30",
+          "home_pct": 45
+        },
+        {
+          "home": "PALL. GROSSETO TEAM 90",
+          "away": "BASKET SAN VINCENZO",
+          "date": "16/01/27 - 20:00",
+          "home_pct": 37
+        },
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "ARGENTARIO BASKET",
+          "date": "18/01/27 - 18:30",
+          "home_pct": 62
         }
       ]
     },
     "B": {
-      "remaining": 21,
-      "provisional": 1,
-      "played": 21,
+      "remaining": 20,
+      "provisional": 0,
+      "played": 22,
       "runs": 12000,
       "teams": [
         {
           "team": "GRUPPO GRANCHI VOLTERRA",
-          "top4": 100.0,
-          "first": 66.9,
-          "expected": 1.4,
+          "top4": 99.9,
+          "first": 50.4,
+          "expected": 1.7,
           "modal": 1,
           "targets": {
-            "T2": 66.9,
-            "T3": 25.4,
-            "T4": 6.8,
-            "T5": 0.9
+            "T2": 50.4,
+            "T3": 31.6,
+            "T4": 15.3,
+            "T5": 2.6
           }
         },
         {
           "team": "FORTEZZA BASKET LIVORNO",
           "top4": 99.9,
-          "first": 29.4,
-          "expected": 1.9,
+          "first": 39.7,
+          "expected": 1.8,
           "modal": 2,
           "targets": {
-            "T2": 29.4,
-            "T3": 55.4,
-            "T4": 12.8,
-            "T5": 2.3
+            "T2": 39.7,
+            "T3": 39.8,
+            "T4": 17.4,
+            "T5": 2.9
           }
         },
         {
           "team": "BAIA DEL MARINAIO SEI ROSE",
-          "top4": 96.2,
-          "first": 3.2,
-          "expected": 3.1,
+          "top4": 98.7,
+          "first": 9.1,
+          "expected": 2.7,
           "modal": 3,
           "targets": {
-            "T2": 3.2,
-            "T3": 14.6,
-            "T4": 56.0,
-            "T5": 22.5
+            "T2": 9.1,
+            "T3": 24.2,
+            "T4": 51.9,
+            "T5": 13.5
           }
         },
         {
           "team": "T.C.E. ENERGIE U.S. LIVORNO",
-          "top4": 84.3,
-          "first": 0.5,
-          "expected": 3.9,
+          "top4": 83.5,
+          "first": 0.7,
+          "expected": 4.0,
           "modal": 4,
           "targets": {
-            "T2": 0.5,
-            "T3": 4.4,
-            "T4": 21.6,
-            "T5": 57.7
+            "T2": 0.7,
+            "T3": 4.2,
+            "T4": 13.8,
+            "T5": 64.9
           }
         },
         {
           "team": "LIBERTAS LIVORNO 1947",
-          "top4": 14.8,
+          "top4": 13.7,
           "first": 0.0,
           "expected": 5.3,
           "modal": 5,
           "targets": {
             "T2": 0.0,
             "T3": 0.2,
-            "T4": 2.4,
-            "T5": 12.2
+            "T4": 1.5,
+            "T5": 12.0
           }
         },
         {
           "team": "G.S. PALL. VALDERA",
-          "top4": 3.2,
+          "top4": 2.8,
           "first": 0.0,
-          "expected": 5.9,
+          "expected": 6.0,
           "modal": 6,
           "targets": {
             "T2": 0.0,
             "T3": 0.0,
-            "T4": 0.2,
-            "T5": 3.0
+            "T4": 0.1,
+            "T5": 2.7
           }
         },
         {
@@ -1148,7 +1106,7 @@
           "targets": {
             "T2": 0.0,
             "T3": 0.0,
-            "T4": 0.2,
+            "T4": 0.1,
             "T5": 1.4
           }
         }
@@ -1158,327 +1116,313 @@
           "home": "LIBERTAS LIVORNO 1947",
           "away": "GMV BASKET - BIANCA",
           "home_win": [
-            7988,
-            1480,
+            7935,
+            1359,
             41
           ],
           "away_win": [
-            4012,
-            301,
-            147
-          ]
-        },
-        {
-          "home": "BAIA DEL MARINAIO SEI ROSE",
-          "away": "GRUPPO GRANCHI VOLTERRA",
-          "home_win": [
-            5725,
-            5645,
-            5722
-          ],
-          "away_win": [
-            6275,
-            5894,
-            6275
+            4065,
+            284,
+            145
           ]
         },
         {
           "home": "T.C.E. ENERGIE U.S. LIVORNO",
           "away": "GMV BASKET - BIANCA",
           "home_win": [
-            8749,
-            7789,
-            16
+            8682,
+            7661,
+            4
           ],
           "away_win": [
-            3251,
-            2325,
-            172
+            3318,
+            2360,
+            182
           ]
         },
         {
           "home": "GRUPPO GRANCHI VOLTERRA",
           "away": "FORTEZZA BASKET LIVORNO",
           "home_win": [
-            6902,
-            6902,
-            6894
+            6581,
+            6581,
+            6568
           ],
           "away_win": [
-            5098,
-            5095,
-            5098
+            5419,
+            5407,
+            5418
           ]
         },
         {
           "home": "LIBERTAS LIVORNO 1947",
           "away": "BAIA DEL MARINAIO SEI ROSE",
           "home_win": [
-            5566,
-            1278,
-            5132
+            5240,
+            1081,
+            5087
           ],
           "away_win": [
-            6434,
-            503,
-            6407
+            6760,
+            562,
+            6758
           ]
         },
         {
           "home": "G.S. PALL. VALDERA",
           "away": "T.C.E. ENERGIE U.S. LIVORNO",
           "home_win": [
-            5648,
-            378,
-            4326
+            5702,
+            328,
+            4319
           ],
           "away_win": [
-            6352,
-            11,
-            5788
+            6298,
+            3,
+            5702
           ]
         },
         {
           "home": "GMV BASKET - BIANCA",
           "away": "GRUPPO GRANCHI VOLTERRA",
           "home_win": [
-            3465,
-            97,
-            3463
+            3888,
+            112,
+            3879
           ],
           "away_win": [
-            8535,
-            91,
-            8534
+            8112,
+            74,
+            8109
           ]
         },
         {
           "home": "T.C.E. ENERGIE U.S. LIVORNO",
           "away": "LIBERTAS LIVORNO 1947",
           "home_win": [
-            7855,
-            7442,
-            374
+            7847,
+            7484,
+            202
           ],
           "away_win": [
-            4145,
-            2672,
-            1407
+            4153,
+            2537,
+            1441
           ]
         },
         {
           "home": "BAIA DEL MARINAIO SEI ROSE",
           "away": "G.S. PALL. VALDERA",
           "home_win": [
-            8571,
-            8406,
+            8758,
+            8709,
+            113
+          ],
+          "away_win": [
+            3242,
+            3136,
+            218
+          ]
+        },
+        {
+          "home": "G.S. PALL. VALDERA",
+          "away": "GMV BASKET - BIANCA",
+          "home_win": [
+            7484,
+            302,
+            35
+          ],
+          "away_win": [
+            4516,
+            29,
+            151
+          ]
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "home_win": [
+            4836,
+            980,
+            4824
+          ],
+          "away_win": [
+            7164,
+            663,
+            7164
+          ]
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "FORTEZZA BASKET LIVORNO",
+          "home_win": [
+            5392,
+            4872,
+            5378
+          ],
+          "away_win": [
+            6608,
+            5149,
+            6608
+          ]
+        },
+        {
+          "home": "GRUPPO GRANCHI VOLTERRA",
+          "away": "G.S. PALL. VALDERA",
+          "home_win": [
+            9164,
+            9162,
+            150
+          ],
+          "away_win": [
+            2836,
+            2826,
+            181
+          ]
+        },
+        {
+          "home": "GMV BASKET - BIANCA",
+          "away": "LIBERTAS LIVORNO 1947",
+          "home_win": [
+            5888,
+            165,
+            480
+          ],
+          "away_win": [
+            6112,
+            21,
+            1163
+          ]
+        },
+        {
+          "home": "FORTEZZA BASKET LIVORNO",
+          "away": "BAIA DEL MARINAIO SEI ROSE",
+          "home_win": [
+            7727,
+            7727,
+            7584
+          ],
+          "away_win": [
+            4273,
+            4259,
+            4261
+          ]
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "FORTEZZA BASKET LIVORNO",
+          "home_win": [
+            4591,
+            943,
+            4577
+          ],
+          "away_win": [
+            7409,
+            700,
+            7409
+          ]
+        },
+        {
+          "home": "GMV BASKET - BIANCA",
+          "away": "BAIA DEL MARINAIO SEI ROSE",
+          "home_win": [
+            4234,
+            129,
+            4111
+          ],
+          "away_win": [
+            7766,
+            57,
+            7734
+          ]
+        },
+        {
+          "home": "T.C.E. ENERGIE U.S. LIVORNO",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "home_win": [
+            5681,
+            5126,
+            5669
+          ],
+          "away_win": [
+            6319,
+            4895,
+            6319
+          ]
+        },
+        {
+          "home": "G.S. PALL. VALDERA",
+          "away": "LIBERTAS LIVORNO 1947",
+          "home_win": [
+            6516,
+            326,
+            532
+          ],
+          "away_win": [
+            5484,
+            5,
+            1111
+          ]
+        },
+        {
+          "home": "FORTEZZA BASKET LIVORNO",
+          "away": "GMV BASKET - BIANCA",
+          "home_win": [
+            9824,
+            9818,
             108
           ],
           "away_win": [
-            3429,
-            3133,
-            281
-          ]
-        },
-        {
-          "home": "G.S. PALL. VALDERA",
-          "away": "GMV BASKET - BIANCA",
-          "home_win": [
-            7490,
-            365,
-            36
-          ],
-          "away_win": [
-            4510,
-            24,
-            152
-          ]
-        },
-        {
-          "home": "LIBERTAS LIVORNO 1947",
-          "away": "GRUPPO GRANCHI VOLTERRA",
-          "home_win": [
-            4419,
-            989,
-            4416
-          ],
-          "away_win": [
-            7581,
-            792,
-            7581
-          ]
-        },
-        {
-          "home": "T.C.E. ENERGIE U.S. LIVORNO",
-          "away": "FORTEZZA BASKET LIVORNO",
-          "home_win": [
-            5456,
-            4961,
-            5448
-          ],
-          "away_win": [
-            6544,
-            5153,
-            6544
-          ]
-        },
-        {
-          "home": "GRUPPO GRANCHI VOLTERRA",
-          "away": "G.S. PALL. VALDERA",
-          "home_win": [
-            9404,
-            9404,
-            193
-          ],
-          "away_win": [
-            2596,
-            2593,
-            196
-          ]
-        },
-        {
-          "home": "GMV BASKET - BIANCA",
-          "away": "LIBERTAS LIVORNO 1947",
-          "home_win": [
-            5747,
-            166,
-            472
-          ],
-          "away_win": [
-            6253,
-            22,
-            1309
-          ]
-        },
-        {
-          "home": "FORTEZZA BASKET LIVORNO",
-          "away": "BAIA DEL MARINAIO SEI ROSE",
-          "home_win": [
-            8073,
-            8073,
-            7657
-          ],
-          "away_win": [
-            3927,
-            3919,
-            3882
-          ]
-        },
-        {
-          "home": "LIBERTAS LIVORNO 1947",
-          "away": "FORTEZZA BASKET LIVORNO",
-          "home_win": [
-            4560,
-            1011,
-            4552
-          ],
-          "away_win": [
-            7440,
-            770,
-            7440
-          ]
-        },
-        {
-          "home": "GMV BASKET - BIANCA",
-          "away": "BAIA DEL MARINAIO SEI ROSE",
-          "home_win": [
-            4758,
-            147,
-            4424
-          ],
-          "away_win": [
-            7242,
-            41,
-            7115
-          ]
-        },
-        {
-          "home": "T.C.E. ENERGIE U.S. LIVORNO",
-          "away": "GRUPPO GRANCHI VOLTERRA",
-          "home_win": [
-            5452,
-            4968,
-            5449
-          ],
-          "away_win": [
-            6548,
-            5146,
-            6548
-          ]
-        },
-        {
-          "home": "G.S. PALL. VALDERA",
-          "away": "LIBERTAS LIVORNO 1947",
-          "home_win": [
-            6526,
-            367,
-            539
-          ],
-          "away_win": [
-            5474,
-            22,
-            1242
-          ]
-        },
-        {
-          "home": "FORTEZZA BASKET LIVORNO",
-          "away": "GMV BASKET - BIANCA",
-          "home_win": [
-            9897,
-            9897,
-            99
-          ],
-          "away_win": [
-            2103,
-            2095,
-            89
+            2176,
+            2168,
+            78
           ]
         },
         {
           "home": "BAIA DEL MARINAIO SEI ROSE",
           "away": "T.C.E. ENERGIE U.S. LIVORNO",
           "home_win": [
-            7321,
-            7254,
-            5766
+            7698,
+            7690,
+            6073
           ],
           "away_win": [
-            4679,
-            4285,
-            4348
+            4302,
+            4155,
+            3948
           ]
         }
       ],
       "upcoming": [
         {
-          "home": "BAIA DEL MARINAIO SEI ROSE",
-          "away": "GRUPPO GRANCHI VOLTERRA",
-          "date": "21/12/26 - 20:00",
-          "home_pct": 48
-        },
-        {
           "home": "GRUPPO GRANCHI VOLTERRA",
           "away": "FORTEZZA BASKET LIVORNO",
           "date": "10/01/27 - 11:00",
-          "home_pct": 58
+          "home_pct": 55
         },
         {
           "home": "LIBERTAS LIVORNO 1947",
           "away": "BAIA DEL MARINAIO SEI ROSE",
           "date": "11/01/27 - 19:30",
-          "home_pct": 47
+          "home_pct": 44
         },
         {
           "home": "G.S. PALL. VALDERA",
           "away": "T.C.E. ENERGIE U.S. LIVORNO",
           "date": "13/01/27 - 18:00",
           "home_pct": 47
+        },
+        {
+          "home": "LIBERTAS LIVORNO 1947",
+          "away": "GMV BASKET - BIANCA",
+          "date": "13/01/27 - 19:00",
+          "home_pct": 66
         }
       ]
     },
     "C": {
       "remaining": 18,
-      "provisional": 3,
+      "provisional": 0,
       "played": 24,
       "runs": 12000,
       "teams": [
@@ -1856,92 +1800,92 @@
       ]
     },
     "D": {
-      "remaining": 21,
+      "remaining": 19,
       "provisional": 1,
-      "played": 21,
+      "played": 23,
       "runs": 12000,
       "teams": [
         {
           "team": "S.C. VELA BASKET",
-          "top4": 99.8,
-          "first": 81.0,
-          "expected": 1.3,
+          "top4": 100.0,
+          "first": 86.7,
+          "expected": 1.2,
           "modal": 1,
           "targets": {
-            "T4": 81.0,
-            "T5": 13.7,
-            "T6": 4.0,
-            "T1": 1.1
+            "T4": 86.7,
+            "T5": 11.3,
+            "T6": 2.0,
+            "T1": 0.0
           }
         },
         {
           "team": "POL. PONTREMOLESE",
-          "top4": 93.3,
-          "first": 10.0,
+          "top4": 95.7,
+          "first": 6.1,
           "expected": 2.7,
           "modal": 2,
           "targets": {
-            "T4": 10.0,
-            "T5": 40.7,
-            "T6": 26.8,
-            "T1": 15.9
+            "T4": 6.1,
+            "T5": 40.5,
+            "T6": 34.8,
+            "T1": 14.3
           }
         },
         {
           "team": "PALL. MASSA",
-          "top4": 89.6,
-          "first": 6.7,
-          "expected": 3.0,
-          "modal": 3,
+          "top4": 99.2,
+          "first": 7.2,
+          "expected": 2.5,
+          "modal": 2,
           "targets": {
-            "T4": 6.7,
-            "T5": 27.3,
-            "T6": 33.6,
-            "T1": 21.9
+            "T4": 7.2,
+            "T5": 42.4,
+            "T6": 40.7,
+            "T1": 8.9
           }
         },
         {
           "team": "LBL BIANCA",
-          "top4": 51.2,
-          "first": 0.7,
-          "expected": 4.3,
+          "top4": 42.4,
+          "first": 0.0,
+          "expected": 4.6,
           "modal": 5,
           "targets": {
-            "T4": 0.7,
-            "T5": 5.9,
-            "T6": 15.1,
-            "T1": 29.5
+            "T4": 0.0,
+            "T5": 0.7,
+            "T6": 6.2,
+            "T1": 35.4
           }
         },
         {
           "team": "LUDEC 91",
-          "top4": 64.6,
-          "first": 1.7,
-          "expected": 3.9,
-          "modal": 5,
+          "top4": 59.8,
+          "first": 0.0,
+          "expected": 4.2,
+          "modal": 4,
           "targets": {
-            "T4": 1.7,
-            "T5": 12.4,
-            "T6": 20.3,
-            "T1": 30.2
+            "T4": 0.0,
+            "T5": 5.1,
+            "T6": 16.0,
+            "T1": 38.7
           }
         },
         {
           "team": "PALL. AUDAX CARRARA",
-          "top4": 1.3,
+          "top4": 2.4,
           "first": 0.0,
           "expected": 6.2,
           "modal": 6,
           "targets": {
             "T4": 0.0,
             "T5": 0.0,
-            "T6": 0.1,
-            "T1": 1.1
+            "T6": 0.3,
+            "T1": 2.1
           }
         },
         {
           "team": "BCL LUCCA",
-          "top4": 0.2,
+          "top4": 0.5,
           "first": 0.0,
           "expected": 6.6,
           "modal": 7,
@@ -1949,7 +1893,7 @@
             "T4": 0.0,
             "T5": 0.0,
             "T6": 0.0,
-            "T1": 0.2
+            "T1": 0.5
           }
         }
       ],
@@ -1958,310 +1902,270 @@
           "home": "BCL LUCCA",
           "away": "PALL. AUDAX CARRARA",
           "home_win": [
-            6031,
-            23,
-            23
+            6001,
+            52,
+            48
           ],
           "away_win": [
-            5969,
-            2,
-            132
-          ]
-        },
-        {
-          "home": "LUDEC 91",
-          "away": "S.C. VELA BASKET",
-          "home_win": [
-            5877,
-            4319,
-            5855
-          ],
-          "away_win": [
-            6123,
-            3432,
-            6123
-          ]
-        },
-        {
-          "home": "LBL BIANCA",
-          "away": "PALL. MASSA",
-          "home_win": [
-            6309,
-            4044,
-            5143
-          ],
-          "away_win": [
-            5691,
-            2097,
-            5605
+            5999,
+            5,
+            238
           ]
         },
         {
           "home": "PALL. MASSA",
           "away": "BCL LUCCA",
           "home_win": [
-            9223,
-            8531,
-            6
+            9357,
+            9325,
+            23
           ],
           "away_win": [
-            2777,
-            2217,
-            19
+            2643,
+            2577,
+            34
           ]
         },
         {
           "home": "POL. PONTREMOLESE",
           "away": "LUDEC 91",
           "home_win": [
-            7718,
-            7615,
-            4230
+            7966,
+            7924,
+            4056
           ],
           "away_win": [
-            4282,
-            3587,
-            3521
+            4034,
+            3559,
+            3125
           ]
         },
         {
           "home": "S.C. VELA BASKET",
           "away": "PALL. AUDAX CARRARA",
           "home_win": [
-            9099,
-            9093,
-            60
+            9290,
+            9290,
+            124
           ],
           "away_win": [
-            2901,
-            2885,
-            95
+            2710,
+            2710,
+            162
           ]
         },
         {
           "home": "LUDEC 91",
           "away": "PALL. AUDAX CARRARA",
           "home_win": [
-            8179,
-            5827,
-            18
+            7945,
+            5415,
+            17
           ],
           "away_win": [
-            3821,
-            1924,
-            137
+            4055,
+            1766,
+            269
           ]
         },
         {
           "home": "S.C. VELA BASKET",
           "away": "LBL BIANCA",
           "home_win": [
-            8169,
-            8169,
-            3637
+            8548,
+            8548,
+            3091
           ],
           "away_win": [
-            3831,
-            3809,
-            2504
+            3452,
+            3452,
+            2000
           ]
         },
         {
           "home": "PALL. MASSA",
           "away": "POL. PONTREMOLESE",
           "home_win": [
-            6572,
-            6271,
-            5843
+            6746,
+            6737,
+            6278
           ],
           "away_win": [
-            5428,
-            4477,
-            5359
+            5254,
+            5165,
+            5205
           ]
         },
         {
           "home": "BCL LUCCA",
           "away": "S.C. VELA BASKET",
           "home_win": [
-            3618,
-            22,
-            3598
+            3612,
+            36,
+            3612
           ],
           "away_win": [
-            8382,
-            3,
-            8380
+            8388,
+            21,
+            8388
           ]
         },
         {
           "home": "LUDEC 91",
           "away": "LBL BIANCA",
           "home_win": [
-            7055,
-            5848,
-            2255
+            7149,
+            5927,
+            1318
           ],
           "away_win": [
-            4945,
-            1903,
-            3886
+            4851,
+            1254,
+            3773
           ]
         },
         {
           "home": "PALL. AUDAX CARRARA",
           "away": "PALL. MASSA",
           "home_win": [
-            5245,
-            134,
-            4380
+            4866,
+            215,
+            4780
           ],
           "away_win": [
-            6755,
-            21,
-            6368
+            7134,
+            71,
+            7122
           ]
         },
         {
           "home": "S.C. VELA BASKET",
           "away": "POL. PONTREMOLESE",
           "home_win": [
-            7268,
-            7267,
-            6627
+            7472,
+            7472,
+            7036
           ],
           "away_win": [
-            4732,
-            4711,
-            4575
+            4528,
+            4528,
+            4447
           ]
         },
         {
           "home": "LUDEC 91",
           "away": "BCL LUCCA",
           "home_win": [
-            8775,
-            6146,
-            3
+            8740,
+            5798,
+            2
           ],
           "away_win": [
-            3225,
-            1605,
-            22
+            3260,
+            1383,
+            55
           ]
         },
         {
           "home": "PALL. AUDAX CARRARA",
           "away": "LBL BIANCA",
           "home_win": [
-            5800,
-            149,
-            2257
+            6120,
+            277,
+            1878
           ],
           "away_win": [
-            6200,
-            6,
-            3884
+            5880,
+            9,
+            3213
           ]
         },
         {
           "home": "PALL. MASSA",
           "away": "S.C. VELA BASKET",
           "home_win": [
-            6198,
-            5841,
-            6176
+            6360,
+            6351,
+            6360
           ],
           "away_win": [
-            5802,
-            4907,
-            5802
+            5640,
+            5551,
+            5640
           ]
         },
         {
           "home": "POL. PONTREMOLESE",
           "away": "PALL. AUDAX CARRARA",
           "home_win": [
-            8822,
-            8405,
-            57
+            8869,
+            8639,
+            116
           ],
           "away_win": [
-            3178,
-            2797,
-            98
+            3131,
+            2844,
+            170
           ]
         },
         {
           "home": "BCL LUCCA",
           "away": "LBL BIANCA",
           "home_win": [
-            4997,
-            25,
-            1858
+            5220,
+            54,
+            1618
           ],
           "away_win": [
-            7003,
-            0,
-            4283
+            6780,
+            3,
+            3473
           ]
         },
         {
           "home": "LUDEC 91",
           "away": "PALL. MASSA",
           "home_win": [
-            6451,
-            4992,
-            5311
+            5969,
+            4233,
+            5872
           ],
           "away_win": [
-            5549,
-            2759,
-            5437
+            6031,
+            2948,
+            6030
           ]
         },
         {
           "home": "PALL. AUDAX CARRARA",
           "away": "BCL LUCCA",
           "home_win": [
-            7803,
-            140,
-            4
+            7845,
+            260,
+            10
           ],
           "away_win": [
-            4197,
-            15,
-            21
+            4155,
+            26,
+            47
           ]
         },
         {
           "home": "LBL BIANCA",
           "away": "POL. PONTREMOLESE",
           "home_win": [
-            5964,
-            3812,
-            5197
+            5768,
+            3132,
+            5267
           ],
           "away_win": [
-            6036,
-            2329,
-            6005
+            6232,
+            1959,
+            6216
           ]
         }
       ],
       "upcoming": [
-        {
-          "home": "LBL BIANCA",
-          "away": "PALL. MASSA",
-          "date": "22/12/26 - 19:00",
-          "home_pct": 53
-        },
-        {
-          "home": "LUDEC 91",
-          "away": "S.C. VELA BASKET",
-          "date": "22/12/26 - 20:00",
-          "home_pct": 48
-        },
         {
           "home": "BCL LUCCA",
           "away": "PALL. AUDAX CARRARA",
@@ -2272,421 +2176,405 @@
           "home": "PALL. MASSA",
           "away": "BCL LUCCA",
           "date": "07/01/27 - 18:30",
+          "home_pct": 78
+        },
+        {
+          "home": "POL. PONTREMOLESE",
+          "away": "LUDEC 91",
+          "date": "10/01/27 - 18:30",
+          "home_pct": 66
+        },
+        {
+          "home": "S.C. VELA BASKET",
+          "away": "PALL. AUDAX CARRARA",
+          "date": "12/01/27 - 21:00",
           "home_pct": 77
         }
       ]
     },
     "E": {
-      "remaining": 20,
-      "provisional": 1,
-      "played": 22,
+      "remaining": 18,
+      "provisional": 0,
+      "played": 24,
       "runs": 12000,
       "teams": [
         {
           "team": "BOTTEGONE BASKET JUNIOR",
           "top4": 100.0,
-          "first": 83.0,
-          "expected": 1.2,
+          "first": 88.3,
+          "expected": 1.1,
           "modal": 1,
           "targets": {
-            "T5": 83.0,
-            "T6": 13.6,
-            "T1": 2.8,
-            "T2": 0.5
-          }
-        },
-        {
-          "team": "BASKET MASSA E COZZILE",
-          "top4": 88.9,
-          "first": 5.8,
-          "expected": 3.0,
-          "modal": 2,
-          "targets": {
-            "T5": 5.8,
-            "T6": 33.6,
-            "T1": 33.4,
-            "T2": 16.0
+            "T5": 88.3,
+            "T6": 9.8,
+            "T1": 1.6,
+            "T2": 0.2
           }
         },
         {
           "team": "PALL. PRATO DRAGONS BLU",
-          "top4": 97.5,
-          "first": 10.4,
+          "top4": 96.8,
+          "first": 8.2,
           "expected": 2.5,
           "modal": 2,
           "targets": {
-            "T5": 10.4,
-            "T6": 43.8,
-            "T1": 32.7,
-            "T2": 10.7
+            "T5": 8.2,
+            "T6": 51.9,
+            "T1": 24.1,
+            "T2": 12.7
+          }
+        },
+        {
+          "team": "BASKET MASSA E COZZILE",
+          "top4": 80.2,
+          "first": 2.2,
+          "expected": 3.4,
+          "modal": 3,
+          "targets": {
+            "T5": 2.2,
+            "T6": 22.7,
+            "T1": 30.3,
+            "T2": 24.9
           }
         },
         {
           "team": "PALL. ENDAS PISTOIA",
-          "top4": 63.9,
-          "first": 0.7,
-          "expected": 4.2,
+          "top4": 78.2,
+          "first": 1.2,
+          "expected": 3.7,
           "modal": 4,
           "targets": {
-            "T5": 0.7,
-            "T6": 6.5,
-            "T1": 18.6,
-            "T2": 38.1
+            "T5": 1.2,
+            "T6": 13.1,
+            "T1": 30.1,
+            "T2": 33.8
           }
         },
         {
           "team": "CESTISTICA AUDACE PESCIA",
-          "top4": 30.5,
-          "first": 0.1,
-          "expected": 4.9,
+          "top4": 26.7,
+          "first": 0.0,
+          "expected": 5.0,
           "modal": 5,
           "targets": {
-            "T5": 0.1,
+            "T5": 0.0,
             "T6": 2.0,
-            "T1": 7.6,
-            "T2": 20.8
+            "T1": 8.1,
+            "T2": 16.5
           }
         },
         {
           "team": "LBL ROSSA",
-          "top4": 18.9,
+          "top4": 18.0,
           "first": 0.0,
           "expected": 5.3,
           "modal": 6,
           "targets": {
             "T5": 0.0,
-            "T6": 0.4,
-            "T1": 4.8,
-            "T2": 13.7
+            "T6": 0.5,
+            "T1": 5.8,
+            "T2": 11.7
           }
         },
         {
           "team": "MONTECATINI BASKET JUNIOR",
-          "top4": 0.2,
+          "top4": 0.1,
           "first": 0.0,
           "expected": 6.9,
           "modal": 7,
           "targets": {
             "T5": 0.0,
             "T6": 0.0,
-            "T1": 0.1,
-            "T2": 0.2
+            "T1": 0.0,
+            "T2": 0.1
           }
         }
       ],
       "impacts": [
         {
-          "home": "PALL. ENDAS PISTOIA",
-          "away": "BASKET MASSA E COZZILE",
-          "home_win": [
-            6140,
-            4728,
-            4976
-          ],
-          "away_win": [
-            5860,
-            2938,
-            5695
-          ]
-        },
-        {
-          "home": "BOTTEGONE BASKET JUNIOR",
-          "away": "MONTECATINI BASKET JUNIOR",
-          "home_win": [
-            10019,
-            10018,
-            11
-          ],
-          "away_win": [
-            1981,
-            1976,
-            18
-          ]
-        },
-        {
           "home": "MONTECATINI BASKET JUNIOR",
           "away": "PALL. ENDAS PISTOIA",
           "home_win": [
-            5187,
-            28,
-            2698
+            4869,
+            15,
+            3226
           ],
           "away_win": [
-            6813,
-            1,
-            4968
+            7131,
+            0,
+            6153
           ]
         },
         {
           "home": "CESTISTICA AUDACE PESCIA",
           "away": "PALL. PRATO DRAGONS BLU",
           "home_win": [
-            5794,
-            2432,
-            5503
+            5836,
+            2160,
+            5470
           ],
           "away_win": [
-            6206,
-            1232,
-            6200
+            6164,
+            1043,
+            6152
           ]
         },
         {
           "home": "LBL ROSSA",
           "away": "BOTTEGONE BASKET JUNIOR",
           "home_win": [
-            4687,
-            1339,
-            4681
+            4553,
+            1282,
+            4551
           ],
           "away_win": [
-            7313,
-            934,
-            7313
+            7447,
+            877,
+            7447
           ]
         },
         {
           "home": "PALL. PRATO DRAGONS BLU",
           "away": "BASKET MASSA E COZZILE",
           "home_win": [
-            7176,
-            7142,
-            6030
+            7325,
+            7282,
+            5327
           ],
           "away_win": [
-            4824,
-            4561,
-            4641
+            4675,
+            4340,
+            4297
           ]
         },
         {
           "home": "PALL. ENDAS PISTOIA",
           "away": "BOTTEGONE BASKET JUNIOR",
           "home_win": [
-            4741,
-            3619,
-            4735
+            4821,
+            4325,
+            4819
           ],
           "away_win": [
-            7259,
-            4047,
-            7259
+            7179,
+            5054,
+            7179
           ]
         },
         {
           "home": "LBL ROSSA",
           "away": "CESTISTICA AUDACE PESCIA",
           "home_win": [
-            6871,
-            2015,
-            1257
+            6895,
+            1925,
+            1068
           ],
           "away_win": [
-            5129,
-            258,
-            2407
+            5105,
+            234,
+            2135
           ]
         },
         {
           "home": "BASKET MASSA E COZZILE",
           "away": "LBL ROSSA",
           "home_win": [
-            7852,
-            7529,
-            799
+            7759,
+            7083,
+            560
           ],
           "away_win": [
-            4148,
-            3142,
-            1474
+            4241,
+            2541,
+            1599
           ]
         },
         {
           "home": "CESTISTICA AUDACE PESCIA",
           "away": "PALL. ENDAS PISTOIA",
           "home_win": [
-            6871,
-            3183,
-            3326
+            6658,
+            2691,
+            4321
           ],
           "away_win": [
-            5129,
-            481,
-            4340
+            5342,
+            512,
+            5058
           ]
         },
         {
           "home": "MONTECATINI BASKET JUNIOR",
           "away": "PALL. PRATO DRAGONS BLU",
           "home_win": [
-            4267,
-            26,
-            4080
+            4087,
+            14,
+            3822
           ],
           "away_win": [
-            7733,
-            3,
-            7623
+            7913,
+            1,
+            7800
           ]
         },
         {
           "home": "PALL. PRATO DRAGONS BLU",
           "away": "BOTTEGONE BASKET JUNIOR",
           "home_win": [
-            5877,
-            5832,
-            5871
+            5621,
+            5551,
+            5619
           ],
           "away_win": [
-            6123,
-            5871,
-            6123
+            6379,
+            6071,
+            6379
           ]
         },
         {
           "home": "CESTISTICA AUDACE PESCIA",
           "away": "BASKET MASSA E COZZILE",
           "home_win": [
-            6090,
-            2650,
-            4973
+            6188,
+            2515,
+            4193
           ],
           "away_win": [
-            5910,
-            1014,
-            5698
+            5812,
+            688,
+            5431
           ]
         },
         {
           "home": "LBL ROSSA",
           "away": "MONTECATINI BASKET JUNIOR",
           "home_win": [
-            8392,
-            1966,
-            2
+            8493,
+            1893,
+            0
           ],
           "away_win": [
-            3608,
-            307,
-            27
+            3507,
+            266,
+            15
           ]
         },
         {
           "home": "MONTECATINI BASKET JUNIOR",
           "away": "BASKET MASSA E COZZILE",
           "home_win": [
-            4439,
-            23,
-            3634
+            4396,
+            15,
+            2975
           ],
           "away_win": [
-            7561,
-            6,
-            7037
+            7604,
+            0,
+            6649
           ]
         },
         {
           "home": "PALL. ENDAS PISTOIA",
           "away": "PALL. PRATO DRAGONS BLU",
           "home_win": [
-            5989,
-            4477,
-            5701
+            6083,
+            5393,
+            5722
           ],
           "away_win": [
-            6011,
-            3189,
-            6002
+            5917,
+            3986,
+            5900
           ]
         },
         {
           "home": "BOTTEGONE BASKET JUNIOR",
           "away": "CESTISTICA AUDACE PESCIA",
           "home_win": [
-            8827,
-            8827,
-            2238
+            9022,
+            9022,
+            1961
           ],
           "away_win": [
-            3173,
-            3167,
-            1426
+            2978,
+            2976,
+            1242
           ]
         },
         {
           "home": "LBL ROSSA",
           "away": "PALL. ENDAS PISTOIA",
           "home_win": [
-            6723,
-            2022,
-            3342
+            6669,
+            1815,
+            4481
           ],
           "away_win": [
-            5277,
-            251,
-            4324
+            5331,
+            344,
+            4898
           ]
         },
         {
           "home": "BASKET MASSA E COZZILE",
           "away": "BOTTEGONE BASKET JUNIOR",
           "home_win": [
-            5812,
-            5501,
-            5806
+            5445,
+            4882,
+            5443
           ],
           "away_win": [
-            6188,
-            5170,
-            6188
+            6555,
+            4742,
+            6555
           ]
         },
         {
           "home": "CESTISTICA AUDACE PESCIA",
           "away": "MONTECATINI BASKET JUNIOR",
           "home_win": [
-            8475,
-            3047,
-            2
+            8556,
+            2694,
+            0
           ],
           "away_win": [
-            3525,
-            617,
-            27
+            3444,
+            509,
+            15
           ]
         }
       ],
       "upcoming": [
         {
-          "home": "BOTTEGONE BASKET JUNIOR",
-          "away": "MONTECATINI BASKET JUNIOR",
-          "date": "21/12/26 - 19:00",
-          "home_pct": 83
-        },
-        {
-          "home": "PALL. ENDAS PISTOIA",
-          "away": "BASKET MASSA E COZZILE",
-          "date": "21/12/26 - 20:30",
-          "home_pct": 51
-        },
-        {
           "home": "MONTECATINI BASKET JUNIOR",
           "away": "PALL. ENDAS PISTOIA",
           "date": "10/01/27 - 09:15",
-          "home_pct": 43
+          "home_pct": 41
         },
         {
           "home": "CESTISTICA AUDACE PESCIA",
           "away": "PALL. PRATO DRAGONS BLU",
           "date": "11/01/27 - 19:30",
           "home_pct": 49
+        },
+        {
+          "home": "LBL ROSSA",
+          "away": "BOTTEGONE BASKET JUNIOR",
+          "date": "12/01/27 - 21:15",
+          "home_pct": 38
+        },
+        {
+          "home": "PALL. PRATO DRAGONS BLU",
+          "away": "BASKET MASSA E COZZILE",
+          "date": "16/01/27 - 18:00",
+          "home_pct": 61
         }
       ]
     },
     "F": {
-      "remaining": 25,
-      "provisional": 4,
-      "played": 31,
+      "remaining": 24,
+      "provisional": 0,
+      "played": 32,
       "runs": 12000,
       "teams": [
         {
@@ -2697,462 +2585,442 @@
           "modal": 1,
           "targets": {
             "T6": 92.4,
-            "T1": 6.6,
-            "T2": 0.8,
+            "T1": 6.4,
+            "T2": 1.0,
             "T3": 0.2
           }
         },
         {
-          "team": "DANY BASKET QUARRATA",
-          "top4": 88.4,
-          "first": 1.8,
-          "expected": 3.2,
-          "modal": 3,
-          "targets": {
-            "T6": 1.8,
-            "T1": 27.0,
-            "T2": 32.2,
-            "T3": 27.4
-          }
-        },
-        {
           "team": "UNION BASKET CAMPI",
-          "top4": 97.4,
-          "first": 4.8,
-          "expected": 2.6,
+          "top4": 96.9,
+          "first": 4.7,
+          "expected": 2.7,
           "modal": 2,
           "targets": {
-            "T6": 4.8,
-            "T1": 47.9,
-            "T2": 29.9,
-            "T3": 14.8
+            "T6": 4.7,
+            "T1": 46.0,
+            "T2": 28.8,
+            "T3": 17.5
           }
         },
         {
           "team": "C. MINIBASKET VALBISENZIO",
-          "top4": 76.1,
-          "first": 0.9,
-          "expected": 3.7,
+          "top4": 84.1,
+          "first": 1.3,
+          "expected": 3.4,
+          "modal": 3,
+          "targets": {
+            "T6": 1.3,
+            "T1": 21.7,
+            "T2": 33.0,
+            "T3": 28.2
+          }
+        },
+        {
+          "team": "DANY BASKET QUARRATA",
+          "top4": 87.9,
+          "first": 1.6,
+          "expected": 3.3,
           "modal": 4,
           "targets": {
-            "T6": 0.9,
-            "T1": 17.1,
-            "T2": 28.5,
-            "T3": 29.5
+            "T6": 1.6,
+            "T1": 24.5,
+            "T2": 29.9,
+            "T3": 31.9
           }
         },
         {
           "team": "MONTEMURLO BASKET",
-          "top4": 14.2,
+          "top4": 12.0,
           "first": 0.0,
           "expected": 5.5,
           "modal": 5,
           "targets": {
             "T6": 0.0,
             "T1": 0.2,
-            "T2": 2.8,
-            "T3": 11.2
+            "T2": 2.2,
+            "T3": 9.7
+          }
+        },
+        {
+          "team": "APD SANTO STEFANO",
+          "top4": 17.3,
+          "first": 0.0,
+          "expected": 5.4,
+          "modal": 6,
+          "targets": {
+            "T6": 0.0,
+            "T1": 1.3,
+            "T2": 4.9,
+            "T3": 11.1
           }
         },
         {
           "team": "PALL. PRATO DRAGONS ROSSA",
-          "top4": 2.5,
+          "top4": 1.6,
           "first": 0.0,
           "expected": 6.7,
           "modal": 7,
           "targets": {
             "T6": 0.0,
             "T1": 0.0,
-            "T2": 0.3,
-            "T3": 2.1
-          }
-        },
-        {
-          "team": "APD SANTO STEFANO",
-          "top4": 21.2,
-          "first": 0.0,
-          "expected": 5.4,
-          "modal": 6,
-          "targets": {
-            "T6": 0.0,
-            "T1": 1.2,
-            "T2": 5.5,
-            "T3": 14.6
+            "T2": 0.2,
+            "T3": 1.4
           }
         },
         {
           "team": "DIFE LELLA BASKET",
-          "top4": 0.2,
+          "top4": 0.0,
           "first": 0.0,
-          "expected": 7.8,
+          "expected": 7.9,
           "modal": 8,
           "targets": {
             "T6": 0.0,
             "T1": 0.0,
             "T2": 0.0,
-            "T3": 0.2
+            "T3": 0.0
           }
         }
       ],
       "impacts": [
         {
-          "home": "C. MINIBASKET VALBISENZIO",
-          "away": "DIFE LELLA BASKET",
-          "home_win": [
-            8632,
-            7037,
-            1
-          ],
-          "away_win": [
-            3368,
-            2097,
-            24
-          ]
-        },
-        {
           "home": "PALL. PRATO DRAGONS ROSSA",
           "away": "UNION BASKET CAMPI",
           "home_win": [
-            5322,
-            249,
-            5065
+            5239,
+            170,
+            4949
           ],
           "away_win": [
-            6678,
-            48,
-            6620
+            6761,
+            27,
+            6680
           ]
         },
         {
           "home": "MONTEMURLO BASKET",
           "away": "DIFE LELLA BASKET",
           "home_win": [
-            8326,
-            1481,
-            1
+            8566,
+            1240,
+            0
           ],
           "away_win": [
-            3674,
-            229,
-            24
+            3434,
+            205,
+            0
           ]
         },
         {
           "home": "MUGELLO BASKET",
           "away": "C. MINIBASKET VALBISENZIO",
           "home_win": [
-            8738,
-            8738,
-            6233
+            8553,
+            8553,
+            6860
           ],
           "away_win": [
-            3262,
-            3261,
-            2901
+            3447,
+            3447,
+            3237
           ]
         },
         {
           "home": "DANY BASKET QUARRATA",
           "away": "APD SANTO STEFANO",
           "home_win": [
-            7444,
-            7157,
-            893
+            7396,
+            7094,
+            668
           ],
           "away_win": [
-            4556,
-            3453,
-            1647
+            4604,
+            3457,
+            1413
           ]
         },
         {
           "home": "DIFE LELLA BASKET",
           "away": "PALL. PRATO DRAGONS ROSSA",
           "home_win": [
-            5937,
-            21,
-            40
-          ],
-          "away_win": [
-            6063,
-            4,
-            257
-          ]
-        },
-        {
-          "home": "C. MINIBASKET VALBISENZIO",
-          "away": "MONTEMURLO BASKET",
-          "home_win": [
-            7410,
-            6383,
-            363
-          ],
-          "away_win": [
-            4590,
-            2751,
-            1347
-          ]
-        },
-        {
-          "home": "APD SANTO STEFANO",
-          "away": "UNION BASKET CAMPI",
-          "home_win": [
-            6359,
-            1831,
-            6052
-          ],
-          "away_win": [
-            5641,
-            709,
-            5633
-          ]
-        },
-        {
-          "home": "DANY BASKET QUARRATA",
-          "away": "MUGELLO BASKET",
-          "home_win": [
-            5522,
-            5224,
-            5521
-          ],
-          "away_win": [
-            6478,
-            5386,
-            6478
-          ]
-        },
-        {
-          "home": "PALL. PRATO DRAGONS ROSSA",
-          "away": "C. MINIBASKET VALBISENZIO",
-          "home_win": [
-            6056,
-            275,
-            4066
-          ],
-          "away_win": [
-            5944,
-            22,
-            5068
-          ]
-        },
-        {
-          "home": "UNION BASKET CAMPI",
-          "away": "DIFE LELLA BASKET",
-          "home_win": [
-            9197,
-            9047,
-            5
-          ],
-          "away_win": [
-            2803,
-            2638,
-            20
-          ]
-        },
-        {
-          "home": "MONTEMURLO BASKET",
-          "away": "DANY BASKET QUARRATA",
-          "home_win": [
-            6040,
-            1363,
-            4876
-          ],
-          "away_win": [
-            5960,
-            347,
-            5734
-          ]
-        },
-        {
-          "home": "MUGELLO BASKET",
-          "away": "APD SANTO STEFANO",
-          "home_win": [
-            8742,
-            8741,
-            1424
-          ],
-          "away_win": [
-            3258,
-            3258,
-            1116
-          ]
-        },
-        {
-          "home": "APD SANTO STEFANO",
-          "away": "DIFE LELLA BASKET",
-          "home_win": [
-            8760,
-            2212,
-            1
-          ],
-          "away_win": [
-            3240,
-            328,
-            24
-          ]
-        },
-        {
-          "home": "C. MINIBASKET VALBISENZIO",
-          "away": "UNION BASKET CAMPI",
-          "home_win": [
-            6378,
-            5425,
-            6078
-          ],
-          "away_win": [
-            5622,
-            3709,
-            5607
-          ]
-        },
-        {
-          "home": "MUGELLO BASKET",
-          "away": "MONTEMURLO BASKET",
-          "home_win": [
-            9019,
-            9019,
-            974
-          ],
-          "away_win": [
-            2981,
-            2980,
-            736
-          ]
-        },
-        {
-          "home": "DANY BASKET QUARRATA",
-          "away": "PALL. PRATO DRAGONS ROSSA",
-          "home_win": [
-            8442,
-            7815,
-            78
-          ],
-          "away_win": [
-            3558,
-            2795,
-            219
-          ]
-        },
-        {
-          "home": "DIFE LELLA BASKET",
-          "away": "C. MINIBASKET VALBISENZIO",
-          "home_win": [
-            5034,
-            25,
-            3247
-          ],
-          "away_win": [
-            6966,
+            5755,
             0,
-            5887
+            24
+          ],
+          "away_win": [
+            6245,
+            0,
+            173
+          ]
+        },
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "MONTEMURLO BASKET",
+          "home_win": [
+            7584,
+            7034,
+            354
+          ],
+          "away_win": [
+            4416,
+            3063,
+            1091
+          ]
+        },
+        {
+          "home": "APD SANTO STEFANO",
+          "away": "UNION BASKET CAMPI",
+          "home_win": [
+            6317,
+            1575,
+            5961
+          ],
+          "away_win": [
+            5683,
+            506,
+            5668
+          ]
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "MUGELLO BASKET",
+          "home_win": [
+            5515,
+            5176,
+            5515
+          ],
+          "away_win": [
+            6485,
+            5375,
+            6485
+          ]
+        },
+        {
+          "home": "PALL. PRATO DRAGONS ROSSA",
+          "away": "C. MINIBASKET VALBISENZIO",
+          "home_win": [
+            5746,
+            175,
+            4372
+          ],
+          "away_win": [
+            6254,
+            22,
+            5725
+          ]
+        },
+        {
+          "home": "UNION BASKET CAMPI",
+          "away": "DIFE LELLA BASKET",
+          "home_win": [
+            9342,
+            9171,
+            0
+          ],
+          "away_win": [
+            2658,
+            2458,
+            0
+          ]
+        },
+        {
+          "home": "MONTEMURLO BASKET",
+          "away": "DANY BASKET QUARRATA",
+          "home_win": [
+            5865,
+            1160,
+            4665
+          ],
+          "away_win": [
+            6135,
+            285,
+            5886
+          ]
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "APD SANTO STEFANO",
+          "home_win": [
+            8674,
+            8674,
+            1087
+          ],
+          "away_win": [
+            3326,
+            3326,
+            994
+          ]
+        },
+        {
+          "home": "APD SANTO STEFANO",
+          "away": "DIFE LELLA BASKET",
+          "home_win": [
+            8896,
+            1847,
+            0
+          ],
+          "away_win": [
+            3104,
+            234,
+            0
+          ]
+        },
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "UNION BASKET CAMPI",
+          "home_win": [
+            6506,
+            5960,
+            6155
+          ],
+          "away_win": [
+            5494,
+            4137,
+            5474
+          ]
+        },
+        {
+          "home": "MUGELLO BASKET",
+          "away": "MONTEMURLO BASKET",
+          "home_win": [
+            9102,
+            9102,
+            811
+          ],
+          "away_win": [
+            2898,
+            2898,
+            634
+          ]
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "PALL. PRATO DRAGONS ROSSA",
+          "home_win": [
+            8457,
+            7815,
+            36
+          ],
+          "away_win": [
+            3543,
+            2736,
+            161
+          ]
+        },
+        {
+          "home": "DIFE LELLA BASKET",
+          "away": "C. MINIBASKET VALBISENZIO",
+          "home_win": [
+            4621,
+            0,
+            3450
+          ],
+          "away_win": [
+            7379,
+            0,
+            6647
           ]
         },
         {
           "home": "UNION BASKET CAMPI",
           "away": "DANY BASKET QUARRATA",
           "home_win": [
+            7080,
             7029,
-            6995,
-            5841
+            5850
           ],
           "away_win": [
-            4971,
-            4690,
-            4769
+            4920,
+            4600,
+            4701
           ]
         },
         {
           "home": "PALL. PRATO DRAGONS ROSSA",
           "away": "MUGELLO BASKET",
           "home_win": [
-            4033,
-            222,
-            4032
+            4050,
+            152,
+            4050
           ],
           "away_win": [
-            7967,
-            75,
-            7967
+            7950,
+            45,
+            7950
           ]
         },
         {
           "home": "APD SANTO STEFANO",
           "away": "MONTEMURLO BASKET",
           "home_win": [
-            7491,
-            2209,
-            550
+            7497,
+            1856,
+            401
           ],
           "away_win": [
-            4509,
-            331,
-            1160
+            4503,
+            225,
+            1044
           ]
         },
         {
           "home": "DANY BASKET QUARRATA",
           "away": "DIFE LELLA BASKET",
           "home_win": [
-            9155,
-            8396,
-            7
+            9347,
+            8496,
+            0
           ],
           "away_win": [
-            2845,
-            2214,
-            18
+            2653,
+            2055,
+            0
           ]
         },
         {
           "home": "MUGELLO BASKET",
           "away": "UNION BASKET CAMPI",
           "home_win": [
-            8191,
-            8191,
-            7901
+            8213,
+            8213,
+            7868
           ],
           "away_win": [
-            3809,
-            3808,
-            3784
+            3787,
+            3787,
+            3761
           ]
         },
         {
           "home": "MONTEMURLO BASKET",
           "away": "PALL. PRATO DRAGONS ROSSA",
           "home_win": [
-            7449,
-            1420,
-            24
+            7535,
+            1199,
+            21
           ],
           "away_win": [
-            4551,
-            290,
-            273
+            4465,
+            246,
+            176
           ]
         },
         {
           "home": "C. MINIBASKET VALBISENZIO",
           "away": "APD SANTO STEFANO",
           "home_win": [
-            6791,
-            6134,
-            506
+            7072,
+            6660,
+            419
           ],
           "away_win": [
-            5209,
-            3000,
-            2034
+            4928,
+            3437,
+            1662
           ]
         }
       ],
       "upcoming": [
-        {
-          "home": "C. MINIBASKET VALBISENZIO",
-          "away": "DIFE LELLA BASKET",
-          "date": "21/12/26 - 20:15",
-          "home_pct": 72
-        },
         {
           "home": "PALL. PRATO DRAGONS ROSSA",
           "away": "UNION BASKET CAMPI",
@@ -3163,92 +3031,98 @@
           "home": "MONTEMURLO BASKET",
           "away": "DIFE LELLA BASKET",
           "date": "09/01/27 - 21:30",
-          "home_pct": 70
+          "home_pct": 71
         },
         {
           "home": "MUGELLO BASKET",
           "away": "C. MINIBASKET VALBISENZIO",
           "date": "12/01/27 - 20:30",
-          "home_pct": 73
+          "home_pct": 71
+        },
+        {
+          "home": "DANY BASKET QUARRATA",
+          "away": "APD SANTO STEFANO",
+          "date": "13/01/27 - 19:50",
+          "home_pct": 62
         }
       ]
     },
     "G": {
-      "remaining": 27,
-      "provisional": 2,
-      "played": 29,
+      "remaining": 25,
+      "provisional": 0,
+      "played": 31,
       "runs": 12000,
       "teams": [
         {
           "team": "ENIC PINO BASKET FIRENZE",
-          "top4": 99.9,
-          "first": 70.1,
-          "expected": 1.4,
+          "top4": 100.0,
+          "first": 74.7,
+          "expected": 1.3,
           "modal": 1,
           "targets": {
-            "T1": 70.1,
-            "T2": 22.5,
-            "T3": 5.9,
-            "T4": 1.3
+            "T1": 74.7,
+            "T2": 20.0,
+            "T3": 4.7,
+            "T4": 0.6
           }
         },
         {
           "team": "FIRENZE 2",
           "top4": 98.8,
-          "first": 23.2,
-          "expected": 2.1,
+          "first": 18.6,
+          "expected": 2.2,
           "modal": 2,
           "targets": {
-            "T1": 23.2,
-            "T2": 49.2,
-            "T3": 19.9,
-            "T4": 6.4
+            "T1": 18.6,
+            "T2": 49.8,
+            "T3": 23.5,
+            "T4": 6.9
           }
         },
         {
           "team": "BALONCESTO BK FIRENZE",
-          "top4": 94.8,
-          "first": 5.4,
-          "expected": 3.0,
+          "top4": 97.4,
+          "first": 5.9,
+          "expected": 2.9,
           "modal": 3,
           "targets": {
-            "T1": 5.4,
-            "T2": 20.3,
-            "T3": 45.0,
-            "T4": 24.1
+            "T1": 5.9,
+            "T2": 23.3,
+            "T3": 47.8,
+            "T4": 20.5
           }
         },
         {
           "team": "FLORENCE BASKET - BIANCO",
-          "top4": 87.6,
-          "first": 1.2,
+          "top4": 90.8,
+          "first": 0.8,
           "expected": 3.7,
           "modal": 4,
           "targets": {
-            "T1": 1.2,
-            "T2": 7.5,
-            "T3": 25.8,
-            "T4": 53.1
+            "T1": 0.8,
+            "T2": 6.7,
+            "T3": 22.4,
+            "T4": 60.9
           }
         },
         {
           "team": "D.L.F. FIRENZE BASKET",
-          "top4": 16.1,
+          "top4": 10.3,
           "first": 0.0,
-          "expected": 5.1,
+          "expected": 5.3,
           "modal": 5,
           "targets": {
             "T1": 0.0,
-            "T2": 0.5,
-            "T3": 2.9,
-            "T4": 12.8
+            "T2": 0.2,
+            "T3": 1.2,
+            "T4": 8.9
           }
         },
         {
           "team": "LAURENZIANA BASKET",
-          "top4": 2.6,
+          "top4": 2.5,
           "first": 0.0,
-          "expected": 5.9,
+          "expected": 5.8,
           "modal": 6,
           "targets": {
             "T1": 0.0,
@@ -3274,7 +3148,7 @@
           "team": "PALLACANESTRO LIBERI E FORTI",
           "top4": 0.0,
           "first": 0.0,
-          "expected": 7.7,
+          "expected": 7.8,
           "modal": 8,
           "targets": {
             "T1": 0.0,
@@ -3289,110 +3163,82 @@
           "home": "LAURENZIANA BASKET",
           "away": "FIRENZE 2",
           "home_win": [
-            4949,
-            258,
-            4816
+            4991,
+            249,
+            4871
           ],
           "away_win": [
-            7051,
-            55,
-            7035
-          ]
-        },
-        {
-          "home": "ENIC PINO BASKET FIRENZE",
-          "away": "D.L.F. FIRENZE BASKET",
-          "home_win": [
-            8576,
-            8576,
-            1048
-          ],
-          "away_win": [
-            3424,
-            3411,
-            889
-          ]
-        },
-        {
-          "home": "BALONCESTO BK FIRENZE",
-          "away": "PALLACANESTRO LIBERI E FORTI",
-          "home_win": [
-            9610,
-            9245,
-            1
-          ],
-          "away_win": [
-            2390,
-            2136,
-            0
+            7009,
+            51,
+            6987
           ]
         },
         {
           "home": "FLORENCE BASKET - BIANCO",
           "away": "FRECCIA AZZURRA FI BASKET",
           "home_win": [
-            8978,
-            8171,
-            3
+            8921,
+            8352,
+            0
           ],
           "away_win": [
-            3022,
-            2344,
-            12
+            3079,
+            2548,
+            16
           ]
         },
         {
           "home": "BALONCESTO BK FIRENZE",
           "away": "D.L.F. FIRENZE BASKET",
           "home_win": [
-            7943,
-            7864,
-            722
+            8206,
+            8173,
+            471
           ],
           "away_win": [
-            4057,
-            3517,
-            1215
+            3794,
+            3516,
+            766
           ]
         },
         {
           "home": "PALLACANESTRO LIBERI E FORTI",
           "away": "LAURENZIANA BASKET",
           "home_win": [
-            5361,
+            5126,
             1,
-            49
+            42
           ],
           "away_win": [
-            6639,
+            6874,
             0,
-            264
+            258
           ]
         },
         {
           "home": "FIRENZE 2",
           "away": "ENIC PINO BASKET FIRENZE",
           "home_win": [
-            6634,
-            6602,
-            6621
+            6589,
+            6562,
+            6588
           ],
           "away_win": [
-            5366,
-            5249,
-            5366
+            5411,
+            5296,
+            5411
           ]
         },
         {
           "home": "FRECCIA AZZURRA FI BASKET",
           "away": "PALLACANESTRO LIBERI E FORTI",
           "home_win": [
-            7664,
-            15,
+            7690,
+            16,
             0
           ],
           "away_win": [
-            4336,
+            4310,
             0,
             1
           ]
@@ -3401,125 +3247,125 @@
           "home": "LAURENZIANA BASKET",
           "away": "D.L.F. FIRENZE BASKET",
           "home_win": [
-            6455,
-            292,
-            582
+            6479,
+            274,
+            331
           ],
           "away_win": [
-            5545,
-            21,
-            1355
+            5521,
+            26,
+            906
           ]
         },
         {
           "home": "ENIC PINO BASKET FIRENZE",
           "away": "BALONCESTO BK FIRENZE",
           "home_win": [
-            7617,
-            7617,
-            7088
+            7518,
+            7518,
+            7250
           ],
           "away_win": [
-            4383,
-            4370,
-            4293
+            4482,
+            4481,
+            4439
           ]
         },
         {
           "home": "FIRENZE 2",
           "away": "FLORENCE BASKET - BIANCO",
           "home_win": [
-            7631,
-            7612,
-            6383
+            7573,
+            7549,
+            6634
           ],
           "away_win": [
-            4369,
-            4239,
-            4132
+            4427,
+            4309,
+            4266
           ]
         },
         {
           "home": "BALONCESTO BK FIRENZE",
           "away": "LAURENZIANA BASKET",
           "home_win": [
-            8489,
-            8241,
-            73
+            8542,
+            8451,
+            85
           ],
           "away_win": [
-            3511,
-            3140,
-            240
+            3458,
+            3238,
+            215
           ]
         },
         {
           "home": "D.L.F. FIRENZE BASKET",
           "away": "FRECCIA AZZURRA FI BASKET",
           "home_win": [
-            8313,
-            1631,
+            8183,
+            1089,
             0
           ],
           "away_win": [
-            3687,
-            306,
-            15
+            3817,
+            148,
+            16
           ]
         },
         {
           "home": "ENIC PINO BASKET FIRENZE",
           "away": "FLORENCE BASKET - BIANCO",
           "home_win": [
-            7825,
-            7825,
-            6582
+            8001,
+            8001,
+            7065
           ],
           "away_win": [
-            4175,
-            4162,
-            3933
+            3999,
+            3998,
+            3835
           ]
         },
         {
           "home": "PALLACANESTRO LIBERI E FORTI",
           "away": "FIRENZE 2",
           "home_win": [
-            3487,
+            3331,
             1,
-            3395
+            3244
           ],
           "away_win": [
-            8513,
+            8669,
             0,
-            8456
+            8614
           ]
         },
         {
           "home": "FRECCIA AZZURRA FI BASKET",
           "away": "BALONCESTO BK FIRENZE",
           "home_win": [
-            4510,
-            12,
-            4104
+            4258,
+            14,
+            4034
           ],
           "away_win": [
-            7490,
-            3,
-            7277
+            7742,
+            2,
+            7655
           ]
         },
         {
           "home": "FLORENCE BASKET - BIANCO",
           "away": "PALLACANESTRO LIBERI E FORTI",
           "home_win": [
-            9336,
-            8456,
+            9533,
+            8876,
             0
           ],
           "away_win": [
-            2664,
-            2059,
+            2467,
+            2024,
             1
           ]
         },
@@ -3527,156 +3373,144 @@
           "home": "FIRENZE 2",
           "away": "D.L.F. FIRENZE BASKET",
           "home_win": [
-            8355,
-            8329,
-            959
+            8404,
+            8375,
+            560
           ],
           "away_win": [
-            3645,
-            3522,
-            978
+            3596,
+            3483,
+            677
           ]
         },
         {
           "home": "LAURENZIANA BASKET",
           "away": "ENIC PINO BASKET FIRENZE",
           "home_win": [
-            4666,
-            230,
-            4655
+            4606,
+            214,
+            4605
           ],
           "away_win": [
-            7334,
-            83,
-            7332
+            7394,
+            86,
+            7394
           ]
         },
         {
           "home": "LAURENZIANA BASKET",
           "away": "FRECCIA AZZURRA FI BASKET",
           "home_win": [
-            7806,
-            282,
+            7799,
+            273,
             2
           ],
           "away_win": [
-            4194,
-            31,
-            13
+            4201,
+            27,
+            14
           ]
         },
         {
           "home": "D.L.F. FIRENZE BASKET",
           "away": "FLORENCE BASKET - BIANCO",
           "home_win": [
-            6131,
-            1678,
-            4737
+            6053,
+            1142,
+            5004
           ],
           "away_win": [
-            5869,
-            259,
-            5778
+            5947,
+            95,
+            5896
           ]
         },
         {
           "home": "ENIC PINO BASKET FIRENZE",
           "away": "PALLACANESTRO LIBERI E FORTI",
           "home_win": [
-            9968,
-            9964,
-            0
+            10140,
+            10140,
+            1
           ],
           "away_win": [
-            2032,
-            2023,
-            1
+            1860,
+            1859,
+            0
           ]
         },
         {
           "home": "BALONCESTO BK FIRENZE",
           "away": "FIRENZE 2",
           "home_win": [
-            6561,
-            6404,
-            6427
+            6688,
+            6619,
+            6556
           ],
           "away_win": [
-            5439,
-            4977,
-            5424
+            5312,
+            5070,
+            5302
           ]
         },
         {
           "home": "FLORENCE BASKET - BIANCO",
           "away": "BALONCESTO BK FIRENZE",
           "home_win": [
-            6679,
-            6281,
-            6111
+            6437,
+            6157,
+            6142
           ],
           "away_win": [
-            5321,
-            4234,
-            5270
+            5563,
+            4743,
+            5547
           ]
         },
         {
           "home": "FIRENZE 2",
           "away": "LAURENZIANA BASKET",
           "home_win": [
-            8751,
-            8707,
-            110
+            8800,
+            8765,
+            73
           ],
           "away_win": [
-            3249,
-            3144,
-            203
+            3200,
+            3093,
+            227
           ]
         },
         {
           "home": "FRECCIA AZZURRA FI BASKET",
           "away": "ENIC PINO BASKET FIRENZE",
           "home_win": [
-            3754,
-            15,
-            3743
+            3736,
+            13,
+            3735
           ],
           "away_win": [
-            8246,
-            0,
-            8244
+            8264,
+            3,
+            8264
           ]
         },
         {
           "home": "PALLACANESTRO LIBERI E FORTI",
           "away": "D.L.F. FIRENZE BASKET",
           "home_win": [
-            4805,
+            4796,
             1,
-            391
+            193
           ],
           "away_win": [
-            7195,
+            7204,
             0,
-            1546
+            1044
           ]
         }
       ],
       "upcoming": [
-        {
-          "home": "ENIC PINO BASKET FIRENZE",
-          "away": "D.L.F. FIRENZE BASKET",
-          "date": "21/12/26 - 19:30",
-          "home_pct": 71
-        },
-        {
-          "home": "BALONCESTO BK FIRENZE",
-          "away": "PALLACANESTRO LIBERI E FORTI",
-          "date": "22/12/26 - 20:00",
-          "home_pct": 80
-        },
         {
           "home": "LAURENZIANA BASKET",
           "away": "FIRENZE 2",
@@ -3688,109 +3522,121 @@
           "away": "FRECCIA AZZURRA FI BASKET",
           "date": "09/01/27 - 16:00",
           "home_pct": 74
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "D.L.F. FIRENZE BASKET",
+          "date": "10/01/27 - 15:30",
+          "home_pct": 69
+        },
+        {
+          "home": "PALLACANESTRO LIBERI E FORTI",
+          "away": "LAURENZIANA BASKET",
+          "date": "12/01/27 - 20:30",
+          "home_pct": 43
         }
       ]
     },
     "H": {
-      "remaining": 28,
+      "remaining": 26,
       "provisional": 0,
-      "played": 28,
+      "played": 30,
       "runs": 12000,
       "teams": [
         {
-          "team": "A.S. DIL. CUS FIRENZE",
-          "top4": 99.1,
-          "first": 41.4,
-          "expected": 1.9,
-          "modal": 1,
-          "targets": {
-            "T5": 41.4,
-            "T3": 35.2,
-            "T6": 18.6,
-            "T1": 4.0
-          }
-        },
-        {
           "team": "S.S. VIRTUS CERTALDO",
-          "top4": 99.5,
-          "first": 48.5,
-          "expected": 1.7,
+          "top4": 100.0,
+          "first": 57.3,
+          "expected": 1.5,
           "modal": 1,
           "targets": {
-            "T5": 48.5,
-            "T3": 36.2,
-            "T6": 12.2,
-            "T1": 2.5
+            "T5": 57.3,
+            "T3": 30.9,
+            "T6": 11.4,
+            "T1": 0.3
           }
         },
         {
           "team": "BASKET SAN CASCIANO",
-          "top4": 92.6,
-          "first": 9.6,
-          "expected": 2.9,
+          "top4": 98.8,
+          "first": 11.6,
+          "expected": 2.5,
           "modal": 3,
           "targets": {
-            "T5": 9.6,
-            "T3": 24.1,
-            "T6": 44.6,
-            "T1": 14.2
+            "T5": 11.6,
+            "T3": 31.8,
+            "T6": 50.7,
+            "T1": 4.8
+          }
+        },
+        {
+          "team": "A.S. DIL. CUS FIRENZE",
+          "top4": 99.6,
+          "first": 31.2,
+          "expected": 2.0,
+          "modal": 2,
+          "targets": {
+            "T5": 31.2,
+            "T3": 36.6,
+            "T6": 29.1,
+            "T1": 2.7
           }
         },
         {
           "team": "POGGIBONSI BASKET",
-          "top4": 50.1,
-          "first": 0.3,
-          "expected": 4.7,
+          "top4": 41.9,
+          "first": 0.0,
+          "expected": 5.0,
           "modal": 4,
           "targets": {
-            "T5": 0.3,
-            "T3": 2.2,
-            "T6": 11.7,
-            "T1": 35.9
+            "T5": 0.0,
+            "T3": 0.3,
+            "T6": 4.3,
+            "T1": 37.3
           }
         },
         {
           "team": "COSTONE SIENA FIDES 1904",
-          "top4": 36.3,
-          "first": 0.2,
-          "expected": 5.0,
+          "top4": 29.0,
+          "first": 0.0,
+          "expected": 5.3,
           "modal": 5,
           "targets": {
-            "T5": 0.2,
-            "T3": 1.7,
-            "T6": 8.7,
-            "T1": 25.8
+            "T5": 0.0,
+            "T3": 0.1,
+            "T6": 1.6,
+            "T1": 27.4
           }
         },
         {
           "team": "PALL. MAGINOT SIENA",
-          "top4": 11.1,
+          "top4": 15.5,
           "first": 0.0,
-          "expected": 6.3,
+          "expected": 6.1,
+          "modal": 7,
+          "targets": {
+            "T5": 0.0,
+            "T3": 0.1,
+            "T6": 1.2,
+            "T1": 14.2
+          }
+        },
+        {
+          "team": "FLORENCE BASKET - VIOLA",
+          "top4": 13.1,
+          "first": 0.0,
+          "expected": 6.1,
           "modal": 7,
           "targets": {
             "T5": 0.0,
             "T3": 0.2,
             "T6": 1.7,
-            "T1": 9.1
-          }
-        },
-        {
-          "team": "FLORENCE BASKET - VIOLA",
-          "top4": 9.9,
-          "first": 0.0,
-          "expected": 6.3,
-          "modal": 7,
-          "targets": {
-            "T5": 0.0,
-            "T3": 0.4,
-            "T6": 2.3,
-            "T1": 7.2
+            "T1": 11.3
           }
         },
         {
           "team": "MENS SANA BASKETBALL",
-          "top4": 1.4,
+          "top4": 2.1,
           "first": 0.0,
           "expected": 7.3,
           "modal": 8,
@@ -3798,7 +3644,7 @@
             "T5": 0.0,
             "T3": 0.0,
             "T6": 0.1,
-            "T1": 1.2
+            "T1": 2.0
           }
         }
       ],
@@ -3807,392 +3653,364 @@
           "home": "FLORENCE BASKET - VIOLA",
           "away": "A.S. DIL. CUS FIRENZE",
           "home_win": [
-            4998,
-            798,
-            4916
+            5018,
+            1014,
+            4976
           ],
           "away_win": [
-            7002,
-            395,
-            6977
-          ]
-        },
-        {
-          "home": "COSTONE SIENA FIDES 1904",
-          "away": "BASKET SAN CASCIANO",
-          "home_win": [
-            6147,
-            2914,
-            5355
-          ],
-          "away_win": [
-            5853,
-            1447,
-            5754
-          ]
-        },
-        {
-          "home": "POGGIBONSI BASKET",
-          "away": "S.S. VIRTUS CERTALDO",
-          "home_win": [
-            5320,
-            3283,
-            5259
-          ],
-          "away_win": [
-            6680,
-            2730,
-            6678
+            6982,
+            560,
+            6978
           ]
         },
         {
           "home": "MENS SANA BASKETBALL",
           "away": "PALL. MAGINOT SIENA",
           "home_win": [
-            6178,
-            158,
-            350
+            6115,
+            240,
+            538
           ],
           "away_win": [
-            5822,
-            10,
-            976
+            5885,
+            16,
+            1323
           ]
         },
         {
           "home": "PALL. MAGINOT SIENA",
           "away": "COSTONE SIENA FIDES 1904",
           "home_win": [
-            6634,
-            1163,
-            1721
+            6838,
+            1644,
+            1200
           ],
           "away_win": [
-            5366,
-            163,
-            2640
+            5162,
+            217,
+            2277
           ]
         },
         {
           "home": "A.S. DIL. CUS FIRENZE",
           "away": "POGGIBONSI BASKET",
           "home_win": [
-            8166,
-            8159,
-            3548
+            8308,
+            8305,
+            2875
           ],
           "away_win": [
-            3834,
-            3734,
-            2465
+            3692,
+            3649,
+            2153
           ]
         },
         {
           "home": "S.S. VIRTUS CERTALDO",
           "away": "MENS SANA BASKETBALL",
           "home_win": [
-            9497,
-            9472,
-            79
+            9661,
+            9661,
+            136
           ],
           "away_win": [
-            2503,
-            2465,
-            89
+            2339,
+            2336,
+            120
           ]
         },
         {
           "home": "BASKET SAN CASCIANO",
           "away": "FLORENCE BASKET - VIOLA",
           "home_win": [
-            8166,
-            7912,
-            408
+            8367,
+            8344,
+            719
           ],
           "away_win": [
-            3834,
-            3197,
-            785
+            3633,
+            3509,
+            855
           ]
         },
         {
           "home": "FLORENCE BASKET - VIOLA",
           "away": "PALL. MAGINOT SIENA",
           "home_win": [
-            6851,
-            1015,
-            390
+            6914,
+            1328,
+            548
           ],
           "away_win": [
-            5149,
-            178,
-            936
+            5086,
+            246,
+            1313
           ]
         },
         {
           "home": "A.S. DIL. CUS FIRENZE",
           "away": "BASKET SAN CASCIANO",
           "home_win": [
-            7527,
-            7509,
-            6762
+            7340,
+            7336,
+            7207
           ],
           "away_win": [
-            4473,
-            4384,
-            4347
-          ]
-        },
-        {
-          "home": "COSTONE SIENA FIDES 1904",
-          "away": "S.S. VIRTUS CERTALDO",
-          "home_win": [
-            5050,
-            2453,
-            4991
-          ],
-          "away_win": [
-            6950,
-            1908,
-            6946
-          ]
-        },
-        {
-          "home": "POGGIBONSI BASKET",
-          "away": "MENS SANA BASKETBALL",
-          "home_win": [
-            8173,
-            4644,
-            23
-          ],
-          "away_win": [
-            3827,
-            1369,
-            145
-          ]
-        },
-        {
-          "home": "FLORENCE BASKET - VIOLA",
-          "away": "S.S. VIRTUS CERTALDO",
-          "home_win": [
+            4660,
             4618,
-            776,
-            4563
+            4646
+          ]
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "S.S. VIRTUS CERTALDO",
+          "home_win": [
+            4669,
+            1900,
+            4666
           ],
           "away_win": [
-            7382,
-            417,
-            7374
+            7331,
+            1577,
+            7331
+          ]
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "MENS SANA BASKETBALL",
+          "home_win": [
+            7933,
+            3953,
+            32
+          ],
+          "away_win": [
+            4067,
+            1075,
+            224
+          ]
+        },
+        {
+          "home": "FLORENCE BASKET - VIOLA",
+          "away": "S.S. VIRTUS CERTALDO",
+          "home_win": [
+            4508,
+            954,
+            4506
+          ],
+          "away_win": [
+            7492,
+            620,
+            7491
           ]
         },
         {
           "home": "PALL. MAGINOT SIENA",
           "away": "A.S. DIL. CUS FIRENZE",
           "home_win": [
-            5150,
-            883,
-            5068
+            5131,
+            1148,
+            5091
           ],
           "away_win": [
-            6850,
-            443,
-            6825
+            6869,
+            713,
+            6863
           ]
         },
         {
           "home": "MENS SANA BASKETBALL",
           "away": "COSTONE SIENA FIDES 1904",
           "home_win": [
-            5907,
-            158,
-            1480
+            5966,
+            233,
+            1172
           ],
           "away_win": [
-            6093,
-            10,
-            2881
+            6034,
+            23,
+            2305
           ]
         },
         {
           "home": "POGGIBONSI BASKET",
           "away": "BASKET SAN CASCIANO",
           "home_win": [
-            6206,
-            3818,
-            5433
+            5843,
+            3128,
+            5698
           ],
           "away_win": [
-            5794,
-            2195,
-            5676
+            6157,
+            1900,
+            6155
           ]
         },
         {
           "home": "S.S. VIRTUS CERTALDO",
           "away": "A.S. DIL. CUS FIRENZE",
           "home_win": [
-            7371,
-            7365,
-            7273
+            7570,
+            7570,
+            7528
           ],
           "away_win": [
-            4629,
-            4572,
-            4620
+            4430,
+            4427,
+            4426
           ]
         },
         {
           "home": "COSTONE SIENA FIDES 1904",
           "away": "POGGIBONSI BASKET",
           "home_win": [
-            6686,
-            3611,
-            2203
+            6860,
+            3064,
+            1749
           ],
           "away_win": [
-            5314,
-            750,
-            3810
+            5140,
+            413,
+            3279
           ]
         },
         {
           "home": "MENS SANA BASKETBALL",
           "away": "FLORENCE BASKET - VIOLA",
           "home_win": [
-            6260,
-            154,
-            332
+            6335,
+            233,
+            475
           ],
           "away_win": [
-            5740,
-            14,
-            861
+            5665,
+            23,
+            1099
           ]
         },
         {
           "home": "BASKET SAN CASCIANO",
           "away": "PALL. MAGINOT SIENA",
           "home_win": [
-            8068,
-            7749,
-            566
+            8315,
+            8293,
+            941
           ],
           "away_win": [
-            3932,
-            3360,
-            760
+            3685,
+            3560,
+            920
           ]
         },
         {
           "home": "POGGIBONSI BASKET",
           "away": "PALL. MAGINOT SIENA",
           "home_win": [
-            7621,
-            4667,
-            295
+            7233,
+            3998,
+            448
           ],
           "away_win": [
-            4379,
-            1346,
-            1031
+            4767,
+            1030,
+            1413
           ]
         },
         {
           "home": "FLORENCE BASKET - VIOLA",
           "away": "COSTONE SIENA FIDES 1904",
           "home_win": [
-            6544,
-            1043,
-            1653
+            6657,
+            1380,
+            1151
           ],
           "away_win": [
-            5456,
-            150,
-            2708
+            5343,
+            194,
+            2326
           ]
         },
         {
           "home": "A.S. DIL. CUS FIRENZE",
           "away": "MENS SANA BASKETBALL",
           "home_win": [
-            9127,
-            9103,
-            69
+            9211,
+            9192,
+            105
           ],
           "away_win": [
-            2873,
-            2790,
-            99
+            2789,
+            2762,
+            151
           ]
         },
         {
           "home": "S.S. VIRTUS CERTALDO",
           "away": "BASKET SAN CASCIANO",
           "home_win": [
-            7939,
-            7930,
-            7161
+            7975,
+            7975,
+            7839
           ],
           "away_win": [
-            4061,
-            4007,
-            3948
+            4025,
+            4022,
+            4014
           ]
         },
         {
           "home": "POGGIBONSI BASKET",
           "away": "FLORENCE BASKET - VIOLA",
           "home_win": [
-            7513,
-            4559,
-            285
+            7269,
+            3910,
+            340
           ],
           "away_win": [
-            4487,
-            1454,
-            908
+            4731,
+            1118,
+            1234
           ]
         },
         {
           "home": "COSTONE SIENA FIDES 1904",
           "away": "A.S. DIL. CUS FIRENZE",
           "home_win": [
-            5590,
-            2665,
-            5490
+            5371,
+            2104,
+            5330
           ],
           "away_win": [
-            6410,
-            1696,
-            6403
+            6629,
+            1373,
+            6624
           ]
         },
         {
           "home": "PALL. MAGINOT SIENA",
           "away": "S.S. VIRTUS CERTALDO",
           "home_win": [
-            4809,
-            834,
-            4754
+            4534,
+            1067,
+            4531
           ],
           "away_win": [
-            7191,
-            492,
-            7183
+            7466,
+            794,
+            7466
           ]
         },
         {
           "home": "BASKET SAN CASCIANO",
           "away": "MENS SANA BASKETBALL",
           "home_win": [
-            8669,
-            8252,
-            61
+            8810,
+            8775,
+            102
           ],
           "away_win": [
-            3331,
-            2857,
-            107
+            3190,
+            3078,
+            154
           ]
         }
       ],
@@ -4204,120 +4022,120 @@
           "home_pct": 42
         },
         {
-          "home": "POGGIBONSI BASKET",
-          "away": "S.S. VIRTUS CERTALDO",
-          "date": "21/12/26 - 20:30",
-          "home_pct": 44
-        },
-        {
-          "home": "COSTONE SIENA FIDES 1904",
-          "away": "BASKET SAN CASCIANO",
-          "date": "21/12/26 - 21:15",
-          "home_pct": 51
-        },
-        {
           "home": "MENS SANA BASKETBALL",
           "away": "PALL. MAGINOT SIENA",
           "date": "07/01/27 - 20:45",
           "home_pct": 52
+        },
+        {
+          "home": "PALL. MAGINOT SIENA",
+          "away": "COSTONE SIENA FIDES 1904",
+          "date": "09/01/27 - 16:30",
+          "home_pct": 56
+        },
+        {
+          "home": "A.S. DIL. CUS FIRENZE",
+          "away": "POGGIBONSI BASKET",
+          "date": "09/01/27 - 18:00",
+          "home_pct": 69
         }
       ]
     },
     "I": {
-      "remaining": 22,
+      "remaining": 19,
       "provisional": 0,
-      "played": 20,
+      "played": 23,
       "runs": 12000,
       "teams": [
         {
           "team": "BCC V.NO FIORENTINO REGGELLO",
-          "top4": 100.0,
-          "first": 69.6,
-          "expected": 1.4,
-          "modal": 1,
+          "top4": 99.9,
+          "first": 34.9,
+          "expected": 1.8,
+          "modal": 2,
           "targets": {
-            "T4": 69.6,
-            "T6": 24.9,
-            "T2": 5.0,
-            "T5": 0.6
+            "T4": 34.9,
+            "T6": 50.5,
+            "T2": 12.3,
+            "T5": 2.2
           }
         },
         {
           "team": "TERRANUOVA BASKET",
-          "top4": 99.9,
-          "first": 27.2,
-          "expected": 1.9,
-          "modal": 2,
+          "top4": 100.0,
+          "first": 60.5,
+          "expected": 1.5,
+          "modal": 1,
           "targets": {
-            "T4": 27.2,
-            "T6": 57.9,
-            "T2": 12.8,
-            "T5": 2.1
-          }
-        },
-        {
-          "team": "C.S. PALLACANESTRO POPPI",
-          "top4": 94.7,
-          "first": 2.3,
-          "expected": 3.3,
-          "modal": 3,
-          "targets": {
-            "T4": 2.3,
-            "T6": 11.9,
-            "T2": 48.7,
-            "T5": 31.8
+            "T4": 60.5,
+            "T6": 33.1,
+            "T2": 5.8,
+            "T5": 0.7
           }
         },
         {
           "team": "ARNOPLAST S.R.L. MINIB. ARNO",
-          "top4": 87.8,
-          "first": 0.8,
-          "expected": 3.7,
+          "top4": 95.4,
+          "first": 1.8,
+          "expected": 3.5,
           "modal": 4,
           "targets": {
-            "T4": 0.8,
-            "T6": 5.3,
-            "T2": 31.9,
-            "T5": 49.7
+            "T4": 1.8,
+            "T6": 7.0,
+            "T2": 38.3,
+            "T5": 48.3
           }
         },
         {
-          "team": "CMB VALDARNO",
-          "top4": 7.3,
+          "team": "C.S. PALLACANESTRO POPPI",
+          "top4": 95.0,
+          "first": 2.8,
+          "expected": 3.4,
+          "modal": 3,
+          "targets": {
+            "T4": 2.8,
+            "T6": 9.4,
+            "T2": 42.8,
+            "T5": 40.0
+          }
+        },
+        {
+          "team": "SCUOLA BASKET AREZZO",
+          "top4": 7.4,
           "first": 0.0,
-          "expected": 5.7,
+          "expected": 5.4,
           "modal": 5,
           "targets": {
             "T4": 0.0,
             "T6": 0.0,
             "T2": 0.8,
-            "T5": 6.5
+            "T5": 6.6
+          }
+        },
+        {
+          "team": "CMB VALDARNO",
+          "top4": 1.4,
+          "first": 0.0,
+          "expected": 6.0,
+          "modal": 6,
+          "targets": {
+            "T4": 0.0,
+            "T6": 0.0,
+            "T2": 0.0,
+            "T5": 1.4
           }
         },
         {
           "team": "SYNERGY BASKET VALDARNO",
-          "top4": 3.9,
+          "top4": 0.8,
           "first": 0.0,
-          "expected": 6.1,
+          "expected": 6.5,
           "modal": 7,
           "targets": {
             "T4": 0.0,
             "T6": 0.0,
-            "T2": 0.3,
-            "T5": 3.6
-          }
-        },
-        {
-          "team": "SCUOLA BASKET AREZZO",
-          "top4": 6.4,
-          "first": 0.0,
-          "expected": 5.9,
-          "modal": 7,
-          "targets": {
-            "T4": 0.0,
-            "T6": 0.0,
-            "T2": 0.5,
-            "T5": 5.8
+            "T2": 0.1,
+            "T5": 0.8
           }
         }
       ],
@@ -4326,335 +4144,293 @@
           "home": "C.S. PALLACANESTRO POPPI",
           "away": "ARNOPLAST S.R.L. MINIB. ARNO",
           "home_win": [
-            7258,
-            7085,
-            6036
+            7079,
+            6916,
+            6589
           ],
           "away_win": [
-            4742,
-            4284,
-            4495
-          ]
-        },
-        {
-          "home": "BCC V.NO FIORENTINO REGGELLO",
-          "away": "TERRANUOVA BASKET",
-          "home_win": [
-            6888,
-            6888,
-            6876
-          ],
-          "away_win": [
-            5112,
-            5112,
-            5112
-          ]
-        },
-        {
-          "home": "SCUOLA BASKET AREZZO",
-          "away": "SYNERGY BASKET VALDARNO",
-          "home_win": [
-            7278,
-            672,
-            113
-          ],
-          "away_win": [
-            4722,
-            91,
-            357
-          ]
-        },
-        {
-          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
-          "away": "CMB VALDARNO",
-          "home_win": [
-            7835,
-            7423,
-            135
-          ],
-          "away_win": [
-            4165,
-            3108,
-            744
+            4921,
+            4484,
+            4858
           ]
         },
         {
           "home": "C.S. PALLACANESTRO POPPI",
           "away": "BCC V.NO FIORENTINO REGGELLO",
           "home_win": [
-            5750,
-            5595,
-            5750
+            6137,
+            5988,
+            6130
           ],
           "away_win": [
-            6250,
-            5774,
-            6250
+            5863,
+            5412,
+            5863
           ]
         },
         {
           "home": "TERRANUOVA BASKET",
           "away": "ARNOPLAST S.R.L. MINIB. ARNO",
           "home_win": [
-            8416,
-            8416,
-            7142
+            8413,
+            8413,
+            7907
           ],
           "away_win": [
-            3584,
-            3572,
-            3389
+            3587,
+            3586,
+            3540
           ]
         },
         {
           "home": "CMB VALDARNO",
           "away": "SCUOLA BASKET AREZZO",
           "home_win": [
-            7241,
-            790,
-            184
+            6752,
+            167,
+            194
           ],
           "away_win": [
-            4759,
-            89,
-            579
+            5248,
+            7,
+            695
           ]
         },
         {
           "home": "TERRANUOVA BASKET",
           "away": "C.S. PALLACANESTRO POPPI",
           "home_win": [
-            8048,
-            8047,
-            7499
+            8194,
+            8194,
+            7670
           ],
           "away_win": [
-            3952,
-            3941,
-            3870
+            3806,
+            3805,
+            3730
           ]
         },
         {
           "home": "BCC V.NO FIORENTINO REGGELLO",
           "away": "SYNERGY BASKET VALDARNO",
           "home_win": [
-            9563,
-            9563,
-            246
+            9517,
+            9515,
+            45
           ],
           "away_win": [
-            2437,
-            2437,
-            224
+            2483,
+            2478,
+            53
           ]
         },
         {
           "home": "SCUOLA BASKET AREZZO",
           "away": "ARNOPLAST S.R.L. MINIB. ARNO",
           "home_win": [
-            5669,
-            707,
-            4516
+            5562,
+            781,
+            5027
           ],
           "away_win": [
-            6331,
-            56,
-            6015
+            6438,
+            108,
+            6420
           ]
         },
         {
           "home": "CMB VALDARNO",
           "away": "BCC V.NO FIORENTINO REGGELLO",
           "home_win": [
-            4326,
-            529,
-            4326
+            4347,
+            126,
+            4340
           ],
           "away_win": [
-            7674,
-            350,
-            7674
+            7653,
+            48,
+            7653
           ]
         },
         {
           "home": "SYNERGY BASKET VALDARNO",
           "away": "TERRANUOVA BASKET",
           "home_win": [
-            3737,
-            294,
-            3726
+            3393,
+            73,
+            3392
           ],
           "away_win": [
-            8263,
-            176,
-            8262
+            8607,
+            25,
+            8607
           ]
         },
         {
           "home": "C.S. PALLACANESTRO POPPI",
           "away": "SCUOLA BASKET AREZZO",
           "home_win": [
-            8521,
-            8306,
-            255
+            8401,
+            8288,
+            228
           ],
           "away_win": [
-            3479,
-            3063,
-            508
+            3599,
+            3112,
+            661
           ]
         },
         {
           "home": "BCC V.NO FIORENTINO REGGELLO",
           "away": "ARNOPLAST S.R.L. MINIB. ARNO",
           "home_win": [
-            8354,
-            8354,
-            7084
+            7853,
+            7853,
+            7359
           ],
           "away_win": [
-            3646,
-            3646,
-            3447
+            4147,
+            4140,
+            4088
           ]
         },
         {
           "home": "C.S. PALLACANESTRO POPPI",
           "away": "SYNERGY BASKET VALDARNO",
           "home_win": [
-            8796,
-            8535,
-            165
+            8909,
+            8652,
+            13
           ],
           "away_win": [
-            3204,
-            2834,
-            305
+            3091,
+            2748,
+            85
           ]
         },
         {
           "home": "TERRANUOVA BASKET",
           "away": "CMB VALDARNO",
           "home_win": [
-            9209,
-            9207,
-            469
+            9633,
+            9633,
+            85
           ],
           "away_win": [
-            2791,
-            2781,
-            410
+            2367,
+            2366,
+            89
           ]
         },
         {
           "home": "CMB VALDARNO",
           "away": "SYNERGY BASKET VALDARNO",
           "home_win": [
-            7465,
-            780,
-            106
+            7418,
+            162,
+            13
           ],
           "away_win": [
-            4535,
-            99,
-            364
+            4582,
+            12,
+            85
           ]
         },
         {
           "home": "ARNOPLAST S.R.L. MINIB. ARNO",
           "away": "C.S. PALLACANESTRO POPPI",
           "home_win": [
-            6560,
-            6146,
-            6025
+            6891,
+            6774,
+            6382
           ],
           "away_win": [
-            5440,
-            4385,
-            5344
+            5109,
+            4673,
+            5018
           ]
         },
         {
           "home": "SCUOLA BASKET AREZZO",
           "away": "BCC V.NO FIORENTINO REGGELLO",
           "home_win": [
-            4182,
-            438,
-            4182
+            4539,
+            556,
+            4532
           ],
           "away_win": [
-            7818,
-            325,
-            7818
+            7461,
+            333,
+            7461
           ]
         },
         {
           "home": "C.S. PALLACANESTRO POPPI",
           "away": "CMB VALDARNO",
           "home_win": [
-            8316,
-            8157,
-            299
+            8461,
+            8271,
+            2
           ],
           "away_win": [
-            3684,
-            3212,
-            580
+            3539,
+            3129,
+            172
           ]
         },
         {
           "home": "TERRANUOVA BASKET",
           "away": "SCUOLA BASKET AREZZO",
           "home_win": [
-            9428,
-            9426,
-            424
+            9527,
+            9527,
+            501
           ],
           "away_win": [
-            2572,
-            2562,
-            339
+            2473,
+            2472,
+            388
           ]
         },
         {
           "home": "SYNERGY BASKET VALDARNO",
           "away": "ARNOPLAST S.R.L. MINIB. ARNO",
           "home_win": [
-            5388,
-            429,
-            4310
+            4940,
+            93,
+            4513
           ],
           "away_win": [
-            6612,
-            41,
-            6221
+            7060,
+            5,
+            6934
           ]
         }
       ],
       "upcoming": [
         {
-          "home": "SCUOLA BASKET AREZZO",
-          "away": "SYNERGY BASKET VALDARNO",
-          "date": "21/12/26 - 20:30",
-          "home_pct": 61
-        },
-        {
-          "home": "BCC V.NO FIORENTINO REGGELLO",
-          "away": "TERRANUOVA BASKET",
-          "date": "21/12/26 - 21:00",
-          "home_pct": 57
-        },
-        {
-          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
-          "away": "CMB VALDARNO",
-          "date": "22/12/26 - 20:00",
-          "home_pct": 66
-        },
-        {
           "home": "C.S. PALLACANESTRO POPPI",
           "away": "BCC V.NO FIORENTINO REGGELLO",
           "date": "09/01/27 - 18:00",
-          "home_pct": 48
+          "home_pct": 50
+        },
+        {
+          "home": "TERRANUOVA BASKET",
+          "away": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "date": "11/01/27 - 20:30",
+          "home_pct": 70
+        },
+        {
+          "home": "CMB VALDARNO",
+          "away": "SCUOLA BASKET AREZZO",
+          "date": "16/01/27 - 16:30",
+          "home_pct": 56
+        },
+        {
+          "home": "C.S. PALLACANESTRO POPPI",
+          "away": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "date": "16/01/27 - 18:00",
+          "home_pct": 59
         }
       ]
     }
@@ -4663,18 +4439,18 @@
     "A": {
       "official": {
         "BASKET DONORATICO": {
-          "played": 6,
-          "won": 6,
+          "played": 7,
+          "won": 7,
           "lost": 0,
-          "pf": 509,
-          "pa": 327
+          "pf": 576,
+          "pa": 384
         },
         "BASKET SAN VINCENZO": {
-          "played": 6,
+          "played": 7,
           "won": 5,
-          "lost": 1,
-          "pf": 481,
-          "pa": 351
+          "lost": 2,
+          "pf": 535,
+          "pa": 413
         },
         "ARGENTARIO BASKET": {
           "played": 6,
@@ -4684,18 +4460,18 @@
           "pa": 425
         },
         "C-MOBILE BASKET CECINA": {
-          "played": 6,
+          "played": 7,
           "won": 3,
-          "lost": 3,
-          "pf": 401,
-          "pa": 369
+          "lost": 4,
+          "pf": 458,
+          "pa": 436
         },
         "FOLLONICA BASKET": {
-          "played": 6,
-          "won": 2,
+          "played": 7,
+          "won": 3,
           "lost": 4,
-          "pf": 338,
-          "pa": 354
+          "pf": 400,
+          "pa": 408
         },
         "VALDICORNIA BASKET": {
           "played": 6,
@@ -4713,24 +4489,6 @@
         }
       },
       "schedule": [
-        {
-          "home": "BASKET SAN VINCENZO",
-          "away": "FOLLONICA BASKET",
-          "kickoff": "2026-12-21T18:45",
-          "venue": "Palazz L. Giovani San Vincenz - P.za Giovanni X X I I I SAN VINCENZO (LI)"
-        },
-        {
-          "home": "BASKET DONORATICO",
-          "away": "C-MOBILE BASKET CECINA",
-          "kickoff": "2026-12-21T20:45",
-          "venue": "Palestra Comunale Donoratico - Piazzale Europa CASTAGNETO CARDUCCI (LI)"
-        },
-        {
-          "home": "VALDICORNIA BASKET",
-          "away": "ARGENTARIO BASKET",
-          "kickoff": "2026-12-23T18:30",
-          "venue": "Palasport Venturina - Via Montale, 1 CAMPIGLIA MARITTIMA (LI)"
-        },
         {
           "home": "FOLLONICA BASKET",
           "away": "VALDICORNIA BASKET",
@@ -4966,32 +4724,50 @@
           "away": "VALDICORNIA BASKET",
           "home_score": 95,
           "away_score": 71
+        },
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "FOLLONICA BASKET",
+          "home_score": 54,
+          "away_score": 62
+        },
+        {
+          "home": "BASKET DONORATICO",
+          "away": "C-MOBILE BASKET CECINA",
+          "home_score": 67,
+          "away_score": 57
+        },
+        {
+          "home": "VALDICORNIA BASKET",
+          "away": "ARGENTARIO BASKET",
+          "home_score": 48,
+          "away_score": 89
         }
       ],
-      "extra_scores": 0
+      "extra_scores": 1
     },
     "B": {
       "official": {
         "GRUPPO GRANCHI VOLTERRA": {
-          "played": 6,
+          "played": 7,
           "won": 6,
-          "lost": 0,
-          "pf": 574,
-          "pa": 312
+          "lost": 1,
+          "pf": 626,
+          "pa": 391
         },
         "FORTEZZA BASKET LIVORNO": {
-          "played": 6,
-          "won": 5,
+          "played": 7,
+          "won": 6,
           "lost": 1,
-          "pf": 539,
-          "pa": 372
+          "pf": 618,
+          "pa": 430
         },
         "BAIA DEL MARINAIO SEI ROSE": {
-          "played": 6,
-          "won": 4,
+          "played": 7,
+          "won": 5,
           "lost": 2,
-          "pf": 458,
-          "pa": 408
+          "pf": 537,
+          "pa": 460
         },
         "T.C.E. ENERGIE U.S. LIVORNO": {
           "played": 6,
@@ -5008,11 +4784,11 @@
           "pa": 442
         },
         "G.S. PALL. VALDERA": {
-          "played": 6,
+          "played": 7,
           "won": 1,
-          "lost": 5,
-          "pf": 441,
-          "pa": 510
+          "lost": 6,
+          "pf": 499,
+          "pa": 589
         },
         "GMV BASKET - BIANCA": {
           "played": 5,
@@ -5023,12 +4799,6 @@
         }
       },
       "schedule": [
-        {
-          "home": "BAIA DEL MARINAIO SEI ROSE",
-          "away": "GRUPPO GRANCHI VOLTERRA",
-          "kickoff": "2026-12-21T20:00",
-          "venue": "TENSOSTRUTTURA ROSIGNANO - Via Borsellino ROSIGNANO MARITTIMO (LI)"
-        },
         {
           "home": "GRUPPO GRANCHI VOLTERRA",
           "away": "FORTEZZA BASKET LIVORNO",
@@ -5276,18 +5046,24 @@
           "away": "G.S. PALL. VALDERA",
           "home_score": 79,
           "away_score": 58
+        },
+        {
+          "home": "BAIA DEL MARINAIO SEI ROSE",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "home_score": 79,
+          "away_score": 52
         }
       ],
-      "extra_scores": 1
+      "extra_scores": 0
     },
     "C": {
       "official": {
         "GMV BASKET - VERDE": {
-          "played": 6,
-          "won": 6,
+          "played": 7,
+          "won": 7,
           "lost": 0,
-          "pf": 478,
-          "pa": 303
+          "pf": 567,
+          "pa": 356
         },
         "ETRUSCA BASKET": {
           "played": 6,
@@ -5297,39 +5073,39 @@
           "pa": 400
         },
         "DREAM BASKET PISA": {
-          "played": 6,
-          "won": 4,
+          "played": 7,
+          "won": 5,
           "lost": 2,
-          "pf": 391,
-          "pa": 388
+          "pf": 447,
+          "pa": 443
         },
         "JUVE PONTEDERA": {
-          "played": 6,
+          "played": 7,
           "won": 3,
-          "lost": 3,
-          "pf": 383,
-          "pa": 387
+          "lost": 4,
+          "pf": 438,
+          "pa": 443
         },
         "FOLGORE FUCECCHIO VERDE": {
-          "played": 6,
+          "played": 7,
           "won": 2,
-          "lost": 4,
-          "pf": 362,
-          "pa": 405
+          "lost": 5,
+          "pf": 416,
+          "pa": 471
         },
         "NUOVO BASKET ALTOPASCIO": {
-          "played": 6,
+          "played": 7,
           "won": 1,
-          "lost": 5,
-          "pf": 353,
-          "pa": 457
+          "lost": 6,
+          "pf": 406,
+          "pa": 546
         },
         "POL. BASKET CERRETESE": {
-          "played": 6,
-          "won": 0,
+          "played": 7,
+          "won": 1,
           "lost": 6,
-          "pf": 309,
-          "pa": 391
+          "pf": 375,
+          "pa": 445
         }
       },
       "schedule": [
@@ -5588,23 +5364,23 @@
           "away_score": 89
         }
       ],
-      "extra_scores": 3
+      "extra_scores": 0
     },
     "D": {
       "official": {
         "S.C. VELA BASKET": {
-          "played": 6,
-          "won": 6,
+          "played": 7,
+          "won": 7,
           "lost": 0,
-          "pf": 474,
-          "pa": 376
+          "pf": 550,
+          "pa": 445
         },
         "POL. PONTREMOLESE": {
-          "played": 6,
-          "won": 4,
+          "played": 7,
+          "won": 5,
           "lost": 2,
-          "pf": 444,
-          "pa": 375
+          "pf": 527,
+          "pa": 422
         },
         "PALL. MASSA": {
           "played": 6,
@@ -5621,11 +5397,11 @@
           "pa": 363
         },
         "LUDEC 91": {
-          "played": 6,
+          "played": 7,
           "won": 3,
-          "lost": 3,
-          "pf": 389,
-          "pa": 379
+          "lost": 4,
+          "pf": 458,
+          "pa": 455
         },
         "PALL. AUDAX CARRARA": {
           "played": 5,
@@ -5635,26 +5411,14 @@
           "pa": 350
         },
         "BCL LUCCA": {
-          "played": 5,
+          "played": 6,
           "won": 0,
-          "lost": 5,
-          "pf": 263,
-          "pa": 474
+          "lost": 6,
+          "pf": 310,
+          "pa": 557
         }
       },
       "schedule": [
-        {
-          "home": "LBL BIANCA",
-          "away": "PALL. MASSA",
-          "kickoff": "2026-12-22T19:00",
-          "venue": "Palestra San Lorenzo - Via di Vaccoli n. 40 - Loc. S LUCCA (LU)"
-        },
-        {
-          "home": "LUDEC 91",
-          "away": "S.C. VELA BASKET",
-          "kickoff": "2026-12-22T20:00",
-          "venue": "PALESTRA PROVINCIALE - VIA CAVANIS PORCARI (LU)"
-        },
         {
           "home": "BCL LUCCA",
           "away": "PALL. AUDAX CARRARA",
@@ -5896,6 +5660,18 @@
           "away": "POL. PONTREMOLESE",
           "home_score": 47,
           "away_score": 83
+        },
+        {
+          "home": "LUDEC 91",
+          "away": "S.C. VELA BASKET",
+          "home_score": 69,
+          "away_score": 76
+        },
+        {
+          "home": "LBL BIANCA",
+          "away": "PALL. MASSA",
+          "home_score": 64,
+          "away_score": 76
         }
       ],
       "extra_scores": 1
@@ -5903,32 +5679,32 @@
     "E": {
       "official": {
         "BOTTEGONE BASKET JUNIOR": {
-          "played": 6,
-          "won": 6,
+          "played": 7,
+          "won": 7,
           "lost": 0,
-          "pf": 608,
-          "pa": 333
-        },
-        "BASKET MASSA E COZZILE": {
-          "played": 6,
-          "won": 4,
-          "lost": 2,
-          "pf": 474,
-          "pa": 406
+          "pf": 764,
+          "pa": 389
         },
         "PALL. PRATO DRAGONS BLU": {
-          "played": 6,
-          "won": 4,
+          "played": 7,
+          "won": 5,
           "lost": 2,
-          "pf": 427,
-          "pa": 380
+          "pf": 488,
+          "pa": 431
+        },
+        "BASKET MASSA E COZZILE": {
+          "played": 7,
+          "won": 4,
+          "lost": 3,
+          "pf": 544,
+          "pa": 479
         },
         "PALL. ENDAS PISTOIA": {
-          "played": 6,
-          "won": 3,
+          "played": 7,
+          "won": 4,
           "lost": 3,
-          "pf": 346,
-          "pa": 448
+          "pf": 419,
+          "pa": 518
         },
         "CESTISTICA AUDACE PESCIA": {
           "played": 6,
@@ -5938,33 +5714,21 @@
           "pa": 390
         },
         "LBL ROSSA": {
-          "played": 6,
+          "played": 7,
           "won": 2,
-          "lost": 4,
-          "pf": 350,
-          "pa": 388
+          "lost": 5,
+          "pf": 401,
+          "pa": 449
         },
         "MONTECATINI BASKET JUNIOR": {
-          "played": 6,
+          "played": 7,
           "won": 0,
-          "lost": 6,
-          "pf": 299,
-          "pa": 516
+          "lost": 7,
+          "pf": 355,
+          "pa": 672
         }
       },
       "schedule": [
-        {
-          "home": "BOTTEGONE BASKET JUNIOR",
-          "away": "MONTECATINI BASKET JUNIOR",
-          "kickoff": "2026-12-21T19:00",
-          "venue": "Scuola M. L. King - Via Santi Loc. Bottegone PISTOIA (PT)"
-        },
-        {
-          "home": "PALL. ENDAS PISTOIA",
-          "away": "BASKET MASSA E COZZILE",
-          "kickoff": "2026-12-21T20:30",
-          "venue": "PALESTRA LICEO SCENTIFICO - Viale Adua 187 PISTOIA (PT)"
-        },
         {
           "home": "MONTECATINI BASKET JUNIOR",
           "away": "PALL. ENDAS PISTOIA",
@@ -6202,80 +5966,86 @@
           "away_score": 75
         },
         {
+          "home": "PALL. ENDAS PISTOIA",
+          "away": "BASKET MASSA E COZZILE",
+          "home_score": 73,
+          "away_score": 70
+        },
+        {
           "home": "PALL. PRATO DRAGONS BLU",
           "away": "LBL ROSSA",
           "home_score": 61,
           "away_score": 51
+        },
+        {
+          "home": "BOTTEGONE BASKET JUNIOR",
+          "away": "MONTECATINI BASKET JUNIOR",
+          "home_score": 156,
+          "away_score": 56
         }
       ],
-      "extra_scores": 1
+      "extra_scores": 0
     },
     "F": {
       "official": {
         "MUGELLO BASKET": {
-          "played": 7,
-          "won": 7,
+          "played": 8,
+          "won": 8,
           "lost": 0,
-          "pf": 436,
-          "pa": 315
-        },
-        "DANY BASKET QUARRATA": {
-          "played": 7,
-          "won": 5,
-          "lost": 2,
-          "pf": 463,
-          "pa": 417
+          "pf": 502,
+          "pa": 345
         },
         "UNION BASKET CAMPI": {
-          "played": 7,
-          "won": 5,
+          "played": 8,
+          "won": 6,
           "lost": 2,
-          "pf": 398,
-          "pa": 393
-        },
-        "C. MINIBASKET VALBISENZIO": {
-          "played": 6,
-          "won": 3,
-          "lost": 3,
-          "pf": 345,
-          "pa": 387
-        },
-        "MONTEMURLO BASKET": {
-          "played": 7,
-          "won": 3,
-          "lost": 4,
-          "pf": 449,
-          "pa": 454
-        },
-        "PALL. PRATO DRAGONS ROSSA": {
-          "played": 7,
-          "won": 2,
-          "lost": 5,
-          "pf": 414,
+          "pf": 487,
           "pa": 437
         },
-        "APD SANTO STEFANO": {
-          "played": 7,
-          "won": 2,
+        "C. MINIBASKET VALBISENZIO": {
+          "played": 8,
+          "won": 5,
+          "lost": 3,
+          "pf": 502,
+          "pa": 491
+        },
+        "DANY BASKET QUARRATA": {
+          "played": 8,
+          "won": 5,
+          "lost": 3,
+          "pf": 522,
+          "pa": 486
+        },
+        "MONTEMURLO BASKET": {
+          "played": 8,
+          "won": 3,
           "lost": 5,
-          "pf": 416,
-          "pa": 407
+          "pf": 493,
+          "pa": 543
+        },
+        "APD SANTO STEFANO": {
+          "played": 8,
+          "won": 3,
+          "lost": 5,
+          "pf": 493,
+          "pa": 458
+        },
+        "PALL. PRATO DRAGONS ROSSA": {
+          "played": 8,
+          "won": 2,
+          "lost": 6,
+          "pf": 465,
+          "pa": 514
         },
         "DIFE LELLA BASKET": {
-          "played": 6,
+          "played": 8,
           "won": 0,
-          "lost": 6,
-          "pf": 323,
-          "pa": 434
+          "lost": 8,
+          "pf": 398,
+          "pa": 588
         }
       },
       "schedule": [
-        {
-          "home": "C. MINIBASKET VALBISENZIO",
-          "away": "DIFE LELLA BASKET",
-          "kickoff": "2026-12-21T20:15",
-          "venue": "PALANENNI - Via Pietro Nenni 2 VAIANO (PO)"
-        },
         {
           "home": "PALL. PRATO DRAGONS ROSSA",
           "away": "UNION BASKET CAMPI",
@@ -6561,6 +6331,12 @@
           "away_score": 54
         },
         {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "DIFE LELLA BASKET",
+          "home_score": 88,
+          "away_score": 45
+        },
+        {
           "home": "DIFE LELLA BASKET",
           "away": "DANY BASKET QUARRATA",
           "home_score": 64,
@@ -6605,84 +6381,72 @@
         {
           "home": "UNION BASKET CAMPI",
           "away": "MONTEMURLO BASKET",
-          "home_score": 69,
+          "home_score": 89,
           "away_score": 44
         }
       ],
-      "extra_scores": 4
+      "extra_scores": 0
     },
     "G": {
       "official": {
         "ENIC PINO BASKET FIRENZE": {
-          "played": 7,
-          "won": 7,
+          "played": 8,
+          "won": 8,
           "lost": 0,
-          "pf": 533,
-          "pa": 409
+          "pf": 616,
+          "pa": 481
         },
         "FIRENZE 2": {
-          "played": 6,
-          "won": 5,
+          "played": 7,
+          "won": 6,
           "lost": 1,
-          "pf": 425,
-          "pa": 310
+          "pf": 496,
+          "pa": 363
         },
         "BALONCESTO BK FIRENZE": {
-          "played": 7,
-          "won": 5,
+          "played": 8,
+          "won": 6,
           "lost": 2,
-          "pf": 484,
-          "pa": 397
+          "pf": 564,
+          "pa": 436
         },
         "FLORENCE BASKET - BIANCO": {
-          "played": 7,
-          "won": 4,
+          "played": 8,
+          "won": 5,
           "lost": 3,
-          "pf": 453,
-          "pa": 398
+          "pf": 535,
+          "pa": 468
         },
         "D.L.F. FIRENZE BASKET": {
-          "played": 7,
+          "played": 8,
           "won": 3,
-          "lost": 4,
-          "pf": 388,
-          "pa": 370
+          "lost": 5,
+          "pf": 460,
+          "pa": 453
         },
         "LAURENZIANA BASKET": {
-          "played": 6,
+          "played": 7,
           "won": 2,
-          "lost": 4,
-          "pf": 321,
-          "pa": 334
+          "lost": 5,
+          "pf": 391,
+          "pa": 416
         },
         "FRECCIA AZZURRA FI BASKET": {
-          "played": 7,
+          "played": 8,
           "won": 1,
-          "lost": 6,
-          "pf": 372,
-          "pa": 487
+          "lost": 7,
+          "pf": 425,
+          "pa": 558
         },
         "PALLACANESTRO LIBERI E FORTI": {
-          "played": 7,
+          "played": 8,
           "won": 0,
-          "lost": 7,
-          "pf": 308,
-          "pa": 579
+          "lost": 8,
+          "pf": 347,
+          "pa": 659
         }
       },
       "schedule": [
-        {
-          "home": "ENIC PINO BASKET FIRENZE",
-          "away": "D.L.F. FIRENZE BASKET",
-          "kickoff": "2026-12-21T19:30",
-          "venue": "PALACOVERCIANO - Via De Robertis, 21 FIRENZE (FI)"
-        },
-        {
-          "home": "BALONCESTO BK FIRENZE",
-          "away": "PALLACANESTRO LIBERI E FORTI",
-          "kickoff": "2026-12-22T20:00",
-          "venue": "PALESTRA Scuola Elem M.L.King - Viale Canova 1 FIRENZE (FI)"
-        },
         {
           "home": "LAURENZIANA BASKET",
           "away": "FIRENZE 2",
@@ -7008,12 +6772,38 @@
           "away": "FLORENCE BASKET - BIANCO",
           "home_score": 70,
           "away_score": 82
+        },
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "D.L.F. FIRENZE BASKET",
+          "home_score": 83,
+          "away_score": 72
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "home_score": 80,
+          "away_score": 39
         }
       ],
-      "extra_scores": 2
+      "extra_scores": 0
     },
     "H": {
       "official": {
+        "S.S. VIRTUS CERTALDO": {
+          "played": 8,
+          "won": 7,
+          "lost": 1,
+          "pf": 631,
+          "pa": 447
+        },
+        "BASKET SAN CASCIANO": {
+          "played": 8,
+          "won": 6,
+          "lost": 2,
+          "pf": 570,
+          "pa": 536
+        },
         "A.S. DIL. CUS FIRENZE": {
           "played": 7,
           "won": 6,
@@ -7021,33 +6811,19 @@
           "pf": 563,
           "pa": 484
         },
-        "S.S. VIRTUS CERTALDO": {
-          "played": 7,
-          "won": 6,
-          "lost": 1,
-          "pf": 569,
-          "pa": 398
-        },
-        "BASKET SAN CASCIANO": {
-          "played": 7,
-          "won": 5,
-          "lost": 2,
-          "pf": 498,
-          "pa": 468
-        },
         "POGGIBONSI BASKET": {
-          "played": 7,
+          "played": 8,
           "won": 3,
-          "lost": 4,
-          "pf": 429,
-          "pa": 439
+          "lost": 5,
+          "pf": 478,
+          "pa": 501
         },
         "COSTONE SIENA FIDES 1904": {
-          "played": 7,
+          "played": 8,
           "won": 3,
-          "lost": 4,
-          "pf": 415,
-          "pa": 476
+          "lost": 5,
+          "pf": 483,
+          "pa": 548
         },
         "PALL. MAGINOT SIENA": {
           "played": 7,
@@ -7077,18 +6853,6 @@
           "away": "A.S. DIL. CUS FIRENZE",
           "kickoff": "2026-12-20T11:00",
           "venue": "Pal. ' S.Marcellino' Firenze - Via Chiantigiana, 28 FIRENZE (FI)"
-        },
-        {
-          "home": "POGGIBONSI BASKET",
-          "away": "S.S. VIRTUS CERTALDO",
-          "kickoff": "2026-12-21T20:30",
-          "venue": "Pala Francioli Colle V. Elsa - Via Liguria 1-Colle V.Elsa -Zo COLLE DI VAL D'ELSA (SI)"
-        },
-        {
-          "home": "COSTONE SIENA FIDES 1904",
-          "away": "BASKET SAN CASCIANO",
-          "kickoff": "2026-12-21T21:15",
-          "venue": "Pal Orlandi - Campo Principale - V. Giovanni XXIII - Montarioso MONTERIGGIONI (SI)"
         },
         {
           "home": "MENS SANA BASKETBALL",
@@ -7409,6 +7173,18 @@
           "away": "BASKET SAN CASCIANO",
           "home_score": 90,
           "away_score": 93
+        },
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "BASKET SAN CASCIANO",
+          "home_score": 68,
+          "away_score": 72
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "S.S. VIRTUS CERTALDO",
+          "home_score": 49,
+          "away_score": 62
         }
       ],
       "extra_scores": 0
@@ -7416,18 +7192,25 @@
     "I": {
       "official": {
         "BCC V.NO FIORENTINO REGGELLO": {
-          "played": 6,
+          "played": 7,
           "won": 6,
-          "lost": 0,
-          "pf": 485,
-          "pa": 357
+          "lost": 1,
+          "pf": 546,
+          "pa": 426
         },
         "TERRANUOVA BASKET": {
-          "played": 6,
-          "won": 5,
+          "played": 7,
+          "won": 6,
           "lost": 1,
-          "pf": 496,
-          "pa": 245
+          "pf": 565,
+          "pa": 306
+        },
+        "ARNOPLAST S.R.L. MINIB. ARNO": {
+          "played": 6,
+          "won": 4,
+          "lost": 2,
+          "pf": 397,
+          "pa": 368
         },
         "C.S. PALLACANESTRO POPPI": {
           "played": 5,
@@ -7436,54 +7219,29 @@
           "pf": 310,
           "pa": 298
         },
-        "ARNOPLAST S.R.L. MINIB. ARNO": {
-          "played": 5,
-          "won": 3,
-          "lost": 2,
-          "pf": 309,
-          "pa": 316
+        "SCUOLA BASKET AREZZO": {
+          "played": 7,
+          "won": 2,
+          "lost": 5,
+          "pf": 346,
+          "pa": 503
         },
         "CMB VALDARNO": {
-          "played": 6,
+          "played": 7,
           "won": 1,
-          "lost": 5,
-          "pf": 334,
-          "pa": 422
+          "lost": 6,
+          "pf": 386,
+          "pa": 510
         },
         "SYNERGY BASKET VALDARNO": {
-          "played": 6,
+          "played": 7,
           "won": 1,
-          "lost": 5,
-          "pf": 299,
-          "pa": 436
-        },
-        "SCUOLA BASKET AREZZO": {
-          "played": 6,
-          "won": 1,
-          "lost": 5,
-          "pf": 290,
-          "pa": 449
+          "lost": 6,
+          "pf": 353,
+          "pa": 492
         }
       },
       "schedule": [
-        {
-          "home": "SCUOLA BASKET AREZZO",
-          "away": "SYNERGY BASKET VALDARNO",
-          "kickoff": "2026-12-21T20:30",
-          "venue": "PALASPORT Mario Agata Arezzo - Via Golgi AREZZO (AR)"
-        },
-        {
-          "home": "BCC V.NO FIORENTINO REGGELLO",
-          "away": "TERRANUOVA BASKET",
-          "kickoff": "2026-12-21T21:00",
-          "venue": "Palazzetto Sport Reggello - P.zza Don L. Sturzo REGGELLO (FI)"
-        },
-        {
-          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
-          "away": "CMB VALDARNO",
-          "kickoff": "2026-12-22T20:00",
-          "venue": "PALAZZETTO DELLO SPORT - VIA DELLA PIEVE 58 RIGNANO SULL'ARNO (FI)"
-        },
         {
           "home": "C.S. PALLACANESTRO POPPI",
           "away": "BCC V.NO FIORENTINO REGGELLO",
@@ -7719,6 +7477,24 @@
           "away": "SYNERGY BASKET VALDARNO",
           "home_score": 77,
           "away_score": 60
+        },
+        {
+          "home": "BCC V.NO FIORENTINO REGGELLO",
+          "away": "TERRANUOVA BASKET",
+          "home_score": 61,
+          "away_score": 69
+        },
+        {
+          "home": "SCUOLA BASKET AREZZO",
+          "away": "SYNERGY BASKET VALDARNO",
+          "home_score": 56,
+          "away_score": 54
+        },
+        {
+          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "away": "CMB VALDARNO",
+          "home_score": 88,
+          "away_score": 52
         }
       ],
       "extra_scores": 0
@@ -7726,76 +7502,282 @@
   },
   "news": {
     "A": {
-      "since": "2026-12-21T17:20:52+00:00",
-      "checked": "2026-12-21T17:36:06+00:00",
+      "since": "2026-12-21T17:36:06+00:00",
+      "checked": "2026-12-24T21:15:58+00:00",
       "ranks_compared": true,
       "scores_compared": true,
       "moves": [],
-      "results": []
+      "results": [
+        {
+          "home": "BASKET SAN VINCENZO",
+          "away": "FOLLONICA BASKET",
+          "home_score": 54,
+          "away_score": 62,
+          "corrected": false
+        },
+        {
+          "home": "BASKET DONORATICO",
+          "away": "C-MOBILE BASKET CECINA",
+          "home_score": 67,
+          "away_score": 57,
+          "corrected": false
+        },
+        {
+          "home": "VALDICORNIA BASKET",
+          "away": "ARGENTARIO BASKET",
+          "home_score": 48,
+          "away_score": 89,
+          "corrected": false
+        }
+      ]
     },
     "B": {
-      "since": "2026-12-21T17:20:52+00:00",
-      "checked": "2026-12-21T17:36:06+00:00",
+      "since": "2026-12-21T17:36:06+00:00",
+      "checked": "2026-12-24T21:15:58+00:00",
       "ranks_compared": true,
       "scores_compared": true,
       "moves": [],
-      "results": []
+      "results": [
+        {
+          "home": "BAIA DEL MARINAIO SEI ROSE",
+          "away": "GRUPPO GRANCHI VOLTERRA",
+          "home_score": 79,
+          "away_score": 52,
+          "corrected": false
+        }
+      ]
     },
     "C": {
-      "since": "2026-12-21T17:20:52+00:00",
-      "checked": "2026-12-21T17:36:06+00:00",
+      "since": "2026-12-21T17:36:06+00:00",
+      "checked": "2026-12-24T21:15:58+00:00",
       "ranks_compared": true,
       "scores_compared": true,
       "moves": [],
       "results": []
     },
     "D": {
-      "since": "2026-12-21T17:20:52+00:00",
-      "checked": "2026-12-21T17:36:06+00:00",
+      "since": "2026-12-21T17:36:06+00:00",
+      "checked": "2026-12-24T21:15:58+00:00",
       "ranks_compared": true,
       "scores_compared": true,
       "moves": [],
-      "results": []
+      "results": [
+        {
+          "home": "LUDEC 91",
+          "away": "S.C. VELA BASKET",
+          "home_score": 69,
+          "away_score": 76,
+          "corrected": false
+        },
+        {
+          "home": "LBL BIANCA",
+          "away": "PALL. MASSA",
+          "home_score": 64,
+          "away_score": 76,
+          "corrected": false
+        }
+      ]
     },
     "E": {
-      "since": "2026-12-21T17:20:52+00:00",
-      "checked": "2026-12-21T17:36:06+00:00",
+      "since": "2026-12-21T17:36:06+00:00",
+      "checked": "2026-12-24T21:15:58+00:00",
       "ranks_compared": true,
       "scores_compared": true,
-      "moves": [],
-      "results": []
+      "moves": [
+        {
+          "team": "PALL. PRATO DRAGONS BLU",
+          "previous": 3,
+          "current": 2
+        },
+        {
+          "team": "BASKET MASSA E COZZILE",
+          "previous": 2,
+          "current": 3
+        }
+      ],
+      "results": [
+        {
+          "home": "PALL. ENDAS PISTOIA",
+          "away": "BASKET MASSA E COZZILE",
+          "home_score": 73,
+          "away_score": 70,
+          "corrected": false
+        },
+        {
+          "home": "BOTTEGONE BASKET JUNIOR",
+          "away": "MONTECATINI BASKET JUNIOR",
+          "home_score": 156,
+          "away_score": 56,
+          "corrected": false
+        }
+      ]
     },
     "F": {
-      "since": "2026-12-21T17:20:52+00:00",
-      "checked": "2026-12-21T17:36:06+00:00",
+      "since": "2026-12-21T17:36:06+00:00",
+      "checked": "2026-12-24T21:15:58+00:00",
       "ranks_compared": true,
       "scores_compared": true,
-      "moves": [],
-      "results": []
+      "moves": [
+        {
+          "team": "UNION BASKET CAMPI",
+          "previous": 3,
+          "current": 2
+        },
+        {
+          "team": "C. MINIBASKET VALBISENZIO",
+          "previous": 4,
+          "current": 3
+        },
+        {
+          "team": "DANY BASKET QUARRATA",
+          "previous": 2,
+          "current": 4
+        },
+        {
+          "team": "APD SANTO STEFANO",
+          "previous": 7,
+          "current": 6
+        },
+        {
+          "team": "PALL. PRATO DRAGONS ROSSA",
+          "previous": 6,
+          "current": 7
+        }
+      ],
+      "results": [
+        {
+          "home": "C. MINIBASKET VALBISENZIO",
+          "away": "DIFE LELLA BASKET",
+          "home_score": 88,
+          "away_score": 45,
+          "corrected": false
+        },
+        {
+          "home": "UNION BASKET CAMPI",
+          "away": "MONTEMURLO BASKET",
+          "home_score": 89,
+          "away_score": 44,
+          "corrected": true
+        }
+      ]
     },
     "G": {
-      "since": "2026-12-21T17:20:52+00:00",
-      "checked": "2026-12-21T17:36:06+00:00",
+      "since": "2026-12-21T17:36:06+00:00",
+      "checked": "2026-12-24T21:15:58+00:00",
       "ranks_compared": true,
       "scores_compared": true,
       "moves": [],
-      "results": []
+      "results": [
+        {
+          "home": "ENIC PINO BASKET FIRENZE",
+          "away": "D.L.F. FIRENZE BASKET",
+          "home_score": 83,
+          "away_score": 72,
+          "corrected": false
+        },
+        {
+          "home": "BALONCESTO BK FIRENZE",
+          "away": "PALLACANESTRO LIBERI E FORTI",
+          "home_score": 80,
+          "away_score": 39,
+          "corrected": false
+        }
+      ]
     },
     "H": {
-      "since": "2026-12-21T17:20:52+00:00",
-      "checked": "2026-12-21T17:36:06+00:00",
+      "since": "2026-12-21T17:36:06+00:00",
+      "checked": "2026-12-24T21:15:58+00:00",
       "ranks_compared": true,
       "scores_compared": true,
-      "moves": [],
-      "results": []
+      "moves": [
+        {
+          "team": "S.S. VIRTUS CERTALDO",
+          "previous": 2,
+          "current": 1
+        },
+        {
+          "team": "BASKET SAN CASCIANO",
+          "previous": 3,
+          "current": 2
+        },
+        {
+          "team": "A.S. DIL. CUS FIRENZE",
+          "previous": 1,
+          "current": 3
+        }
+      ],
+      "results": [
+        {
+          "home": "COSTONE SIENA FIDES 1904",
+          "away": "BASKET SAN CASCIANO",
+          "home_score": 68,
+          "away_score": 72,
+          "corrected": false
+        },
+        {
+          "home": "POGGIBONSI BASKET",
+          "away": "S.S. VIRTUS CERTALDO",
+          "home_score": 49,
+          "away_score": 62,
+          "corrected": false
+        }
+      ]
     },
     "I": {
-      "since": "2026-12-21T17:20:52+00:00",
-      "checked": "2026-12-21T17:36:06+00:00",
+      "since": "2026-12-21T17:36:06+00:00",
+      "checked": "2026-12-24T21:15:58+00:00",
       "ranks_compared": true,
       "scores_compared": true,
-      "moves": [],
-      "results": []
+      "moves": [
+        {
+          "team": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "previous": 4,
+          "current": 3
+        },
+        {
+          "team": "C.S. PALLACANESTRO POPPI",
+          "previous": 3,
+          "current": 4
+        },
+        {
+          "team": "SCUOLA BASKET AREZZO",
+          "previous": 7,
+          "current": 5
+        },
+        {
+          "team": "CMB VALDARNO",
+          "previous": 5,
+          "current": 6
+        },
+        {
+          "team": "SYNERGY BASKET VALDARNO",
+          "previous": 6,
+          "current": 7
+        }
+      ],
+      "results": [
+        {
+          "home": "BCC V.NO FIORENTINO REGGELLO",
+          "away": "TERRANUOVA BASKET",
+          "home_score": 61,
+          "away_score": 69,
+          "corrected": false
+        },
+        {
+          "home": "SCUOLA BASKET AREZZO",
+          "away": "SYNERGY BASKET VALDARNO",
+          "home_score": 56,
+          "away_score": 54,
+          "corrected": false
+        },
+        {
+          "home": "ARNOPLAST S.R.L. MINIB. ARNO",
+          "away": "CMB VALDARNO",
+          "home_score": 88,
+          "away_score": 52,
+          "corrected": false
+        }
+      ]
     }
   },
   "rules": "https://toscana.fip.it/wp-content/uploads/2026/02/U19M-Regionale-Formula_2627.pdf"
